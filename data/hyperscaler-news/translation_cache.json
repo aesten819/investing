@@ -12943,5 +12943,27 @@
     "tags_ko": [
       "data center"
     ]
+  },
+  "3844406d0414f1c3052ab6f90383dbadc4a8d38a": {
+    "headline_ko": "\ub3c5\uc77c \ub77c\uc774\ud504\uce58\ud788 \ub300\ud559 AI data center \ucc29\uacf5",
+    "summary_ko": "Alte Messe \ubd80\uc9c0\uc5d0 \uc2dc\uc124\uc744 \uac74\uc124 \uc911\uc774\ub2e4.",
+    "tags_ko": [
+      "AI Infrastructure",
+      "Data Center"
+    ]
+  },
+  "de467315bd227c0b8ba7986dbf676e974fcb282e": {
+    "headline_ko": "\uc624\uc2a4\ud2b8\ub9ac\uc544 \ube48\uc8fc, \uc0c8 \ub370\uc774\ud130 \uc13c\ud130 \uc804\ub7b5 \ubc1c\ud45c",
+    "summary_ko": "\uc0c8 \uacc4\ud68d\uc740 \uc218\ub3c4 \ub0b4 \ud504\ub85c\uc81d\ud2b8\uc758 \uc9c0\uc18d\uac00\ub2a5\uc131\uacfc \ud6a8\uc728\uc131\uc744 \ub192\uc774\uae30 \uc704\ud574 \ub9c8\ub828\ub410\ub2e4.",
+    "tags_ko": [
+      "\ub370\uc774\ud130 \uc13c\ud130"
+    ]
+  },
+  "62427cd61bdd147d9a8776f6feb9042c5c487a7e": {
+    "headline_ko": "Data Center\uc758 \uc228\uc740 \uc2e0\ub8b0\uc131 \uacc4\uce35: \ubb3c\ub9ac\uc801 \uc5f0\uacb0\uc774 \uadf8 \uc5b4\ub290 \ub54c\ubcf4\ub2e4 \uc911\uc694\ud55c \uc774\uc720",
+    "summary_ko": "\uc774\ub294 \uc7a5\uc560\uac00 \ubc1c\uc0dd\ud558\uae30 \uc804\uae4c\uc9c0 \uc544\ubb34\ub3c4 \uce21\uc815\ud558\uc9c0 \uc54a\ub294 \uc778\ud504\ub77c \uacc4\uce35\uc774\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
   }
 }

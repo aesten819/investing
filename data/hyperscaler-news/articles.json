@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:46:25.133645+00:00",
+  "generated_at": "2026-11-29T03:48:15.891614+00:00",
   "article_count": 160,
   "articles": [
     {
@@ -15,6 +15,76 @@
       ],
       "headline_ko": "[\uc0b0\uc5c5 \ud589\uc0ac] 2026 \ub3d9\ubd80 data center \uac74\uc124 \ucd09\uc9c4",
       "summary_ko": "2026\ub144 \ub3d9\ubd80 \uc9c0\uc5ed\uc758 data center \uac74\uc124\uc744 \ucd09\uc9c4\ud558\ub294 \uc0b0\uc5c5 \ud589\uc0ac\uc785\ub2c8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "a5554b92c662",
+      "headline": "Tier Two Metro Markets are Reshaping the Colocation World",
+      "summary": "Tier Two Metro Markets are Reshaping the Colocation World",
+      "url": "https://www.srgresearch.com/articles/tier-two-metro-markets-are-reshaping-the-colocation-world",
+      "source": "Synergy Research",
+      "source_id": "synergy_research",
+      "published_at": "2026-11-29T03:48:11.514455+00:00",
+      "tags": [
+        "Colocation"
+      ],
+      "headline_ko": "Tier Two \uba54\ud2b8\ub85c \uc2dc\uc7a5\uc774 Colocation \uc2dc\uc7a5\uc744 \uc7ac\ud3b8\ud558\ub2e4",
+      "summary_ko": "Tier Two \uba54\ud2b8\ub85c \uc2dc\uc7a5\uc774 Colocation \uc2dc\uc7a5\uc744 \uc7ac\ud3b8\ud558\uace0 \uc788\ub2e4",
+      "tags_ko": [
+        "Colocation"
+      ]
+    },
+    {
+      "id": "5be61d0e1d5c",
+      "headline": "Construction begins on AI data center for Leipzig University, Germany",
+      "summary": "Facility being constructed at Alte Messe",
+      "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-11-28T18:00:42+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center"
+      ],
+      "headline_ko": "\ub3c5\uc77c \ub77c\uc774\ud504\uce58\ud788 \ub300\ud559 AI data center \ucc29\uacf5",
+      "summary_ko": "Alte Messe \ubd80\uc9c0\uc5d0 \uc2dc\uc124\uc744 \uac74\uc124 \uc911\uc774\ub2e4.",
+      "tags_ko": [
+        "AI Infrastructure",
+        "Data Center"
+      ]
+    },
+    {
+      "id": "e6162c10c942",
+      "headline": "Federal state of Vienna, Austria, publishes new data center strategy",
+      "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
+      "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-11-28T12:00:47+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\uc624\uc2a4\ud2b8\ub9ac\uc544 \ube48\uc8fc, \uc0c8 \ub370\uc774\ud130 \uc13c\ud130 \uc804\ub7b5 \ubc1c\ud45c",
+      "summary_ko": "\uc0c8 \uacc4\ud68d\uc740 \uc218\ub3c4 \ub0b4 \ud504\ub85c\uc81d\ud2b8\uc758 \uc9c0\uc18d\uac00\ub2a5\uc131\uacfc \ud6a8\uc728\uc131\uc744 \ub192\uc774\uae30 \uc704\ud574 \ub9c8\ub828\ub410\ub2e4.",
+      "tags_ko": [
+        "\ub370\uc774\ud130 \uc13c\ud130"
+      ]
+    },
+    {
+      "id": "24177e724289",
+      "headline": "The hidden reliability layer in data centers: why physical connections matter more than ever",
+      "summary": "The infrastructure layer nobody measures until it fails",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-11-28T11:00:27+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Data Center\uc758 \uc228\uc740 \uc2e0\ub8b0\uc131 \uacc4\uce35: \ubb3c\ub9ac\uc801 \uc5f0\uacb0\uc774 \uadf8 \uc5b4\ub290 \ub54c\ubcf4\ub2e4 \uc911\uc694\ud55c \uc774\uc720",
+      "summary_ko": "\uc774\ub294 \uc7a5\uc560\uac00 \ubc1c\uc0dd\ud558\uae30 \uc804\uae4c\uc9c0 \uc544\ubb34\ub3c4 \uce21\uc815\ud558\uc9c0 \uc54a\ub294 \uc778\ud504\ub77c \uacc4\uce35\uc774\ub2e4.",
       "tags_ko": [
         "Data Center"
       ]
@@ -2813,86 +2883,14 @@
         "data center",
         "capacity"
       ]
-    },
-    {
-      "id": "e57e7f5abeab",
-      "headline": "Northern Europe Energy targets data center in Riihim\u00e4ki, Finland",
-      "summary": "Ixian plans 50MW project in Lapinlahti, SR-Kiinteist\u00f6t eyes development in Kauhava",
-      "url": "https://www.datacenterdynamics.com/en/news/northern-europe-energy-targets-data-center-in-riihim%C3%A4ki-finland/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-17T15:01:02+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "Northern Europe Energy, \ud540\ub780\ub4dc Riihim\u00e4ki data center \ucd94\uc9c4",
-      "summary_ko": "Ixian\uc740 Lapinlahti\uc5d0\uc11c 50MW \ud504\ub85c\uc81d\ud2b8\ub97c \uacc4\ud68d\ud558\uace0, SR-Kiinteist\u00f6t\ub294 Kauhava \uac1c\ubc1c\uc744 \uac80\ud1a0 \uc911\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Power"
-      ]
-    },
-    {
-      "id": "a6d50001c323",
-      "headline": "Google inks 50MW geothermal PPA with Quaise in Oregon",
-      "summary": "PPA to support Google's data centers in The Dalles",
-      "url": "https://www.datacenterdynamics.com/en/news/google-inks-50mw-geothermal-ppa-with-quaise-in-oregon/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-17T14:31:00+00:00",
-      "tags": [
-        "Google Cloud",
-        "Data Center"
-      ],
-      "headline_ko": "\uad6c\uae00, \uc624\ub9ac\uac74\uc5d0\uc11c Quaise\uc640 50MW \uc9c0\uc5f4 PPA \uccb4\uacb0",
-      "summary_ko": "\uc774\ubc88 PPA\ub294 The Dalles\uc5d0 \uc788\ub294 \uad6c\uae00 data center\ub97c \uc9c0\uc6d0\ud558\uae30 \uc704\ud55c \uac83\uc774\ub2e4.",
-      "tags_ko": [
-        "Google Cloud",
-        "data center"
-      ]
-    },
-    {
-      "id": "7f55671a89eb",
-      "headline": "The future of direct-to-die is dielectric",
-      "summary": "How two-phase accelerates next-gen cooling",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/the-future-of-direct-to-die-is-dielectric/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-17T13:30:56+00:00",
-      "tags": [
-        "Power"
-      ],
-      "headline_ko": "\ub2e4\uc774\ub809\ud2b8 \ud22c \ub2e4\uc774\uc758 \ubbf8\ub798\ub294 \uc720\uc804\uccb4\ub2e4",
-      "summary_ko": "2\uc0c1 \ubc29\uc2dd\uc774 \ucc28\uc138\ub300 \ub0c9\uac01\uc744 \uac00\uc18d\ud558\ub294 \ubc29\uc2dd\uc744 \ub2e4\ub8ec\ub2e4.",
-      "tags_ko": [
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "5317af619eb8",
-      "headline": "Data Center World Middle East",
-      "summary": "",
-      "url": "https://www.datacenterknowledge.com/events/data-center-world-middle-east",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-11-17T12:00:00+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Data Center World Middle East",
-      "summary_ko": "Data Center Knowledge\uac00 \uc804\ud55c Data Center World Middle East \uad00\ub828 \uce74\ub4dc\uc785\ub2c8\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-11-28T04:46:59.413768+00:00",
-    "cached": 148,
-    "translated": 12,
+    "generated_at": "2026-11-29T03:48:23.541738+00:00",
+    "cached": 157,
+    "translated": 3,
     "skipped": 0
   }
 }
