@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:48:15.891614+00:00",
+  "generated_at": "2026-11-30T04:18:47.825989+00:00",
   "article_count": 160,
   "articles": [
     {
@@ -16,6 +16,44 @@
       "headline_ko": "[\uc0b0\uc5c5 \ud589\uc0ac] 2026 \ub3d9\ubd80 data center \uac74\uc124 \ucd09\uc9c4",
       "summary_ko": "2026\ub144 \ub3d9\ubd80 \uc9c0\uc5ed\uc758 data center \uac74\uc124\uc744 \ucd09\uc9c4\ud558\ub294 \uc0b0\uc5c5 \ud589\uc0ac\uc785\ub2c8\ub2e4.",
       "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "b038e0771f09",
+      "headline": "CloudPe launches cloud region in Noida, India",
+      "summary": "Hosted in Yotta's data center",
+      "url": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-11-29T18:00:33+00:00",
+      "tags": [
+        "Data Center",
+        "Capacity"
+      ],
+      "headline_ko": "CloudPe, \uc778\ub3c4 \ub178\uc774\ub2e4\uc5d0 cloud region \ucd9c\uc2dc",
+      "summary_ko": "Yotta\uc758 data center\uc5d0\uc11c \ud638\uc2a4\ud305\ub41c\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "capacity"
+      ]
+    },
+    {
+      "id": "0fb66acdf8e0",
+      "headline": "AI data center developer Lian plans $500m IPO in London, UK",
+      "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-11-29T06:00:42+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center"
+      ],
+      "headline_ko": "AI data center \uac1c\ubc1c\uc0ac Lian, \uc601\uad6d \ub7f0\ub358\uc5d0\uc11c $500m IPO \uacc4\ud68d",
+      "summary_ko": "\ub8e9\uc148\ubd80\ub974\ud06c \uae30\uc5c5\uc740 BNP Paribas SA, Berenberg, Investec Plc, Societe Generale SA\uc640 \ud611\ub825\ud574 \uc774\ubc88 \uacf5\ubaa8\ub97c \uc8fc\uc120\ud55c\ub2e4.",
+      "tags_ko": [
+        "AI Infrastructure",
         "Data Center"
       ]
     },
@@ -2847,50 +2885,14 @@
         "Data Center",
         "Power"
       ]
-    },
-    {
-      "id": "fc9b59ba8c7a",
-      "headline": "Intersect signs 1.5GW transformer supply deal with Heron Power",
-      "summary": "Deliveries expected to commence in 2028",
-      "url": "https://www.datacenterdynamics.com/en/news/intersect-signs-15gw-transformer-supply-deal-with-heron-power/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-17T15:26:51+00:00",
-      "tags": [
-        "Power"
-      ],
-      "headline_ko": "Intersect, Heron Power\uc640 1.5GW \ubcc0\uc555\uae30 \uacf5\uae09 \uacc4\uc57d \uccb4\uacb0",
-      "summary_ko": "\ub0a9\ud488\uc740 2028\ub144\ubd80\ud130 \uc2dc\uc791\ub420 \uc608\uc815\uc774\ub2e4.",
-      "tags_ko": [
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "8d2d42327955",
-      "headline": "CBRE: Milan set to overtake Dublin as fifth-largest data center market in Europe by 2028",
-      "summary": "Milan could see 255MW of new capacity",
-      "url": "https://www.datacenterdynamics.com/en/news/cbre-milan-set-to-overtake-dublin-as-fifth-largest-data-center-market-in-europe-by-2028/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-17T15:21:18+00:00",
-      "tags": [
-        "Data Center",
-        "Capacity"
-      ],
-      "headline_ko": "CBRE: \ubc00\ub77c\ub178, 2028\ub144\uae4c\uc9c0 \ub354\ube14\ub9b0 \uc81c\uce58\uace0 \uc720\ub7fd 5\ub300 data center \uc2dc\uc7a5 \uc804\ub9dd",
-      "summary_ko": "\ubc00\ub77c\ub178\uc5d0\ub294 \ucd5c\ub300 255MW\uc758 \uc2e0\uaddc capacity\uac00 \ucd94\uac00\ub420 \uc804\ub9dd\uc774\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "capacity"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-11-29T03:48:23.541738+00:00",
-    "cached": 157,
-    "translated": 3,
+    "generated_at": "2026-11-30T04:18:54.226869+00:00",
+    "cached": 158,
+    "translated": 2,
     "skipped": 0
   }
 }
