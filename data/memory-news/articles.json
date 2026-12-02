@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-01T11:44:37.240247+00:00",
+  "generated_at": "2026-12-02T18:12:18.621763+00:00",
   "article_count": 80,
   "articles": [
+    {
+      "id": "bab3c0dac525",
+      "headline": "Global Top Five NAND Flash Suppliers\u2019 Combined Revenue Rose by 25.2% QoQ in 3Q26; Broad Price Hikes Helped Kioxia Reclaim Third Place, Says TrendForce",
+      "summary": "According to TrendForce\u2019s latest research on the memory sector, combined revenue for the top five publicly listed NAND Flash suppliers worldwide exceeded US$86.25 billion in 3Q26.",
+      "url": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+      "source": "TrendForce",
+      "source_id": "trendforce",
+      "published_at": "2026-12-02T07:37:59+00:00",
+      "tags": [
+        "NAND",
+        "Memory",
+        "Pricing"
+      ],
+      "headline_ko": "\uae00\ub85c\ubc8c \uc0c1\uc704 5\ub300 NAND Flash \uacf5\uae09\uc0ac\uc758 2026\ub144 3\ubd84\uae30 \ud569\uc0b0 \ub9e4\ucd9c\uc740 \uc804\ubd84\uae30 \ub300\ube44 25.2% \uc99d\uac00\ud588\uc73c\uba70, \uad11\ubc94\uc704\ud55c \uac00\uaca9 \uc778\uc0c1\uc73c\ub85c Kioxia\uac00 3\uc704\ub97c \ud0c8\ud658\ud588\ub2e4\uace0 TrendForce\uac00 \ubc1d\ud614\ub2e4",
+      "summary_ko": "TrendForce\uc758 \ucd5c\uc2e0 \uba54\ubaa8\ub9ac \ubd80\ubb38 \uc870\uc0ac\uc5d0 \ub530\ub974\uba74, 2026\ub144 3\ubd84\uae30 \uc804 \uc138\uacc4 \uc0c1\uc704 5\ub300 \uc0c1\uc7a5 NAND Flash \uacf5\uae09\uc0ac\uc758 \ud569\uc0b0 \ub9e4\ucd9c\uc740 862.5\uc5b5 \ub2ec\ub7ec\ub97c \ub118\uc5c8\ub2e4.",
+      "tags_ko": [
+        "NAND",
+        "\uba54\ubaa8\ub9ac",
+        "\uac00\uaca9"
+      ]
+    },
     {
       "id": "ae7f263b2c33",
       "headline": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce",
@@ -1460,29 +1481,12 @@
       "tags_ko": [
         "\uba54\ubaa8\ub9ac"
       ]
-    },
-    {
-      "id": "cb0a6041497c",
-      "headline": "SK hynix Presents a Full Lineup of Memory Solutions Optimized for AI Infrastructure at DTF 2026",
-      "summary": "\u25b2 The internal structure of the Scalable Data Server and the SK hynix products positioned in each area",
-      "url": "https://news.skhynix.com/en/dtf-2026-2/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-08-26T01:28:12+00:00",
-      "tags": [
-        "Memory"
-      ],
-      "headline_ko": "SK hynix, DTF 2026\uc5d0\uc11c AI \uc778\ud504\ub77c\uc5d0 \ucd5c\uc801\ud654\ub41c \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ud480 \ub77c\uc778\uc5c5 \ubc1c\ud45c",
-      "summary_ko": "Scalable Data Server\uc758 \ub0b4\ubd80 \uad6c\uc870\uc640 \uac01 \uc601\uc5ed\uc5d0 \ubc30\uce58\ub41c SK hynix \uc81c\ud488\uc744 \ubcf4\uc5ec\uc90d\ub2c8\ub2e4.",
-      "tags_ko": [
-        "\uba54\ubaa8\ub9ac"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-01T11:44:40.240068+00:00",
+    "generated_at": "2026-12-02T18:12:23.387363+00:00",
     "cached": 79,
     "translated": 1,
     "skipped": 0
