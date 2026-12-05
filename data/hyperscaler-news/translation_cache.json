@@ -13356,5 +13356,99 @@
       "Data Center",
       "\uc804\ub825"
     ]
+  },
+  "9045ba5aadbec73f0aeee106884bb63d2add7b9e": {
+    "headline_ko": "Rittal: Megawatt \uc804\ub825 \ubc0f \ub0c9\uac01",
+    "summary_ko": "Rittal\uc758 Megawatt \uc804\ub825 \ubc0f \ub0c9\uac01 \uad00\ub828 \ub0b4\uc6a9\uc774\ub2e4.",
+    "tags_ko": [
+      "Capacity",
+      "Power"
+    ]
+  },
+  "3f21e1e80ac387e1c77cb2f02672861dd2d482c7": {
+    "headline_ko": "Drax, \ub178\uc2a4\uc694\ud06c\uc154 Selby 2.6GW \ubc14\uc774\uc624\ub9e4\uc2a4 \ubc1c\uc804\uc18c\uc5d0 \uacc4\ud68d\ub41c data center \ub450\uace0 hyperscaler\uc640 \ub17c\uc758 \uc911 - \ubcf4\ub3c4",
+    "summary_ko": "\ud574\ub2f9 data center\ub294 2028\ub144 \uac00\ub3d9\ub420 \uac83\uc73c\ub85c \uc608\uc0c1\ub41c\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "\uc804\ub825"
+    ]
+  },
+  "5718d94057535640c242b7e1eaebc2d54e58583b": {
+    "headline_ko": "ACS/BlackRock\uc758 data center \uae30\uc5c5 Coravel, \ud14d\uc0ac\uc2a4 \ud3ec\ud2b8\uc6cc\uc2a4 \ucea0\ud37c\uc2a4\uc5d0 \ucd94\uac00 \uac74\ubb3c 2\ub3d9 \uac1c\ubc1c \uc2e0\uccad",
+    "summary_ko": "Coravel\uc740 \ud14d\uc0ac\uc2a4 \ud3ec\ud2b8\uc6cc\uc2a4\uc5d0\uc11c 5\uac1c \ub3d9 \uaddc\ubaa8 \ucea0\ud37c\uc2a4\ub97c \uacc4\ud68d \uc911\uc774\uba70, \uc774\ub984\uc774 \uacf5\uac1c\ub418\uc9c0 \uc54a\uc740 hyperscaler\uc5d0 \uc784\ub300\ud560 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "data center",
+      "colocation"
+    ]
+  },
+  "95d3aa11ea9b77def528c7d05d17a6122a7fb706": {
+    "headline_ko": "Fluidstack, \ud14d\uc0ac\uc2a4 Cameron County\uc5d0 data center \uac74\ubb3c 2\ub3d9 \uc2e0\uccad\uc11c \uc81c\ucd9c",
+    "summary_ko": "\ud574\ub2f9 \ud504\ub85c\uc81d\ud2b8\ub294 Harlingen\uc5d0 \uc704\uce58\ud55c\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "1e07db269f7501ed18d58cfbcb8b287808f6a058": {
+    "headline_ko": "Microsoft\uc640 Adani Group, \uc778\ub3c4 \ub3cc\ub808\ub77c data center \ud611\ub825",
+    "summary_ko": "\uc138\ubd80 \ub0b4\uc6a9\uc740 \uc544\uc9c1 \uacf5\uac1c\ub418\uc9c0 \uc54a\uc558\ub2e4.",
+    "tags_ko": [
+      "Azure",
+      "Data Center"
+    ]
+  },
+  "2c90145594e7cf744e02acb9b15daac1475f2b75": {
+    "headline_ko": "\uc804 CU Boulder \uad50\uc218 Kyri Baker, power grid \uc6b4\uc601\u00b7\uacc4\ud68d \uc5f0\uad6c \uc704\ud574 Google DeepMind\ub85c \uc774\ub3d9",
+    "summary_ko": "Kyri Baker\uac00 Google DeepMind\uc5d0 \uc815\uaddc\uc9c1\uc73c\ub85c \ud569\ub958\ud55c\ub2e4.",
+    "tags_ko": [
+      "Google Cloud",
+      "\uc804\ub825"
+    ]
+  },
+  "fe52e648224ac2a6fdf2a37ce032ddae4aa7f4ab": {
+    "headline_ko": "Google, \uc870\uc9c0\uc544\uc8fc Rincon data center \ud504\ub85c\uc81d\ud2b8 \ubd80\uc9c0 \ub9e4\uc785",
+    "summary_ko": "\uc870\uc9c0\uc544\uc8fc \ub0b4 \ub2e4\ub978 Google \ud504\ub85c\uc81d\ud2b8\uc5d0 \ud569\ub958\ud55c\ub2e4.",
+    "tags_ko": [
+      "Google Cloud",
+      "Data Center"
+    ]
+  },
+  "a3f50d1fd71c2c8fe7ae5db4a924b3ec370f52a5": {
+    "headline_ko": "AWS, data center \uac1c\ubc1c \uae30\uac04\uc744 12\uac1c\uc6d4\ub85c \ub2e8\ucd95",
+    "summary_ko": "\ucd5c\uc801\ud654 \ub178\ub825\uc73c\ub85c 750MW capacity\ub97c \ucd94\uac00 \ud655\ubcf4\ud588\ub2e4\uace0\ub3c4 \ubc1d\ud614\ub2e4.",
+    "tags_ko": [
+      "AWS",
+      "Data Center",
+      "Capacity"
+    ]
+  },
+  "0bf6806d2d4a166e5ce2b34007d43f42577abfba": {
+    "headline_ko": "Re:Invent 2026: AWS\uc758 AI \uacbd\uc7c1 \uc2b9\ub9ac \uc804\ub7b5",
+    "summary_ko": "\uce69, \ub124\ud2b8\uc6cc\ud06c, capacity, \uac74\uc124\uae4c\uc9c0 \ubaa8\ub4e0 \uc694\uc18c\uac00 \uc911\uc694\ud558\ub2e4.",
+    "tags_ko": [
+      "AWS",
+      "Capacity"
+    ]
+  },
+  "b8fc45feeff58e1a5a56d3992b79eaae8385b012": {
+    "headline_ko": "AMD, Ampere\uc758 Jeff Wittich\ub97c data center GPU \uc0ac\uc5c5 \ucd1d\uad04\ub85c \uc120\uc784",
+    "summary_ko": "\uc0c8 \uc5ed\ud560\uc5d0\uc11c Wittich\ub294 AMD Instinct \ub85c\ub4dc\ub9f5\uc744 \uc8fc\ub3c4\ud560 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "data center"
+    ]
+  },
+  "336960573921c3bd861674c81b501bbf6ee00254": {
+    "headline_ko": "SoftBank, \ud14d\uc0ac\uc2a4 Rockdale \uc678\uacfd \ub370\uc774\ud130 \uc13c\ud130 \ucea0\ud37c\uc2a4 \uac1c\ubc1c \ucd94\uc9c4",
+    "summary_ko": "SoftBank\ub294 \uc5ec\ub984\uc5d0 \uc61b \uc81c\ub828\uc18c \ubd80\uc9c0 4,700\uc5d0\uc774\ucee4\ub97c \ub9e4\uc785\ud588\uc73c\uba70, \uc774 \ud504\ub85c\uc81d\ud2b8\ub294 \uac00\uc2a4 \ubc1c\uc804 \uae30\ubc18\uc774 \ub420 \uac00\ub2a5\uc131\uc774 \ub192\ub2e4.",
+    "tags_ko": [
+      "data center"
+    ]
+  },
+  "13c6ae931d81ac7b7592c71b7790949f37152a06": {
+    "headline_ko": "ERock, \ud14d\uc0ac\uc2a4 data center\uc5d0 \uacc4\ud68d\ub41c 486MW bridge-to-grid \ud504\ub85c\uc81d\ud2b8\uc5d0 \ucc9c\uc5f0\uac00\uc2a4 \ubc1c\uc804\uae30 \uacf5\uae09",
+    "summary_ko": "Vistra, Diamondback Energy, Helix\uc758 \ud569\uc791\uc73c\ub85c \uac1c\ubc1c \uc911\uc778 \ud504\ub85c\uc81d\ud2b8\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "\uc804\ub825"
+    ]
   }
 }
