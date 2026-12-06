@@ -1,7 +1,77 @@
 {
-  "generated_at": "2026-12-05T04:29:32.887607+00:00",
+  "generated_at": "2026-12-06T04:01:42.895055+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "d56472eb0fb0",
+      "headline": "Oracle Announces Commitment to Absorb $300 Million in Rising Point Beach Energy Costs for Wisconsin Residents",
+      "summary": "Oracle Announces Commitment to Absorb $300 Million in Rising Point Beach Energy Costs for Wisconsin Residents",
+      "url": "https://www.oracle.com/news/announcement/oracle-announces-commitment-to-absorb-rising-point-beach-energy-costs-2026-10-02/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-06T04:01:38.388528+00:00",
+      "tags": [
+        "Oracle",
+        "Power"
+      ],
+      "headline_ko": "Oracle, \uc704\uc2a4\ucf58\uc2e0 \uc8fc\ubbfc\uc744 \uc704\ud55c Point Beach \uc5d0\ub108\uc9c0 \ube44\uc6a9 \uc0c1\uc2b9\ubd84 3\uc5b5 \ub2ec\ub7ec \ubd80\ub2f4\ud558\uaca0\ub2e4\uace0 \ubc1c\ud45c",
+      "summary_ko": "Oracle\uc774 \uc704\uc2a4\ucf58\uc2e0 \uc8fc\ubbfc\uc744 \uc704\ud55c Point Beach \uc5d0\ub108\uc9c0 \ube44\uc6a9 \uc0c1\uc2b9\ubd84 3\uc5b5 \ub2ec\ub7ec\ub97c \ubd80\ub2f4\ud558\uaca0\ub2e4\uace0 \ubc1c\ud45c\ud588\ub2e4.",
+      "tags_ko": [
+        "Oracle",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "c981ca26d4fd",
+      "headline": "Union Workers Power Project Jupiter\u2014and New Mexico\u2019s Future",
+      "summary": "Union Workers Power Project Jupiter\u2014and New Mexico\u2019s Future",
+      "url": "https://www.oracle.com/news/announcement/blog/union-workers-power-project-jupiter-and-new-mexicos-future-2026-09-29/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-06T04:01:38.388528+00:00",
+      "tags": [
+        "Power"
+      ],
+      "headline_ko": "\ub178\uc870 \uadfc\ub85c\uc790\ub4e4\uc774 Project Jupiter\uc640 \ub274\uba55\uc2dc\ucf54\uc758 \ubbf8\ub798\ub97c \ub4b7\ubc1b\uce68\ud55c\ub2e4",
+      "summary_ko": "\ub178\uc870 \uadfc\ub85c\uc790\ub4e4\uc774 Project Jupiter\uc640 \ub274\uba55\uc2dc\ucf54\uc758 \ubbf8\ub798\ub97c \ub4b7\ubc1b\uce68\ud55c\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "4b775d1b4a02",
+      "headline": "The Data Center Backlash Has a Playbook",
+      "summary": "The Data Center Backlash Has a Playbook",
+      "url": "https://www.datacenterfrontier.com/machine-learning/podcast/55420631/the-data-center-backlash-has-a-playbook",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-06T04:01:38.388528+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Data Center \ubc18\ubc1c, \ub300\uc751 \ub9e4\ub274\uc5bc \uc788\ub2e4",
+      "summary_ko": "Data Center \ubc18\ubc1c\uc5d0\ub294 \ub300\uc751 \ub9e4\ub274\uc5bc\uc774 \uc788\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "abe2ecb5a05e",
+      "headline": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "summary": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
+      "url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-05T15:00:49+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Nocera, GetWorks\u00b7Archi Home\uacfc \ud611\ub825\ud574 \uc77c\ubcf8\uc5d0 \ucee8\ud14c\uc774\ub108\ud615 data center \uad6c\ucd95",
+      "summary_ko": "\uc774\ub4e4 \uae30\uc5c5\uc740 Kushiro\uc758 \uc720\uc0ac\ud55c GetWorks \uacc4\uc57d\uc5d0 \uc774\uc5b4 Ehime\uc758 \uc81c\uc9c0 \uacf5\uc7a5\uc744 \ub300\uc0c1\uc73c\ub85c \ud55c\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
     {
       "id": "d88dcc91fd5b",
       "headline": "US Rises Again as Synergy Updates Its Ranking of Hyperscale Data Center Locations",
@@ -2851,90 +2921,14 @@
         "Capacity",
         "Power"
       ]
-    },
-    {
-      "id": "9a6c4e4cbd3c",
-      "headline": "Oracle Issues RFP for 2 GW of Renewable Energy in New Mexico",
-      "summary": "Oracle Issues RFP for 2 GW of Renewable Energy in New Mexico",
-      "url": "https://www.oracle.com/news/announcement/oracle-issues-rfp-for-2gw-of-renewable-energy-2026-09-08/",
-      "source": "Oracle AI Data Centers",
-      "source_id": "oracle_ai_data_centers",
-      "published_at": "2026-11-22T03:16:30.412389+00:00",
-      "tags": [
-        "Oracle",
-        "Capacity",
-        "Power"
-      ],
-      "headline_ko": "Oracle, \ub274\uba55\uc2dc\ucf54\uc5d0\uc11c 2 GW \uc7ac\uc0dd\uc5d0\ub108\uc9c0 RFP \ubc1c\ud589",
-      "summary_ko": "Oracle\uc774 \ub274\uba55\uc2dc\ucf54\uc5d0\uc11c 2 GW \uc7ac\uc0dd\uc5d0\ub108\uc9c0\uc5d0 \ub300\ud55c RFP\ub97c \ubc1c\ud589\ud588\ub2e4.",
-      "tags_ko": [
-        "Oracle",
-        "Capacity",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "bdb95147cdf2",
-      "headline": "Oracle and Bloom Energy Announce $400,000 in Support for Roadrunner Food Bank to Expand Food Access in Santa Teresa and Sunland Park",
-      "summary": "Oracle and Bloom Energy Announce $400,000 in Support for Roadrunner Food Bank to Expand Food Access in Santa Teresa and Sunland Park",
-      "url": "https://www.oracle.com/news/announcement/oracle-and-bloom-energy-announce-support-for-roadrunner-food-bank-2026-09-03/",
-      "source": "Oracle AI Data Centers",
-      "source_id": "oracle_ai_data_centers",
-      "published_at": "2026-11-22T03:16:30.412389+00:00",
-      "tags": [
-        "Oracle",
-        "Power"
-      ],
-      "headline_ko": "Oracle\uc640 Bloom Energy, Roadrunner Food Bank\uc5d0 40\ub9cc \ub2ec\ub7ec \uc9c0\uc6d0 \ubc1c\ud45c\u2026 Santa Teresa\uc640 Sunland Park \uc2dd\ud488 \uc811\uadfc\uc131 \ud655\ub300",
-      "summary_ko": "Oracle\uc640 Bloom Energy\uac00 Santa Teresa\uc640 Sunland Park\uc758 \uc2dd\ud488 \uc811\uadfc\uc131 \ud655\ub300\ub97c \uc704\ud574 Roadrunner Food Bank\uc5d0 40\ub9cc \ub2ec\ub7ec \uc9c0\uc6d0\uc744 \ubc1c\ud45c\ud588\ub2e4.",
-      "tags_ko": [
-        "Oracle",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "2df5773f1ef8",
-      "headline": "The work came home: How local expertise is helping build AI infrastructure at Project Jupiter",
-      "summary": "The work came home: How local expertise is helping build AI infrastructure at Project Jupiter",
-      "url": "https://www.oracle.com/news/announcement/blog/the-work-came-home-2026-09-01/",
-      "source": "Oracle AI Data Centers",
-      "source_id": "oracle_ai_data_centers",
-      "published_at": "2026-11-22T03:16:30.412389+00:00",
-      "tags": [
-        "AI Infrastructure"
-      ],
-      "headline_ko": "\uc77c\uac10\uc774 \uace0\ud5a5\uc73c\ub85c \ub3cc\uc544\uc624\ub2e4: \uc9c0\uc5ed \uc804\ubb38\uc131\uc774 Project Jupiter\uc758 AI infrastructure \uad6c\ucd95\uc744 \ub3d5\ub294 \ubc29\ubc95",
-      "summary_ko": "\uc9c0\uc5ed \uc804\ubb38\uc131\uc774 Project Jupiter\uc758 AI infrastructure \uad6c\ucd95\uc744 \uc5b4\ub5bb\uac8c \uc9c0\uc6d0\ud558\ub294\uc9c0 \ub2e4\ub8ec\ub2e4.",
-      "tags_ko": [
-        "AI Infrastructure"
-      ]
-    },
-    {
-      "id": "0b2ac81f10f3",
-      "headline": "Securing the turbine is only half the battle: the emissions monitoring path to data center power",
-      "summary": "Demonstrating compliance is what turns it into power",
-      "url": "https://www.datacenterdynamics.com/en/opinions/securing-the-turbine-is-only-half-the-battle-the-emissions-monitoring-path-to-data-center-power/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-21T11:00:28+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "\ud130\ube48 \ud655\ubcf4\ub294 \uc808\ubc18\uc758 \uc2f8\uc6c0\uc77c \ubfd0: data center \uc804\ub825\uc73c\ub85c \uac00\ub294 \ubc30\ucd9c \ubaa8\ub2c8\ud130\ub9c1 \uacbd\ub85c",
-      "summary_ko": "\uaddc\uc815 \uc900\uc218\ub97c \uc785\uc99d\ud574\uc57c \ube44\ub85c\uc18c \uc804\ub825\uc73c\ub85c \uc804\ud658\ub41c\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-05T04:29:56.090023+00:00",
-    "cached": 148,
-    "translated": 12,
+    "generated_at": "2026-12-06T04:01:44.586957+00:00",
+    "cached": 159,
+    "translated": 1,
     "skipped": 0
   }
 }
