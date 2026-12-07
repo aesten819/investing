@@ -1,7 +1,83 @@
 {
-  "generated_at": "2026-12-06T04:01:42.895055+00:00",
+  "generated_at": "2026-12-07T04:20:43.844559+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "9a6c4e4cbd3c",
+      "headline": "Oracle Issues RFP for 2 GW of Renewable Energy in New Mexico",
+      "summary": "Oracle Issues RFP for 2 GW of Renewable Energy in New Mexico",
+      "url": "https://www.oracle.com/news/announcement/oracle-issues-rfp-for-2gw-of-renewable-energy-2026-09-08/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-07T04:20:40.117310+00:00",
+      "tags": [
+        "Oracle",
+        "Capacity",
+        "Power"
+      ],
+      "headline_ko": "Oracle, \ub274\uba55\uc2dc\ucf54\uc5d0\uc11c 2 GW \uc7ac\uc0dd\uc5d0\ub108\uc9c0 RFP \ubc1c\ud589",
+      "summary_ko": "Oracle\uc774 \ub274\uba55\uc2dc\ucf54\uc5d0\uc11c 2 GW \uc7ac\uc0dd\uc5d0\ub108\uc9c0\uc5d0 \ub300\ud55c RFP\ub97c \ubc1c\ud589\ud588\ub2e4.",
+      "tags_ko": [
+        "Oracle",
+        "Capacity",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "bdb95147cdf2",
+      "headline": "Oracle and Bloom Energy Announce $400,000 in Support for Roadrunner Food Bank to Expand Food Access in Santa Teresa and Sunland Park",
+      "summary": "Oracle and Bloom Energy Announce $400,000 in Support for Roadrunner Food Bank to Expand Food Access in Santa Teresa and Sunland Park",
+      "url": "https://www.oracle.com/news/announcement/oracle-and-bloom-energy-announce-support-for-roadrunner-food-bank-2026-09-03/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-07T04:20:40.117310+00:00",
+      "tags": [
+        "Oracle",
+        "Power"
+      ],
+      "headline_ko": "Oracle\uc640 Bloom Energy, Roadrunner Food Bank\uc5d0 40\ub9cc \ub2ec\ub7ec \uc9c0\uc6d0 \ubc1c\ud45c\u2026 Santa Teresa\uc640 Sunland Park \uc2dd\ud488 \uc811\uadfc\uc131 \ud655\ub300",
+      "summary_ko": "Oracle\uc640 Bloom Energy\uac00 Santa Teresa\uc640 Sunland Park\uc758 \uc2dd\ud488 \uc811\uadfc\uc131 \ud655\ub300\ub97c \uc704\ud574 Roadrunner Food Bank\uc5d0 40\ub9cc \ub2ec\ub7ec \uc9c0\uc6d0\uc744 \ubc1c\ud45c\ud588\ub2e4.",
+      "tags_ko": [
+        "Oracle",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "2df5773f1ef8",
+      "headline": "The work came home: How local expertise is helping build AI infrastructure at Project Jupiter",
+      "summary": "The work came home: How local expertise is helping build AI infrastructure at Project Jupiter",
+      "url": "https://www.oracle.com/news/announcement/blog/the-work-came-home-2026-09-01/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-07T04:20:40.117310+00:00",
+      "tags": [
+        "AI Infrastructure"
+      ],
+      "headline_ko": "\uc77c\uac10\uc774 \uace0\ud5a5\uc73c\ub85c \ub3cc\uc544\uc624\ub2e4: \uc9c0\uc5ed \uc804\ubb38\uc131\uc774 Project Jupiter\uc758 AI infrastructure \uad6c\ucd95\uc744 \ub3d5\ub294 \ubc29\ubc95",
+      "summary_ko": "\uc9c0\uc5ed \uc804\ubb38\uc131\uc774 Project Jupiter\uc758 AI infrastructure \uad6c\ucd95\uc744 \uc5b4\ub5bb\uac8c \uc9c0\uc6d0\ud558\ub294\uc9c0 \ub2e4\ub8ec\ub2e4.",
+      "tags_ko": [
+        "AI Infrastructure"
+      ]
+    },
+    {
+      "id": "1383dacf8433",
+      "headline": "Why every CFO in the data center industry is suddenly worried about energy",
+      "summary": "An immense energy challenge",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-06T11:00:36+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "data center \uc5c5\uacc4\uc758 \ubaa8\ub4e0 CFO\uac00 \uac11\uc790\uae30 \uc5d0\ub108\uc9c0\ub97c \uac71\uc815\ud558\ub294 \uc774\uc720",
+      "summary_ko": "\ub9c9\ub300\ud55c \uc5d0\ub108\uc9c0 \uacfc\uc81c\uac00 \uc81c\uae30\ub418\uace0 \uc788\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "\uc804\ub825"
+      ]
+    },
     {
       "id": "d56472eb0fb0",
       "headline": "Oracle Announces Commitment to Absorb $300 Million in Rising Point Beach Energy Costs for Wisconsin Residents",
@@ -2847,86 +2923,12 @@
         "\uc804\ub825",
         "Colocation"
       ]
-    },
-    {
-      "id": "8c7a697c6c0c",
-      "headline": "Why the next phase of the data center buildout runs on light",
-      "summary": "Copper is running out of reach",
-      "url": "https://www.datacenterdynamics.com/en/opinions/why-the-next-phase-of-the-data-center-buildout-runs-on-light/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-22T15:00:32+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ub370\uc774\ud130\uc13c\ud130 \uad6c\ucd95\uc758 \ub2e4\uc74c \ub2e8\uacc4\ub294 \uc65c \ube5b\uc73c\ub85c \uc791\ub3d9\ud558\ub294\uac00",
-      "summary_ko": "\uad6c\ub9ac \uc0ac\uc6a9\uc740 \ud55c\uacc4\uc5d0 \ub2e4\ub2e4\ub974\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "4b6567616a21",
-      "headline": "How Project Jupiter\u2019s Self-Supplied Power Plan Can Benefit New Mexico Utility Customers",
-      "summary": "How Project Jupiter\u2019s Self-Supplied Power Plan Can Benefit New Mexico Utility Customers",
-      "url": "https://www.oracle.com/news/announcement/blog/how-project-jupiters-self-supplied-power-plan-can-benefit-new-mexico-utility-customers-2026-10-22/",
-      "source": "Oracle AI Data Centers",
-      "source_id": "oracle_ai_data_centers",
-      "published_at": "2026-11-22T03:16:30.412389+00:00",
-      "tags": [
-        "Power"
-      ],
-      "headline_ko": "Project Jupiter\uc758 \uc790\uccb4 \uc804\ub825 \uacf5\uae09 \uacc4\ud68d\uc774 \ub274\uba55\uc2dc\ucf54 \uc720\ud2f8\ub9ac\ud2f0 \uace0\uac1d\uc5d0\uac8c \ub3c4\uc6c0\uc774 \ub420 \uc218 \uc788\ub294 \ubc29\ubc95",
-      "summary_ko": "Project Jupiter\uc758 \uc790\uccb4 \uc804\ub825 \uacf5\uae09 \uacc4\ud68d\uc774 \ub274\uba55\uc2dc\ucf54 \uc720\ud2f8\ub9ac\ud2f0 \uace0\uac1d\uc5d0\uac8c \uc5b4\ub5a4 \uc774\uc810\uc744 \uc904 \uc218 \uc788\ub294\uc9c0 \ub2e4\ub8ec\ub2e4.",
-      "tags_ko": [
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "dd1528bc6a8f",
-      "headline": "Oracle Commits $100,000 for Abilene Educators and Expands Data Center Career Pathways",
-      "summary": "Oracle Commits $100,000 for Abilene Educators and Expands Data Center Career Pathways",
-      "url": "https://www.oracle.com/news/announcement/oracle-supports-abilene-educators-and-expands-data-center-career-pathways-2026-09-17/",
-      "source": "Oracle AI Data Centers",
-      "source_id": "oracle_ai_data_centers",
-      "published_at": "2026-11-22T03:16:30.412389+00:00",
-      "tags": [
-        "Oracle",
-        "Data Center"
-      ],
-      "headline_ko": "Oracle, Abilene \uad50\uc721\uc790 \uc9c0\uc6d0\uc5d0 10\ub9cc \ub2ec\ub7ec \uc57d\uc815\ud558\uace0 data center \ucee4\ub9ac\uc5b4 \uacbd\ub85c \ud655\ub300",
-      "summary_ko": "Oracle\uc774 Abilene \uad50\uc721\uc790\ub4e4\uc744 \uc704\ud574 10\ub9cc \ub2ec\ub7ec\ub97c \uc9c0\uc6d0\ud558\uace0 data center \ucee4\ub9ac\uc5b4 \uacbd\ub85c\ub97c \ud655\ub300\ud55c\ub2e4.",
-      "tags_ko": [
-        "Oracle",
-        "Data Center"
-      ]
-    },
-    {
-      "id": "62c39b5d6f6a",
-      "headline": "Oracle Invests in More Than 1.7 GW of Carbon-Free Electricity to Support AI Growth and Strengthen the Texas Grid",
-      "summary": "Oracle Invests in More Than 1.7 GW of Carbon-Free Electricity to Support AI Growth and Strengthen the Texas Grid",
-      "url": "https://www.oracle.com/news/announcement/oracle-invests-in-more-than-1.7-gw-of-carbon-free-electricity-to-support-ai-growth-and-strengthen-the-texas-grid-2026-08-15/",
-      "source": "Oracle AI Data Centers",
-      "source_id": "oracle_ai_data_centers",
-      "published_at": "2026-11-22T03:16:30.412389+00:00",
-      "tags": [
-        "Oracle",
-        "Capacity",
-        "Power"
-      ],
-      "headline_ko": "Oracle, AI \uc131\uc7a5 \uc9c0\uc6d0\uacfc \ud14d\uc0ac\uc2a4 \uc804\ub825\ub9dd \uac15\ud654 \uc704\ud574 1.7 GW \uc774\uc0c1 \ubb34\ud0c4\uc18c \uc804\ub825\uc5d0 \ud22c\uc790",
-      "summary_ko": "Oracle\uc774 AI \uc131\uc7a5\uc744 \uc9c0\uc6d0\ud558\uace0 \ud14d\uc0ac\uc2a4 \uc804\ub825\ub9dd\uc744 \uac15\ud654\ud558\uae30 \uc704\ud574 1.7 GW \uc774\uc0c1\uc758 \ubb34\ud0c4\uc18c \uc804\ub825\uc5d0 \ud22c\uc790\ud55c\ub2e4.",
-      "tags_ko": [
-        "Oracle",
-        "Capacity",
-        "Power"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-06T04:01:44.586957+00:00",
+    "generated_at": "2026-12-07T04:20:46.766005+00:00",
     "cached": 159,
     "translated": 1,
     "skipped": 0
