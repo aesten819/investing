@@ -1,7 +1,388 @@
 {
-  "generated_at": "2026-12-07T04:20:43.844559+00:00",
+  "generated_at": "2026-12-08T08:18:34.008515+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "4b6567616a21",
+      "headline": "How Project Jupiter\u2019s Self-Supplied Power Plan Can Benefit New Mexico Utility Customers",
+      "summary": "How Project Jupiter\u2019s Self-Supplied Power Plan Can Benefit New Mexico Utility Customers",
+      "url": "https://www.oracle.com/news/announcement/blog/how-project-jupiters-self-supplied-power-plan-can-benefit-new-mexico-utility-customers-2026-10-22/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-08T08:18:29.098836+00:00",
+      "tags": [
+        "Power"
+      ],
+      "headline_ko": "Project Jupiter\uc758 \uc790\uccb4 \uc804\ub825 \uacf5\uae09 \uacc4\ud68d\uc774 \ub274\uba55\uc2dc\ucf54 \uc720\ud2f8\ub9ac\ud2f0 \uace0\uac1d\uc5d0\uac8c \ub3c4\uc6c0\uc774 \ub420 \uc218 \uc788\ub294 \ubc29\ubc95",
+      "summary_ko": "Project Jupiter\uc758 \uc790\uccb4 \uc804\ub825 \uacf5\uae09 \uacc4\ud68d\uc774 \ub274\uba55\uc2dc\ucf54 \uc720\ud2f8\ub9ac\ud2f0 \uace0\uac1d\uc5d0\uac8c \uc5b4\ub5a4 \uc774\uc810\uc744 \uc904 \uc218 \uc788\ub294\uc9c0 \ub2e4\ub8ec\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "dd1528bc6a8f",
+      "headline": "Oracle Commits $100,000 for Abilene Educators and Expands Data Center Career Pathways",
+      "summary": "Oracle Commits $100,000 for Abilene Educators and Expands Data Center Career Pathways",
+      "url": "https://www.oracle.com/news/announcement/oracle-supports-abilene-educators-and-expands-data-center-career-pathways-2026-09-17/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-08T08:18:29.098836+00:00",
+      "tags": [
+        "Oracle",
+        "Data Center"
+      ],
+      "headline_ko": "Oracle, Abilene \uad50\uc721\uc790 \uc9c0\uc6d0\uc5d0 10\ub9cc \ub2ec\ub7ec \uc57d\uc815\ud558\uace0 data center \ucee4\ub9ac\uc5b4 \uacbd\ub85c \ud655\ub300",
+      "summary_ko": "Oracle\uc774 Abilene \uad50\uc721\uc790\ub4e4\uc744 \uc704\ud574 10\ub9cc \ub2ec\ub7ec\ub97c \uc9c0\uc6d0\ud558\uace0 data center \ucee4\ub9ac\uc5b4 \uacbd\ub85c\ub97c \ud655\ub300\ud55c\ub2e4.",
+      "tags_ko": [
+        "Oracle",
+        "Data Center"
+      ]
+    },
+    {
+      "id": "62c39b5d6f6a",
+      "headline": "Oracle Invests in More Than 1.7 GW of Carbon-Free Electricity to Support AI Growth and Strengthen the Texas Grid",
+      "summary": "Oracle Invests in More Than 1.7 GW of Carbon-Free Electricity to Support AI Growth and Strengthen the Texas Grid",
+      "url": "https://www.oracle.com/news/announcement/oracle-invests-in-more-than-1.7-gw-of-carbon-free-electricity-to-support-ai-growth-and-strengthen-the-texas-grid-2026-08-15/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-08T08:18:29.098836+00:00",
+      "tags": [
+        "Oracle",
+        "Capacity",
+        "Power"
+      ],
+      "headline_ko": "Oracle, AI \uc131\uc7a5 \uc9c0\uc6d0\uacfc \ud14d\uc0ac\uc2a4 \uc804\ub825\ub9dd \uac15\ud654 \uc704\ud574 1.7 GW \uc774\uc0c1 \ubb34\ud0c4\uc18c \uc804\ub825\uc5d0 \ud22c\uc790",
+      "summary_ko": "Oracle\uc774 AI \uc131\uc7a5\uc744 \uc9c0\uc6d0\ud558\uace0 \ud14d\uc0ac\uc2a4 \uc804\ub825\ub9dd\uc744 \uac15\ud654\ud558\uae30 \uc704\ud574 1.7 GW \uc774\uc0c1\uc758 \ubb34\ud0c4\uc18c \uc804\ub825\uc5d0 \ud22c\uc790\ud55c\ub2e4.",
+      "tags_ko": [
+        "Oracle",
+        "Capacity",
+        "Power"
+      ]
+    },
+    {
+      "id": "2d7df26dc6a6",
+      "headline": "VEIR's superconducting data center campus",
+      "summary": "VEIR's superconducting data center campus",
+      "url": "https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-08T08:18:29.098836+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "VEIR\uc758 \ucd08\uc804\ub3c4 data center \ucea0\ud37c\uc2a4",
+      "summary_ko": "VEIR\uc758 \ucd08\uc804\ub3c4 data center \ucea0\ud37c\uc2a4\uc785\ub2c8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "febf2d245878",
+      "headline": "High Performance, Low Carbon: Cooling Solutions for the Future",
+      "summary": "High Performance, Low Carbon: Cooling Solutions for the Future",
+      "url": "https://www.datacenterfrontier.com/sponsored/whitepaper/55423424/high-performance-low-carbon-cooling-solutions-for-the-future",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-08T08:18:29.098836+00:00",
+      "tags": [
+        "Power"
+      ],
+      "headline_ko": "\uace0\uc131\ub2a5, \uc800\ud0c4\uc18c: \ubbf8\ub798\ub97c \uc704\ud55c \ub0c9\uac01 \uc194\ub8e8\uc158",
+      "summary_ko": "\uace0\uc131\ub2a5\uacfc \uc800\ud0c4\uc18c\ub97c \uc704\ud55c \ubbf8\ub798\uc758 \ub0c9\uac01 \uc194\ub8e8\uc158\uc744 \ub2e4\ub8ec\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "d4297965ec3e",
+      "headline": "Who Owns the Loop? Designing Liquid Cooling for Day 2 and Beyond",
+      "summary": "Who Owns the Loop? Designing Liquid Cooling for Day 2 and Beyond",
+      "url": "https://www.datacenterfrontier.com/home/podcast/55423433/who-owns-the-loop-designing-liquid-cooling-for-day-2-and-beyond",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-08T08:18:29.098836+00:00",
+      "tags": [
+        "Power"
+      ],
+      "headline_ko": "\ub8e8\ud504\ub294 \ub204\uac00 \uc18c\uc720\ud558\ub294\uac00? Day 2 \uc774\ud6c4\ub97c \uc704\ud55c liquid cooling \uc124\uacc4",
+      "summary_ko": "\ub8e8\ud504 \uc18c\uc720\uad8c\uacfc Day 2 \uc774\ud6c4 \uc6b4\uc601\uc744 \uace0\ub824\ud55c liquid cooling \uc124\uacc4\ub97c \ub2e4\ub8ec\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "e2bf356656dc",
+      "headline": "Building the intelligent data center",
+      "summary": "This report examines how the value of intelligent operations is evolving and how operator priorities are shifting",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T17:19:55+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\uc9c0\ub2a5\ud615 data center \uad6c\ucd95",
+      "summary_ko": "\ubcf8 \ubcf4\uace0\uc11c\ub294 \uc9c0\ub2a5\ud615 \uc6b4\uc601\uc758 \uac00\uce58\uac00 \uc5b4\ub5bb\uac8c \ubcc0\ud654\ud558\uace0 \uc6b4\uc601\uc790\uc758 \uc6b0\uc120\uc21c\uc704\uac00 \uc5b4\ub5bb\uac8c \uc774\ub3d9\ud558\ub294\uc9c0 \uc0b4\ud3b4\ubcf8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "a75a887f34be",
+      "headline": "An introduction to 800VDC in the data center",
+      "summary": "The industry is rushing to embrace high-power solutions, but standards, protection methods, and operating practices are still catching up",
+      "url": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T17:08:41+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "data center\uc758 800VDC \uc18c\uac1c",
+      "summary_ko": "\uc5c5\uacc4\ub294 \uace0\uc804\ub825 \uc194\ub8e8\uc158 \ub3c4\uc785\uc5d0 \uc18d\ub3c4\ub97c \ub0b4\uace0 \uc788\uc9c0\ub9cc \ud45c\uc900, \ubcf4\ud638 \ubc29\uc2dd, \uc6b4\uc601 \uad00\ud589\uc740 \uc544\uc9c1 \ub530\ub77c\uac00\ub294 \uc911\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "b4c661fb4d82",
+      "headline": "Total data center integrity in the AI era",
+      "summary": "An integrated management system for security, quality, and reliability",
+      "url": "https://www.datacenterdynamics.com/en/opinions/total-data-center-integrity-in-the-ai-era/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T17:01:02+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "AI \uc2dc\ub300 \ub370\uc774\ud130\uc13c\ud130\uc758 \ud1b5\ud569 \ubb34\uacb0\uc131",
+      "summary_ko": "\ubcf4\uc548, \ud488\uc9c8, \uc2e0\ub8b0\uc131\uc744 \uc704\ud55c \ud1b5\ud569 \uad00\ub9ac \uc2dc\uc2a4\ud15c\uc785\ub2c8\ub2e4.",
+      "tags_ko": [
+        "\ub370\uc774\ud130\uc13c\ud130"
+      ]
+    },
+    {
+      "id": "3beb05a7f24c",
+      "headline": "NTT Data turns to debt and equity markets to fund data center projects",
+      "summary": "Firm has previously relied on balance sheet to finance build-out",
+      "url": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T16:52:54+00:00",
+      "tags": [
+        "Data Center",
+        "Financing"
+      ],
+      "headline_ko": "NTT Data, data center \ud504\ub85c\uc81d\ud2b8 \uc790\uae08 \uc870\ub2ec \uc704\ud574 \ucc44\uad8c\u00b7\uc8fc\uc2dd\uc2dc\uc7a5 \ud65c\uc6a9",
+      "summary_ko": "\uc774 \ud68c\uc0ac\ub294 \uadf8\ub3d9\uc548 data center \uad6c\ucd95 \uc790\uae08\uc744 \uc790\uccb4 \uc7ac\ubb34\ub85c \uc870\ub2ec\ud574 \uc654\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "\uc790\uae08 \uc870\ub2ec"
+      ]
+    },
+    {
+      "id": "f1176e981b23",
+      "headline": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
+      "summary": "Successful applicants would serve as an \u201con-the-ground presence\u201d in the communities where Anthropic\u2019s data centers are built and operated",
+      "url": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T16:45:12+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Anthropic, \ud638\uc8fc\u00b7\uce90\ub098\ub2e4\u00b7\ubbf8\uad6d\uc5d0\uc11c data center \ucee4\ubba4\ub2c8\ud2f0 \ucc38\uc5ec \ub9e4\ub2c8\uc800 \ucc44\uc6a9",
+      "summary_ko": "\ud569\uaca9\uc790\ub294 Anthropic\uc758 data center\uac00 \uac74\uc124\u00b7\uc6b4\uc601\ub418\ub294 \uc9c0\uc5ed\uc0ac\ud68c\uc5d0\uc11c '\ud604\uc7a5 \uc874\uc7ac' \uc5ed\ud560\uc744 \ub9e1\uac8c \ub41c\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "458ca2c312b0",
+      "headline": "Ko\u00e7 to acquire majority stake in data center cooling company G\u00fcntner",
+      "summary": "Company hopes water stress concerns will lead to more dry cooling system sales",
+      "url": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T15:50:33+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "Ko\u00e7, data center cooling \uae30\uc5c5 G\u00fcntner \uc9c0\ubd84 \uacfc\ubc18 \uc778\uc218",
+      "summary_ko": "\ud68c\uc0ac\ub294 \ubb3c \ubd80\uc871 \uc6b0\ub824\uac00 dry cooling system \ud310\ub9e4 \uc99d\uac00\ub85c \uc774\uc5b4\uc9c0\uae30\ub97c \uae30\ub300\ud55c\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "574bdebde059",
+      "headline": "Nebius adds ex-Vantage duo to data center leadership team",
+      "summary": "Will help lead neocloud's data center expansion",
+      "url": "https://www.datacenterdynamics.com/en/news/nebius-adds-ex-vantage-duo-to-data-center-leadership-team/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T15:39:29+00:00",
+      "tags": [
+        "Data Center",
+        "Neocloud"
+      ],
+      "headline_ko": "Nebius, Vantage \ucd9c\uc2e0 \ub450 \uc778\uc0ac\ub97c data center \ub9ac\ub354\uc2ed \ud300\uc5d0 \uc601\uc785",
+      "summary_ko": "neocloud\uc758 data center \ud655\uc7a5\uc744 \uc774\ub044\ub294 \ub370 \uae30\uc5ec\ud560 \uc804\ub9dd\uc785\ub2c8\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "neocloud"
+      ]
+    },
+    {
+      "id": "973a0fad260f",
+      "headline": "Verizon snaps up Fidium for $6.5bn in fiber push, also secures $1.5bn deal to buy Array's C-Band spectrum",
+      "summary": "A double deal that Verizon says will bolster mobile capacity and expand its fiber footprint",
+      "url": "https://www.datacenterdynamics.com/en/news/verizon-snaps-up-fidium-for-65bn-in-fiber-push-also-secures-15bn-deal-to-buy-arrays-c-band-spectrum/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T15:33:00+00:00",
+      "tags": [
+        "Capacity"
+      ],
+      "headline_ko": "Verizon, \uad11\uc12c\uc720 \ud655\uc7a5 \ucd94\uc9c4 \uc704\ud574 Fidium\uc744 65\uc5b5 \ub2ec\ub7ec\uc5d0 \uc778\uc218\u2026 Array\uc758 C-Band \uc2a4\ud399\ud2b8\ub7fc\ub3c4 15\uc5b5 \ub2ec\ub7ec\uc5d0 \ub9e4\uc218 \uacc4\uc57d",
+      "summary_ko": "Verizon\uc740 \uc774\ubc88 \uc774\uc911 \uacc4\uc57d\uc774 \ubaa8\ubc14\uc77c capacity\ub97c \uac15\ud654\ud558\uace0 fiber footprint\ub97c \ud655\uc7a5\ud560 \uac83\uc774\ub77c\uace0 \ubc1d\ud614\ub2e4.",
+      "tags_ko": [
+        "Capacity"
+      ]
+    },
+    {
+      "id": "770bb360906d",
+      "headline": "Norwegian state administrator voids planning permit for GreenScale's \u20ac2.4bn Tonstad data center",
+      "summary": "Plans for 300MW data center now up in the air",
+      "url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T15:15:00+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\ub178\ub974\uc6e8\uc774 \uad6d\uac00 \ud589\uc815\uad00, GreenScale\uc758 24\uc5b5 \uc720\ub85c Tonstad data center \uacc4\ud68d \ud5c8\uac00 \ubb34\ud6a8\ud654",
+      "summary_ko": "300MW data center \uac74\uc124 \uacc4\ud68d\uc774 \ubd88\ud22c\uba85\ud574\uc84c\ub2e4.",
+      "tags_ko": [
+        "data center"
+      ]
+    },
+    {
+      "id": "6740360f6911",
+      "headline": "Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers",
+      "summary": "Proposes portfolio of ODC and plasma-driven space technologies",
+      "url": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T15:05:49+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Core AI Holdings, Radiant Space\uc640 \ud50c\ub77c\uc988\ub9c8 \uc804\ub825 \uae30\ubc18 \uada4\ub3c4 data center JV \uc124\ub9bd",
+      "summary_ko": "ODC\uc640 \ud50c\ub77c\uc988\ub9c8 \uae30\ubc18 \uc6b0\uc8fc \uae30\uc220 \ud3ec\ud2b8\ud3f4\ub9ac\uc624\ub97c \uc81c\uc548\ud55c\ub2e4.",
+      "tags_ko": [
+        "data center"
+      ]
+    },
+    {
+      "id": "c9f657d21b34",
+      "headline": "Oxbridge Re targets 30MW of US data center power capacity in 2027",
+      "summary": "Advancing three sites in North America",
+      "url": "https://www.datacenterdynamics.com/en/news/oxbridge-re-targets-30mw-of-us-data-center-power-capacity-in-2027/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T14:57:53+00:00",
+      "tags": [
+        "Data Center",
+        "Capacity",
+        "Power"
+      ],
+      "headline_ko": "Oxbridge Re, 2027\ub144 \ubbf8\uad6d data center \uc804\ub825 capacity 30MW \ubaa9\ud45c",
+      "summary_ko": "\ubd81\ubbf8 3\uac1c \uc0ac\uc774\ud2b8\ub97c \ucd94\uc9c4\ud558\uace0 \uc788\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "Capacity",
+        "Power"
+      ]
+    },
+    {
+      "id": "91d792d915c6",
+      "headline": "Cypherpunk acquires 15MW Tennessee data center for Zcash mining",
+      "summary": "Pays $7.95m for facility",
+      "url": "https://www.datacenterdynamics.com/en/news/cypherpunk-acquires-15mw-tennessee-data-center-for-zcash-mining/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T14:23:24+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Cypherpunk, Zcash \ucc44\uad74\uc6a9 \ud14c\ub124\uc2dc 15MW data center \uc778\uc218",
+      "summary_ko": "\uc2dc\uc124 \uc778\uc218 \ub300\uae08\uc73c\ub85c 795\ub9cc \ub2ec\ub7ec\ub97c \uc9c0\uae09\ud588\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "19fa92811578",
+      "headline": "SpaceX Approval Boosts the Push for Orbital Data Centers",
+      "summary": "The Starmind authorization could spur investment in orbital computing, with early commercial opportunities centered on processing satellite data before tackling larger workloads.",
+      "url": "https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-07T14:07:15+00:00",
+      "tags": [
+        "Data Center",
+        "Capex"
+      ],
+      "headline_ko": "SpaceX \uc2b9\uc778, \uada4\ub3c4 data center \ucd94\uc9c4\uc5d0 \ud798 \uc2e4\ub824",
+      "summary_ko": "Starmind \uc2b9\uc778\uc740 \uada4\ub3c4 \ucef4\ud4e8\ud305 \ud22c\uc790\ub97c \ucd09\uc9c4\ud560 \uc218 \uc788\uc73c\uba70, \ucd08\uae30 \uc0c1\uc5c5\uc801 \uae30\ud68c\ub294 \ub354 \ud070 \uc6cc\ud06c\ub85c\ub4dc\ub97c \ucc98\ub9ac\ud558\uae30 \uc804 \uc704\uc131 \ub370\uc774\ud130 \ucc98\ub9ac\uc5d0 \uc9d1\uc911\ub420 \uc804\ub9dd\uc774\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "capex"
+      ]
+    },
+    {
+      "id": "3961d0061983",
+      "headline": "Bloomberg Intelligence revises neocloud spending forecasts down by 40%",
+      "summary": "Spending in 2027-2030 will now reach $754.8bn, down from $1.27tn",
+      "url": "https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-07T13:44:00+00:00",
+      "tags": [
+        "Capex",
+        "Neocloud"
+      ],
+      "headline_ko": "\ube14\ub8f8\ubc84\uadf8 \uc778\ud154\ub9ac\uc804\uc2a4, neocloud \uc9c0\ucd9c \uc804\ub9dd 40% \ud558\ud5a5 \uc870\uc815",
+      "summary_ko": "2027~2030\ub144 \uc9c0\ucd9c \uc804\ub9dd\uce58\ub294 \uae30\uc874 1\uc870 2,700\uc5b5 \ub2ec\ub7ec\uc5d0\uc11c 7,548\uc5b5 \ub2ec\ub7ec\ub85c \ub0ae\uc544\uc84c\ub2e4.",
+      "tags_ko": [
+        "Capex",
+        "Neocloud"
+      ]
+    },
+    {
+      "id": "d3065903ae13",
+      "headline": "Can Spray Cooling Scale for AI Data Center Workloads?",
+      "summary": "Spray-based server cooling could help data centers manage dense AI heat, especially in high-density racks where targeted liquid cooling may offer an edge.",
+      "url": "https://www.datacenterknowledge.com/cooling/can-spray-cooling-scale-for-ai-data-center-workloads-",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-07T10:00:00+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "Spray Cooling, AI data center \uc6cc\ud06c\ub85c\ub4dc\uc5d0 \ud655\uc7a5 \uac00\ub2a5\ud560\uae4c?",
+      "summary_ko": "Spray \uae30\ubc18 \uc11c\ubc84 \ub0c9\uac01\uc740 data center\uac00 \uace0\ubc00\ub3c4 AI \ubc1c\uc5f4\uc744 \uad00\ub9ac\ud558\ub294 \ub370 \ub3c4\uc6c0\uc774 \ub420 \uc218 \uc788\uc73c\uba70, \ud2b9\ud788 \uace0\ubc00\ub3c4 rack\uc5d0\uc11c\ub294 \ud45c\uc801\ud615 liquid cooling\uc774 \uc6b0\uc704\ub97c \uc81c\uacf5\ud560 \uc218 \uc788\ub2e4.",
+      "tags_ko": [
+        "AI Infrastructure",
+        "Data Center",
+        "\uc804\ub825"
+      ]
+    },
     {
       "id": "9a6c4e4cbd3c",
       "headline": "Oracle Issues RFP for 2 GW of Renewable Energy in New Mexico",
@@ -2546,391 +2927,14 @@
       "tags_ko": [
         "data center"
       ]
-    },
-    {
-      "id": "8f501f137505",
-      "headline": "ABB to acquire cooling fan company Ziehl-Abegg for $2.65bn",
-      "summary": "Fan business serves data centers and other HVAC markets",
-      "url": "https://www.datacenterdynamics.com/en/news/ziehl-abegg-is-a-growing-technology-leader-with-a-compelling-portfolio-and-a-significant-presence-in-some-of-the-worlds-most-dynamic-markets-at-the-heart-of-our-success-are-our-employees-whose-expertise-dedication-and-innovative-spirit-have-made-us/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T16:20:34+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "ABB, \ub0c9\uac01 \ud32c \uae30\uc5c5 Ziehl-Abegg\ub97c 26\uc5b5 5,000\ub9cc \ub2ec\ub7ec\uc5d0 \uc778\uc218",
-      "summary_ko": "\uc774 \ud32c \uc0ac\uc5c5\uc740 data center\uc640 \uae30\ud0c0 HVAC \uc2dc\uc7a5\uc744 \ub300\uc0c1\uc73c\ub85c \ud55c\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "7e8026c635df",
-      "headline": "Massed Compute deploys GPUs at American Tower data center in Raleigh, North Carolina",
-      "summary": "Scale of deployment not shared",
-      "url": "https://www.datacenterdynamics.com/en/news/massed-compute-deploys-gpus-at-american-tower-data-center-in-raleigh-north-carolina/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T15:49:26+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Massed Compute, \ub178\uc2a4\uce90\ub864\ub77c\uc774\ub098\uc8fc \ub864\ub9ac American Tower data center\uc5d0 GPU \ubc30\uce58",
-      "summary_ko": "\ubc30\uce58 \uaddc\ubaa8\ub294 \uacf5\uac1c\ub418\uc9c0 \uc54a\uc558\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "2f55607c34d2",
-      "headline": "Applied Digital signs $5.4bn 18-year lease with unnamed hyperscaler",
-      "summary": "Will provide hyperscaler with 150MW of capacity",
-      "url": "https://www.datacenterdynamics.com/en/news/applied-digital-signs-54bn-18-year-lease-with-unnamed-hyperscaler/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T14:53:30+00:00",
-      "tags": [
-        "Capacity",
-        "Colocation"
-      ],
-      "headline_ko": "Applied Digital, \ubbf8\uacf5\uac1c hyperscaler\uc640 54\uc5b5 \ub2ec\ub7ec \uaddc\ubaa8 18\ub144 \ub9ac\uc2a4 \uacc4\uc57d \uccb4\uacb0",
-      "summary_ko": "\ud574\ub2f9 hyperscaler\uc5d0 150MW capacity\ub97c \uc81c\uacf5\ud560 \uc608\uc815\uc774\ub2e4.",
-      "tags_ko": [
-        "Capacity",
-        "Colocation"
-      ]
-    },
-    {
-      "id": "da251d9eaad1",
-      "headline": "Taiwanese AI infrastructure firm Nocera takes $22m stake in Canadian AI data center developer BitRock",
-      "summary": "Transaction will fund 10MW self-powered data center campus",
-      "url": "https://www.datacenterdynamics.com/en/news/taiwanese-ai-infrastructure-firm-nocera-takes-22m-stake-in-canadian-ai-data-center-developer-bitrock/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T13:53:02+00:00",
-      "tags": [
-        "AI Infrastructure",
-        "Data Center"
-      ],
-      "headline_ko": "\ub300\ub9cc AI infrastructure \uae30\uc5c5 Nocera, \uce90\ub098\ub2e4 AI data center \uac1c\ubc1c\uc0ac BitRock\uc5d0 2,200\ub9cc \ub2ec\ub7ec \uc9c0\ubd84 \ud22c\uc790",
-      "summary_ko": "\uc774\ubc88 \uac70\ub798\ub294 10MW \uc790\uccb4 \uc804\ub825 data center \ucea0\ud37c\uc2a4 \uad6c\ucd95\uc5d0 \uc790\uae08\uc744 \uc9c0\uc6d0\ud560 \uc608\uc815\uc774\ub2e4.",
-      "tags_ko": [
-        "AI Infrastructure",
-        "Data Center"
-      ]
-    },
-    {
-      "id": "a11e135a1af4",
-      "headline": "NewYork GreenCloud submits application to build 14.4MW biomass powered data center in Ione, California",
-      "summary": "Company acquired the biomass site in January",
-      "url": "https://www.datacenterdynamics.com/en/news/newyork-greencloud-submits-application-to-build-144mw-biomass-powered-data-center-in-ione-california/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T13:20:40+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "NewYork GreenCloud, \uce98\ub9ac\ud3ec\ub2c8\uc544 Ione\uc5d0 14.4MW \ubc14\uc774\uc624\ub9e4\uc2a4 \ubc1c\uc804 data center \uac74\uc124 \uc2e0\uccad\uc11c \uc81c\ucd9c",
-      "summary_ko": "\uc774 \ud68c\uc0ac\ub294 1\uc6d4\uc5d0 \ud574\ub2f9 \ubc14\uc774\uc624\ub9e4\uc2a4 \ubd80\uc9c0\ub97c \uc778\uc218\ud588\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "a5edbd48fbc1",
-      "headline": "Google launches $10m Energy Impact Fund in Oregon",
-      "summary": "Will support energy efficiency improvements for residential households and schools in The Dalles",
-      "url": "https://www.datacenterdynamics.com/en/news/google-launches-10m-energy-impact-fund-in-oregon/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T12:50:38+00:00",
-      "tags": [
-        "Google Cloud",
-        "Power"
-      ],
-      "headline_ko": "Google, \uc624\ub9ac\uac74\uc8fc\uc5d0 1,000\ub9cc \ub2ec\ub7ec \uc5d0\ub108\uc9c0 \uc784\ud329\ud2b8 \ud380\ub4dc \ucd9c\ubc94",
-      "summary_ko": "The Dalles \uc9c0\uc5ed \uac00\uc815\uacfc \ud559\uad50\uc758 \uc5d0\ub108\uc9c0 \ud6a8\uc728 \uac1c\uc120\uc744 \uc9c0\uc6d0\ud560 \uc608\uc815\uc785\ub2c8\ub2e4.",
-      "tags_ko": [
-        "Google Cloud",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "b7188cddd2e8",
-      "headline": "LTN Compute to deploy 10,000-GPU cluster at Chennai Data Center",
-      "summary": "Cluster deployed for unnamed inference infrastructure provider",
-      "url": "https://www.datacenterdynamics.com/en/news/ltn-compute-to-deploy-10000-gpu-cluster-at-chennai-data-center/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T12:30:34+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "LTN Compute, Chennai Data Center\uc5d0 10,000-GPU cluster \ubc30\uce58 \uc608\uc815",
-      "summary_ko": "\ud574\ub2f9 cluster\ub294 \uc774\ub984\uc774 \uacf5\uac1c\ub418\uc9c0 \uc54a\uc740 \ucd94\ub860 \uc778\ud504\ub77c \uc81c\uacf5\uc5c5\uccb4\ub97c \uc704\ud574 \ubc30\uce58\ub41c\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "43c405a0e7df",
-      "headline": "Proper Voltage launches sodium-ion battery cabinet for data center UPS systems",
-      "summary": "Partners with Unigrid on the battery system",
-      "url": "https://www.datacenterdynamics.com/en/news/proper-voltage-launches-sodium-ion-battery-cabinet-for-data-center-ups-systems/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T12:30:34+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Proper Voltage, data center UPS\uc6a9 sodium-ion \ubc30\ud130\ub9ac \uce90\ube44\ub2db \ucd9c\uc2dc",
-      "summary_ko": "Unigrid\uc640 \ubc30\ud130\ub9ac \uc2dc\uc2a4\ud15c\uc744 \ud611\ub825\ud55c\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "4527c04c3166",
-      "headline": "DatacenterHawk: Global data center supply grows two-thirds, but vacancy shrinks",
-      "summary": "Demand absorbs new capacity as quickly as it\u2019s built",
-      "url": "https://www.datacenterdynamics.com/en/news/datacenterhawk-global-data-center-supply-grows-two-thirds-but-vacancy-shrinks/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T12:02:29+00:00",
-      "tags": [
-        "Data Center",
-        "Capacity"
-      ],
-      "headline_ko": "DatacenterHawk: \uae00\ub85c\ubc8c data center \uacf5\uae09\uc774 3\ubd84\uc758 2 \uc99d\uac00\ud588\uc9c0\ub9cc \uacf5\uc2e4\ub960\uc740 \uc904\uc5c8\ub2e4",
-      "summary_ko": "\uc2e0\uaddc capacity\uac00 \uac74\uc124\ub418\ub294 \uc989\uc2dc \uc218\uc694\uac00 \uc774\ub97c \ud761\uc218\ud558\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Capacity"
-      ]
-    },
-    {
-      "id": "e726b1ed0e76",
-      "headline": "NTT signs MoU with B.Grimm for 400MW data center project in Thailand",
-      "summary": "As Aether Holdings targets data center at factory site in Khon Kaen",
-      "url": "https://www.datacenterdynamics.com/en/news/ntt-signs-mou-with-bgrimm-for-400mw-data-center-project-in-thailand/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-24T11:58:00+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "NTT, \ud0dc\uad6d 400MW data center \ud504\ub85c\uc81d\ud2b8 \uc704\ud574 B.Grimm\uacfc MoU \uccb4\uacb0",
-      "summary_ko": "Aether Holdings\uac00 Khon Kaen \uacf5\uc7a5 \ubd80\uc9c0\uc5d0 data center\ub97c \ubaa9\ud45c\ub85c \ud558\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "1ea76889bcd7",
-      "headline": "Image courtesy of Nortek Data Center Cooling",
-      "summary": "Image courtesy of Nortek Data Center Cooling",
-      "url": "https://www.datacenterfrontier.com/sponsored/article/55416131/why-liquid-cooling-could-help-solve-ais-growing-water-problem",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-11-24T06:58:53.184114+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "\uc774\ubbf8\uc9c0 \uc81c\uacf5: Nortek Data Center Cooling",
-      "summary_ko": "\uc774\ubbf8\uc9c0\ub294 Nortek Data Center Cooling\uc5d0\uc11c \uc81c\uacf5\ud588\uc2b5\ub2c8\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "09e3a8badf0a",
-      "headline": "Cogent sells three data centers to I Squared Capital's Saragon",
-      "summary": "Fiber firm sells facilities in Omaha, Tacoma, and Cheyenne for $35 million",
-      "url": "https://www.datacenterdynamics.com/en/news/cogent-sells-three-data-centers-to-i-squared-capitals-saragon/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-23T17:09:13+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Cogent, I Squared Capital\uc758 Saragon\uc5d0 data center 3\uacf3 \ub9e4\uac01",
-      "summary_ko": "\uad11\uc12c\uc720 \uae30\uc5c5 Cogent\ub294 Omaha, Tacoma, Cheyenne\uc5d0 \uc788\ub294 \uc2dc\uc124\uc744 3,500\ub9cc \ub2ec\ub7ec\uc5d0 \ub9e4\uac01\ud588\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "01e397c1a30d",
-      "headline": "The coming wave: Is compute at sea ready to sink or swim?",
-      "summary": "Exploring the world of underwater and floating data centers",
-      "url": "https://www.datacenterdynamics.com/en/analysis/underwater-data-centers-floating-compute-at-sea-us-china/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-23T17:00:41+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ub2e4\uac00\uc624\ub294 \ubb3c\uacb0: \ud574\uc0c1 \ucef4\ud4e8\ud2b8\ub294 \uac00\ub77c\uc549\uc744\uae4c, \ud5e4\uc5c4\uce60\uae4c?",
-      "summary_ko": "\uc218\uc911 \ubc0f \ubd80\uc720\uc2dd data center\uc758 \uc138\uacc4\ub97c \ub4e4\uc5ec\ub2e4\ubcf8\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "4056853f4545",
-      "headline": "Spain approves decree on data centers to curb electricity costs",
-      "summary": "The approval comes after several months of debate between the government and companies in the sector",
-      "url": "https://www.datacenterdynamics.com/en/news/spain-approves-decree-on-data-centers-to-curb-electricity-costs/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-23T16:00:00+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "\uc2a4\ud398\uc778, data center \uc804\ub825 \ube44\uc6a9 \uc5b5\uc81c \uc704\ud55c \ubc95\ub839 \uc2b9\uc778",
-      "summary_ko": "\uc774\ubc88 \uc2b9\uc778\uc740 \uc815\ubd80\uc640 \ud574\ub2f9 \uc5c5\uacc4 \uae30\uc5c5 \uac04 \uc218\uac1c\uc6d4\uac04\uc758 \ub17c\uc758 \ub05d\uc5d0 \uc774\ub8e8\uc5b4\uc84c\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "61260f25564d",
-      "headline": "CtrlS moves forward with 150MW data center project in Bihar, India",
-      "summary": "Company signs MoU for $1 billion project",
-      "url": "https://www.datacenterdynamics.com/en/news/ctrls-moves-forward-with-150mw-data-center-project-in-bihar-india/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-23T15:49:53+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "CtrlS, \uc778\ub3c4 \ube44\ud558\ub974\uc5d0\uc11c 150MW data center \ud504\ub85c\uc81d\ud2b8 \ucd94\uc9c4",
-      "summary_ko": "\ud68c\uc0ac\ub294 10\uc5b5 \ub2ec\ub7ec \uaddc\ubaa8 \ud504\ub85c\uc81d\ud2b8\uc758 MoU\ub97c \uccb4\uacb0\ud588\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "26786520c5e9",
-      "headline": "Swiss data center firm Green hooks up data center to heating network in Dielsdorf, Switzerland",
-      "summary": "In partnership with Energie 360\u00b0",
-      "url": "https://www.datacenterdynamics.com/en/news/swiss-data-center-firm-green-hooks-up-data-center-to-heating-network-in-dielsdorf-switzerland/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-23T14:22:33+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\uc2a4\uc704\uc2a4 data center \uae30\uc5c5 Green, Dielsdorf\uc5d0\uc11c data center\ub97c \ub09c\ubc29 \ub124\ud2b8\uc6cc\ud06c\uc5d0 \uc5f0\uacb0",
-      "summary_ko": "\uc2a4\uc704\uc2a4 data center \uae30\uc5c5 Green\uc774 Energie 360\u00b0\uc640 \ud611\ub825\ud574 Dielsdorf\uc758 data center\ub97c \ub09c\ubc29 \ub124\ud2b8\uc6cc\ud06c\uc5d0 \uc5f0\uacb0\ud588\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "e60551703933",
-      "headline": "Banking on a sustainable future",
-      "summary": "Waterless two-phase cooling for sustainable financial infrastructure",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/banking-on-a-sustainable-future/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-23T13:44:02+00:00",
-      "tags": [
-        "Power"
-      ],
-      "headline_ko": "\uc9c0\uc18d \uac00\ub2a5\ud55c \ubbf8\ub798\ub97c \uc704\ud55c \uae08\uc735",
-      "summary_ko": "\uc9c0\uc18d \uac00\ub2a5\ud55c \uae08\uc735 \uc778\ud504\ub77c\ub97c \uc704\ud55c \ubb3c \uc5c6\ub294 2\uc0c1 \ub0c9\uac01",
-      "tags_ko": [
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "4c916652a768",
-      "headline": "Northern Europe Energy eyes 200MW data center project outside Riga, Latvia",
-      "summary": "Renewable energy firm secures 16 hectares of land in Salaspils",
-      "url": "https://www.datacenterdynamics.com/en/news/northern-europe-energy-eyes-200mw-data-center-project-outside-riga-latvia/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-23T13:43:12+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "Northern Europe Energy, \ub77c\ud2b8\ube44\uc544 \ub9ac\uac00 \uc678\uacfd 200MW data center \ud504\ub85c\uc81d\ud2b8 \uac80\ud1a0",
-      "summary_ko": "\uc7ac\uc0dd\uc5d0\ub108\uc9c0 \uae30\uc5c5\uc774 Salaspils\uc5d0\uc11c 16\ud5e5\ud0c0\ub974\uc758 \ud1a0\uc9c0\ub97c \ud655\ubcf4\ud588\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "9e172c49cc77",
-      "headline": "Frux Capital to provide \u20ac20m funding for Proxity data center campus in Lisbon",
-      "summary": "Facility will be located in Loures",
-      "url": "https://www.datacenterdynamics.com/en/news/frux-provides-20-million-euros-in-financing-for-the-proxity-campus-in-lisbon/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-23T13:41:21+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Frux Capital, \ub9ac\uc2a4\ubcf8 Proxity data center campus\uc5d0 2,000\ub9cc \uc720\ub85c \uc790\uae08 \uc9c0\uc6d0",
-      "summary_ko": "\ud574\ub2f9 \uc2dc\uc124\uc740 Loures\uc5d0 \uc704\uce58\ud560 \uc608\uc815\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "8d23717c6bda",
-      "headline": "Emerging Alternatives to UPS in Data Centers",
-      "summary": "Data centers are exploring BESS, rack batteries, buffer modules, and microgrids as UPS alternatives, with hybrid backup designs often the most practical path.",
-      "url": "https://www.datacenterknowledge.com/uptime/emerging-alternatives-to-ups-in-data-centers",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-11-23T10:00:00+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ub370\uc774\ud130\uc13c\ud130\uc5d0\uc11c \ubd80\uc0c1\ud558\ub294 UPS \ub300\uc548",
-      "summary_ko": "\ub370\uc774\ud130\uc13c\ud130\ub294 UPS \ub300\uc548\uc73c\ub85c BESS, \ub799 \ubc30\ud130\ub9ac, \ubc84\ud37c \ubaa8\ub4c8, \ub9c8\uc774\ud06c\ub85c\uadf8\ub9ac\ub4dc\ub97c \uac80\ud1a0\ud558\uace0 \uc788\uc73c\uba70, \ud558\uc774\ube0c\ub9ac\ub4dc \ubc31\uc5c5 \uc124\uacc4\uac00 \uac00\uc7a5 \uc2e4\uc6a9\uc801\uc778 \uacbd\uc6b0\uac00 \ub9ce\ub2e4.",
-      "tags_ko": [
-        "\ub370\uc774\ud130\uc13c\ud130"
-      ]
-    },
-    {
-      "id": "a2b52578b1bb",
-      "headline": "Study Ties 403 US Data Centers to 25.7M Metric Tons of CO2",
-      "summary": "A Harvard-led study found that 403 US hyperscale data centers were tied to 25.7 million metric tons of CO2, with emissions largely driven by regional power grids.",
-      "url": "https://www.datacenterknowledge.com/sustainability/study-ties-403-us-data-centers-to-25-7m-metric-tons-of-co2",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-11-23T10:00:00+00:00",
-      "tags": [
-        "Data Center",
-        "Power",
-        "Colocation"
-      ],
-      "headline_ko": "\uc5f0\uad6c, \ubbf8\uad6d data center 403\uacf3\uc744 CO2 2,570\ub9cc \ud1a4\uacfc \uc5f0\uacb0",
-      "summary_ko": "\ud558\ubc84\ub4dc \uc8fc\ub3c4 \uc5f0\uad6c\uc5d0 \ub530\ub974\uba74 \ubbf8\uad6d\uc758 hyperscale data center 403\uacf3\uc774 CO2 2,570\ub9cc \ud1a4\uacfc \uc5f0\uad00\ub410\uc73c\uba70, \ubc30\ucd9c\ub7c9\uc740 \uc8fc\ub85c \uc9c0\uc5ed power grid\uc5d0 \uc758\ud574 \uc88c\uc6b0\ub410\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825",
-        "Colocation"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-07T04:20:46.766005+00:00",
-    "cached": 159,
-    "translated": 1,
+    "generated_at": "2026-12-08T08:19:25.593617+00:00",
+    "cached": 142,
+    "translated": 18,
     "skipped": 0
   }
 }
