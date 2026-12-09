@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-08T08:09:58.669793+00:00",
+  "generated_at": "2026-12-09T07:39:03.827793+00:00",
   "article_count": 80,
   "articles": [
+    {
+      "id": "890cb4af37bc",
+      "headline": "Global Retail SSD Shipments Decline 19% YoY in 2025 as Top Ten Module Makers Capture 95% of Market, Says TrendForce",
+      "summary": "The global retail client SSD market in 2025 was marked by declining shipments, rising prices, and increasing market concentration, according to TrendForce\u2019s latest memory industry...",
+      "url": "https://www.trendforce.com/presscenter/news/20261209-13347.html",
+      "source": "TrendForce",
+      "source_id": "trendforce",
+      "published_at": "2026-12-09T03:24:19+00:00",
+      "tags": [
+        "SSD",
+        "Memory",
+        "Pricing"
+      ],
+      "headline_ko": "TrendForce: 2025\ub144 \uae00\ub85c\ubc8c \ub9ac\ud14c\uc77c SSD \ucd9c\ud558\ub7c9 \uc804\ub144 \ub300\ube44 19% \uac10\uc18c, \uc0c1\uc704 10\uac1c \ubaa8\ub4c8 \uc5c5\uccb4\uac00 \uc2dc\uc7a5 95% \ucc28\uc9c0",
+      "summary_ko": "TrendForce\uc5d0 \ub530\ub974\uba74 2025\ub144 \uae00\ub85c\ubc8c \ub9ac\ud14c\uc77c \ud074\ub77c\uc774\uc5b8\ud2b8 SSD \uc2dc\uc7a5\uc740 \ucd9c\ud558\ub7c9 \uac10\uc18c\uc640 \uac00\uaca9 \uc0c1\uc2b9, \uc2dc\uc7a5 \uc9d1\uc911\ub3c4 \uc2ec\ud654\uac00 \ub450\ub4dc\ub7ec\uc84c\ub2e4.",
+      "tags_ko": [
+        "SSD",
+        "\uba54\ubaa8\ub9ac",
+        "\uac00\uaca9"
+      ]
+    },
     {
       "id": "dce21fcb7447",
       "headline": "Bolstered by North American Orders, the Combined Revenue of the Global Top Five Enterprise SSD Brands Grew by 48.2% QoQ in 3Q26, Says TrendForce",
@@ -1466,29 +1487,12 @@
       "tags_ko": [
         "\uba54\ubaa8\ub9ac"
       ]
-    },
-    {
-      "id": "1c26053ae4d2",
-      "headline": "SK hynix Presents a Full Lineup of Memory Solutions Optimized for AI Infrastructure at DTF 2026",
-      "summary": "\u25b2 The \u2018Product & System\u2019 exhibition space, where visitors could explore SK hynix\u2019s diverse AI memory products",
-      "url": "https://news.skhynix.com/en/dtf-2026-4/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-08-26T01:29:46+00:00",
-      "tags": [
-        "Memory"
-      ],
-      "headline_ko": "SK hynix, DTF 2026\uc5d0\uc11c AI \uc778\ud504\ub77c\uc5d0 \ucd5c\uc801\ud654\ub41c \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ud480 \ub77c\uc778\uc5c5 \uc120\ubcf4\uc5ec",
-      "summary_ko": "\u25b2 \ubc29\ubb38\uac1d\ub4e4\uc774 SK hynix\uc758 \ub2e4\uc591\ud55c AI \uba54\ubaa8\ub9ac \uc81c\ud488\uc744 \ub458\ub7ec\ubcfc \uc218 \uc788\ub294 'Product & System' \uc804\uc2dc \uacf5\uac04\uc774 \ub9c8\ub828\ub410\ub2e4.",
-      "tags_ko": [
-        "\uba54\ubaa8\ub9ac"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-08T08:10:02.424005+00:00",
+    "generated_at": "2026-12-09T07:39:07.946385+00:00",
     "cached": 79,
     "translated": 1,
     "skipped": 0
