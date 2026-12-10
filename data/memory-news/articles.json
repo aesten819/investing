@@ -1,7 +1,168 @@
 {
-  "generated_at": "2026-12-09T07:39:03.827793+00:00",
+  "generated_at": "2026-12-10T11:15:14.300865+00:00",
   "article_count": 80,
   "articles": [
+    {
+      "id": "02ee32a1917f",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "\u25b2 321-layer QLC NAND, used to store model files, training data, and operational records",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-8/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T01:11:54+00:00",
+      "tags": [
+        "NAND",
+        "Memory"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815\uc744 \ub4b7\ubc1b\uce68: \ud53c\uc9c0\uceec AI \uc2dc\ub300\ub97c \uc704\ud55c \uba54\ubaa8\ub9ac",
+      "summary_ko": "\u25b2 321\ub2e8 QLC NAND\ub294 \ubaa8\ub378 \ud30c\uc77c, \ud559\uc2b5 \ub370\uc774\ud130, \uc6b4\uc601 \uae30\ub85d\uc744 \uc800\uc7a5\ud558\ub294 \ub370 \uc0ac\uc6a9\ub41c\ub2e4.",
+      "tags_ko": [
+        "NAND",
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "ba68f627821b",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "\u25b2 LPDDR5X, used as working memory in on-site devices with limited power and space",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-7/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T01:10:05+00:00",
+      "tags": [
+        "Memory"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815\uc744 \ub4b7\ubc1b\uce68: \ud53c\uc9c0\uceec AI \uc2dc\ub300\ub97c \uc704\ud55c \uba54\ubaa8\ub9ac",
+      "summary_ko": "\uc804\ub825\uacfc \uacf5\uac04\uc774 \uc81c\ud55c\ub41c \ud604\uc7a5 \uae30\uae30\uc5d0\uc11c \uc791\uc5c5 \uba54\ubaa8\ub9ac\ub85c \ud65c\uc6a9\ub418\ub294 LPDDR5X.",
+      "tags_ko": [
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "b38eea9c3744",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "\u25b2 DDR5 RDIMM, used as working memory in central data centers and regional servers",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-6/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T01:07:01+00:00",
+      "tags": [
+        "DRAM",
+        "Memory"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815\uc744 \ub4b7\ubc1b\uce68\ud558\ub2e4: \ud53c\uc9c0\uceec AI \uc2dc\ub300\uc758 \uba54\ubaa8\ub9ac",
+      "summary_ko": "\u25b2 \uc911\uc559 \ub370\uc774\ud130\uc13c\ud130\uc640 \uc9c0\uc5ed \uc11c\ubc84\uc5d0\uc11c \uc791\uc5c5 \uba54\ubaa8\ub9ac\ub85c \uc0ac\uc6a9\ub418\ub294 DDR5 RDIMM",
+      "tags_ko": [
+        "DRAM",
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "216f36af5c97",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "\u25b2 HBM4, used to supply data to accelerators in AI servers",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-5/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T01:04:07+00:00",
+      "tags": [
+        "Memory",
+        "Capacity",
+        "AI Server"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815 \uad6c\ud604: \ud53c\uc9c0\uceec AI \uc2dc\ub300\ub97c \uc704\ud55c \uba54\ubaa8\ub9ac",
+      "summary_ko": "\u25b2 HBM4\ub294 AI server\uc758 \uac00\uc18d\uae30\uc5d0 \ub370\uc774\ud130\ub97c \uacf5\uae09\ud558\ub294 \ub370 \uc0ac\uc6a9\ub41c\ub2e4.",
+      "tags_ko": [
+        "\uba54\ubaa8\ub9ac",
+        "\uc6a9\ub7c9",
+        "AI server"
+      ]
+    },
+    {
+      "id": "4578174a375e",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "\u25b2 As power and space constraints become more stringent closer to on-site devices, each location requires an appropriate combination of memory technologies.",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-4/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T01:02:14+00:00",
+      "tags": [
+        "Memory"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815 \uc9c0\uc6d0: \ud53c\uc9c0\uceec AI \uc2dc\ub300\ub97c \uc704\ud55c \uba54\ubaa8\ub9ac",
+      "summary_ko": "\u25b2 \ud604\uc7a5 \ub514\ubc14\uc774\uc2a4\uc5d0 \uac00\uae4c\uc6cc\uc9c8\uc218\ub85d \uc804\ub825 \ubc0f \uacf5\uac04 \uc81c\uc57d\uc774 \ub354\uc6b1 \uc5c4\uaca9\ud574\uc9c0\uba74\uc11c, \uac01 \uc704\uce58\uc5d0\ub294 \uc801\ud569\ud55c \uba54\ubaa8\ub9ac \uae30\uc220 \uc870\ud569\uc774 \ud544\uc694\ud558\ub2e4.",
+      "tags_ko": [
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "9ae4f4b4527c",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "\u25b2 On-device inference requires memory to meet task-specific response deadlines, while model training demands high throughput.",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-3/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T01:00:11+00:00",
+      "tags": [
+        "Memory"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815\uc744 \ub4b7\ubc1b\uce68\ud558\ub2e4: \ud53c\uc9c0\uceec AI \uc2dc\ub300\uc758 \uba54\ubaa8\ub9ac",
+      "summary_ko": "\u25b2 \uc628\ub514\ubc14\uc774\uc2a4 \ucd94\ub860\uc740 \uc791\uc5c5\ubcc4 \uc751\ub2f5 \ub370\ub4dc\ub77c\uc778\uc744 \ucda9\uc871\ud558\uae30 \uc704\ud574 \uba54\ubaa8\ub9ac\uac00 \ud544\uc694\ud558\uace0, \ubaa8\ub378 \ud559\uc2b5\uc740 \ub192\uc740 \ucc98\ub9ac\ub7c9\uc744 \uc694\uad6c\ud55c\ub2e4.",
+      "tags_ko": [
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "740d7ad3c330",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "\u25b2 Physical AI relies on different types of sensor data and operates within different response-time constraints at each stage of decision-making.",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-2/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T00:57:16+00:00",
+      "tags": [
+        "Memory"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815\uc744 \ub4b7\ubc1b\uce68\ud558\ub294: \ud53c\uc9c0\uceec AI \uc2dc\ub300\uc758 \uba54\ubaa8\ub9ac",
+      "summary_ko": "\ud53c\uc9c0\uceec AI\ub294 \uc758\uc0ac\uacb0\uc815\uc758 \uac01 \ub2e8\uacc4\uc5d0\uc11c \uc11c\ub85c \ub2e4\ub978 \uc720\ud615\uc758 \uc13c\uc11c \ub370\uc774\ud130\uc5d0 \uc758\uc874\ud558\uace0 \uac01\uae30 \ub2e4\ub978 \uc751\ub2f5 \uc2dc\uac04 \uc81c\uc57d \uc18d\uc5d0\uc11c \uc791\ub3d9\ud55c\ub2e4.",
+      "tags_ko": [
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "08e5c7409b02",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "\u25b2 Physical AI overlaps conceptually with embodied AI and cyber-physical systems, while edge AI intersects with these concepts depending on where computation takes place.",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4-1/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T00:50:18+00:00",
+      "tags": [
+        "Memory"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815 \uad6c\ud604: \ud53c\uc9c0\uceec AI \uc2dc\ub300\ub97c \uc704\ud55c \uba54\ubaa8\ub9ac",
+      "summary_ko": "\ud53c\uc9c0\uceec AI\ub294 \uac1c\ub150\uc801\uc73c\ub85c \uc784\ubc14\ub514\ub4dc AI \ubc0f \uc0ac\uc774\ubc84-\ud53c\uc9c0\uceec \uc2dc\uc2a4\ud15c\uacfc \uacb9\uce58\uba70, \uc5e3\uc9c0 AI\ub294 \ucef4\ud4e8\ud305\uc774 \uc774\ub8e8\uc5b4\uc9c0\ub294 \uc704\uce58\uc5d0 \ub530\ub77c \uc774\ub7ec\ud55c \uac1c\ub150\uacfc \uad50\ucc28\ud55c\ub2e4.",
+      "tags_ko": [
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "aab0aa8042a5",
+      "headline": "[Tech Note] Powering real-time decisions in robots: memory for the era of physical AI",
+      "summary": "AI doesn\u2019t wait.",
+      "url": "https://news.skhynix.com/en/tech-note-series-ep4/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-10T00:00:57+00:00",
+      "tags": [
+        "Memory"
+      ],
+      "headline_ko": "[Tech Note] \ub85c\ubd07\uc758 \uc2e4\uc2dc\uac04 \uc758\uc0ac\uacb0\uc815\uc744 \uac00\ub2a5\ud558\uac8c \ud558\ub2e4: \ud53c\uc9c0\uceec AI \uc2dc\ub300\ub97c \uc704\ud55c \uba54\ubaa8\ub9ac",
+      "summary_ko": "AI\ub294 \uae30\ub2e4\ub9ac\uc9c0 \uc54a\ub294\ub2e4.",
+      "tags_ko": [
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
     {
       "id": "890cb4af37bc",
       "headline": "Global Retail SSD Shipments Decline 19% YoY in 2025 as Top Ten Module Makers Capture 95% of Market, Says TrendForce",
@@ -1322,179 +1483,14 @@
       "tags_ko": [
         "\uba54\ubaa8\ub9ac"
       ]
-    },
-    {
-      "id": "aa3e444fea8f",
-      "headline": "Higher Prices and Shipments Drive Top Five Enterprise SSD Vendors\u2019 Revenue to Nearly US$37.59 Billion in 2Q26, Says TrendForce",
-      "summary": "NAND Flash suppliers are broadening their enterprise SSD product lines to boost profits and refine their offerings, according to TrendForce\u2019s recent memory industry report.",
-      "url": "https://www.trendforce.com/presscenter/news/20260901-13210.html",
-      "source": "TrendForce",
-      "source_id": "trendforce",
-      "published_at": "2026-09-01T06:22:58+00:00",
-      "tags": [
-        "NAND",
-        "SSD",
-        "Memory",
-        "Pricing"
-      ],
-      "headline_ko": "\uc0c1\uc704 5\uac1c \uae30\uc5c5\uc6a9 SSD \uc5c5\uccb4 2Q26 \ub9e4\ucd9c, \uac00\uaca9 \uc0c1\uc2b9\uacfc \ucd9c\ud558 \uc99d\uac00\ub85c \uc57d 375\uc5b5 9\ucc9c\ub9cc \ub2ec\ub7ec\uc5d0 \uadfc\uc811 - TrendForce",
-      "summary_ko": "TrendForce\uc758 \ucd5c\uadfc \uba54\ubaa8\ub9ac \uc0b0\uc5c5 \ubcf4\uace0\uc11c\uc5d0 \ub530\ub974\uba74, NAND Flash \uacf5\uae09\uc5c5\uccb4\ub4e4\uc740 \uc218\uc775\uc131\uc744 \ub192\uc774\uace0 \uc81c\ud488 \uad6c\uc131\uc744 \uac1c\uc120\ud558\uae30 \uc704\ud574 \uae30\uc5c5\uc6a9 SSD \uc81c\ud488 \ub77c\uc778\uc744 \ud655\ub300\ud558\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "NAND",
-        "SSD",
-        "\uba54\ubaa8\ub9ac",
-        "\uac00\uaca9"
-      ]
-    },
-    {
-      "id": "fc4ee249f419",
-      "headline": "[FMS 2026 3D & NAND Innovation Award] V10 BV-NAND: Pushing the Boundaries of AI Storage Beyond 400 Layers",
-      "summary": "As AI continues to advance and the volume of data that needs to be processed grows exponentially, storage solutions are being called upon to deliver greater...",
-      "url": "https://news.samsungsemiconductor.com/global/fms-2026-3d-nand-innovation-award-v10-bv-nand-pushing-the-boundaries-of-ai-storage-beyond-400-layers/?utm_source=rss&utm_medium=direct",
-      "source": "Samsung Semiconductor",
-      "source_id": "samsung_semiconductor",
-      "published_at": "2026-08-31T09:00:00+00:00",
-      "tags": [
-        "NAND",
-        "SSD"
-      ],
-      "headline_ko": "[FMS 2026 3D & NAND Innovation Award] V10 BV-NAND: AI \uc2a4\ud1a0\ub9ac\uc9c0\uc758 \uacbd\uacc4\ub97c 400\ub2e8 \uc774\uc0c1\uc73c\ub85c \ud655\uc7a5\ud558\ub2e4",
-      "summary_ko": "AI\uac00 \uacc4\uc18d \ubc1c\uc804\ud558\uace0 \ucc98\ub9ac\ud574\uc57c \ud560 \ub370\uc774\ud130\uc758 \uc591\uc774 \uae30\ud558\uae09\uc218\uc801\uc73c\ub85c \uc99d\uac00\ud568\uc5d0 \ub530\ub77c, \uc2a4\ud1a0\ub9ac\uc9c0 \uc194\ub8e8\uc158\uc740 \ub354 \ud070 ...\uc744 \uc81c\uacf5\ud574\uc57c \ud558\ub294 \uc694\uad6c\ub97c \ubc1b\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
-      "tags_ko": [
-        "NAND",
-        "SSD"
-      ]
-    },
-    {
-      "id": "6d3e5e816cc6",
-      "headline": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana, \u201cBeginning a New Future for US-Korea AI\u201d",
-      "summary": "",
-      "url": "https://news.skhynix.com/en/sk-hynix-holds-groundbreaking-ceremony-for-hbm-production-base-in-indiana-beginning-a-new-future-for-us-korea-ai/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-08-28T02:46:45+00:00",
-      "tags": [
-        "HBM"
-      ],
-      "headline_ko": "SK\ud558\uc774\ub2c9\uc2a4, \uc778\ub514\uc560\ub098 HBM \uc0dd\uc0b0\uae30\uc9c0 \uae30\uacf5\uc2dd \uac1c\ucd5c\u2026\"\ubbf8\u00b7\ud55c AI\uc758 \uc0c8\ub85c\uc6b4 \ubbf8\ub798\uc758 \uc2dc\uc791\"",
-      "summary_ko": "SK\ud558\uc774\ub2c9\uc2a4\uac00 \uc778\ub514\uc560\ub098\uc8fc\uc5d0 HBM \uc0dd\uc0b0\uae30\uc9c0\uc758 \uae30\uacf5\uc2dd\uc744 \uc5f4\uace0 \ubbf8\u00b7\ud55c AI \ud611\ub825\uc758 \uc0c8\ub85c\uc6b4 \ubbf8\ub798\ub97c \uc608\uace0\ud588\ub2e4.",
-      "tags_ko": [
-        "HBM"
-      ]
-    },
-    {
-      "id": "8af5690b0f93",
-      "headline": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana, \u201cBeginning a New Future for US-Korea AI\u201d",
-      "summary": "",
-      "url": "https://news.skhynix.com/en/groundbreaking-ceremony-in-indiana-3/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-08-28T02:44:52+00:00",
-      "tags": [
-        "HBM"
-      ],
-      "headline_ko": "SK\ud558\uc774\ub2c9\uc2a4, \uc778\ub514\uc560\ub098 HBM \uc0dd\uc0b0\uae30\uc9c0 \uae30\uacf5\uc2dd \uac1c\ucd5c, '\ud55c\ubbf8 AI\uc758 \uc0c8\ub85c\uc6b4 \ubbf8\ub798 \uc2dc\uc791'",
-      "summary_ko": "SK\ud558\uc774\ub2c9\uc2a4\uac00 \ubbf8\uad6d \uc778\ub514\uc560\ub098\uc8fc\uc5d0 HBM \uc0dd\uc0b0\uae30\uc9c0 \uae30\uacf5\uc2dd\uc744 \uc5f4\uace0 \ud55c\ubbf8 AI \ud611\ub825\uc758 \uc0c8\ub85c\uc6b4 \ubbf8\ub798\ub97c \uc2dc\uc791\ud588\ub2e4.",
-      "tags_ko": [
-        "HBM"
-      ]
-    },
-    {
-      "id": "f6d2b531a094",
-      "headline": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana, \u201cBeginning a New Future for US-Korea AI\u201d",
-      "summary": "",
-      "url": "https://news.skhynix.com/en/groundbreaking-ceremony-in-indiana-2/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-08-28T02:41:28+00:00",
-      "tags": [
-        "HBM"
-      ],
-      "headline_ko": "SK hynix, \uc778\ub514\uc560\ub098 HBM \uc0dd\uc0b0 \uae30\uc9c0 \uae30\uacf5\uc2dd \uac1c\ucd5c, \"\ubbf8\uad6d-\ud55c\uad6d AI\uc758 \uc0c8\ub85c\uc6b4 \ubbf8\ub798\ub97c \uc2dc\uc791\ud558\ub2e4\"",
-      "summary_ko": "SK hynix\uac00 \ubbf8\uad6d \uc778\ub514\uc560\ub098\uc5d0\uc11c HBM \uc0dd\uc0b0 \uae30\uc9c0 \uae30\uacf5\uc2dd\uc744 \uc5f4\uace0 \ud55c\ubbf8 AI \ud611\ub825\uc758 \uc0c8\ub85c\uc6b4 \uc7a5\uc744 \uc5f4\uc5c8\ub2e4.",
-      "tags_ko": [
-        "HBM"
-      ]
-    },
-    {
-      "id": "c273b5b2df0c",
-      "headline": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana, \u201cBeginning a New Future for US-Korea AI\u201d",
-      "summary": "\u25b2 Rendering of the AI memory advanced packaging production base being constructed by SK hynix in West Lafayette, Indiana, U.S",
-      "url": "https://news.skhynix.com/en/groundbreaking-ceremony-in-indiana-01/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-08-27T16:21:49+00:00",
-      "tags": [
-        "HBM",
-        "Memory"
-      ],
-      "headline_ko": "SK\ud558\uc774\ub2c9\uc2a4, \uc778\ub514\uc560\ub098 HBM \uc0dd\uc0b0\uae30\uc9c0 \uae30\uacf5\uc2dd \uac1c\ucd5c, \u201c\ud55c\ubbf8 AI\uc758 \uc0c8\ub85c\uc6b4 \ubbf8\ub798\ub97c \uc2dc\uc791\u201d",
-      "summary_ko": "\u25b2 \ubbf8\uad6d \uc778\ub514\uc560\ub098\uc8fc \uc6e8\uc2a4\ud2b8\ub77c\ud30c\uc608\ud2b8\uc5d0 SK\ud558\uc774\ub2c9\uc2a4\uac00 \uac74\uc124 \uc911\uc778 AI \uba54\ubaa8\ub9ac \uc5b4\ub4dc\ubc34\uc2a4\ub4dc \ud328\ud0a4\uc9d5 \uc0dd\uc0b0\uae30\uc9c0 \uc870\uac10\ub3c4",
-      "tags_ko": [
-        "HBM",
-        "\uba54\ubaa8\ub9ac"
-      ]
-    },
-    {
-      "id": "9f7f8d852237",
-      "headline": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana, \u201cBeginning a New Future for US-Korea AI\u201d",
-      "summary": "\u25aa Investing over $4 billion in Indiana fab and first \u2018Made in USA\u2019 next-generation HBM mass production in U.S.",
-      "url": "https://news.skhynix.com/en/groundbreaking-ceremony-in-indiana/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-08-27T16:01:24+00:00",
-      "tags": [
-        "HBM",
-        "Capacity"
-      ],
-      "headline_ko": "SK hynix, \uc778\ub514\uc560\ub098 HBM \uc0dd\uc0b0\uae30\uc9c0 \uae30\uacf5\uc2dd \uac1c\ucd5c... '\ud55c\ubbf8 AI\uc758 \uc0c8\ub85c\uc6b4 \ubbf8\ub798 \uc2dc\uc791'",
-      "summary_ko": "\ubbf8\uad6d \uc778\ub514\uc560\ub098\uc8fc \ud339\uc5d0 40\uc5b5 \ub2ec\ub7ec \uc774\uc0c1\uc744 \ud22c\uc790\ud558\uace0, \ubbf8\uad6d \ub0b4 \uccab 'Made in USA' \ucc28\uc138\ub300 HBM \uc591\uc0b0\uc5d0 \ub098\uc120\ub2e4.",
-      "tags_ko": [
-        "HBM",
-        "\uc0dd\uc0b0\ub2a5\ub825"
-      ]
-    },
-    {
-      "id": "9c7d653dc087",
-      "headline": "Samsung Showcases P9 and P7 SSDs Featuring USB4 at Gamescom 2026",
-      "summary": "Flagship P9 and versatile P7 expand Samsung\u2019s portable SSD lineup with USB4 connectivity Doubled performance at 4,000MB/s supports demanding...",
-      "url": "https://news.samsungsemiconductor.com/global/samsung-showcases-p9-and-p7-ssds-featuring-usb4-at-gamescom-2026/?utm_source=rss&utm_medium=direct",
-      "source": "Samsung Semiconductor",
-      "source_id": "samsung_semiconductor",
-      "published_at": "2026-08-26T16:00:00+00:00",
-      "tags": [
-        "SSD"
-      ],
-      "headline_ko": "\uc0bc\uc131, Gamescom 2026\uc5d0\uc11c USB4 \uc9c0\uc6d0 P9\u00b7P7 SSD \uc120\ubd2c",
-      "summary_ko": "\ud50c\ub798\uadf8\uc2ed P9\uc640 \ub2e4\uc7ac\ub2e4\ub2a5\ud55c P7\uc740 USB4 \uc5f0\uacb0\ub85c \uc0bc\uc131\uc758 \ud734\ub300\uc6a9 SSD \ub77c\uc778\uc5c5\uc744 \ud655\uc7a5\ud558\uba70, 4,000MB/s\uc758 \ub450 \ubc30 \uc131\ub2a5\uc73c\ub85c \uae4c\ub2e4\ub85c\uc6b4 \uc791\uc5c5\uc744 \uc9c0\uc6d0\ud569\ub2c8\ub2e4.",
-      "tags_ko": [
-        "SSD"
-      ]
-    },
-    {
-      "id": "00b430e51eac",
-      "headline": "SK hynix Presents a Full Lineup of Memory Solutions Optimized for AI Infrastructure at DTF 2026",
-      "summary": "\u25b2 Youngpyo Joo, Vice President andhead of the System Architecture department, delivers the keynote",
-      "url": "https://news.skhynix.com/en/dtf-2026-5/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-08-26T01:32:12+00:00",
-      "tags": [
-        "Memory"
-      ],
-      "headline_ko": "SK hynix, DTF 2026\uc5d0\uc11c AI \uc778\ud504\ub77c\uc5d0 \ucd5c\uc801\ud654\ub41c \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ud480 \ub77c\uc778\uc5c5 \uc120\ubcf4\uc5ec",
-      "summary_ko": "\u25b2 \uc2dc\uc2a4\ud15c \uc544\ud0a4\ud14d\ucc98 \ubd80\ubb38 \ubd80\uc0ac\uc7a5 \uc8fc\uc601\ud45c(Youngpyo Joo)\uac00 \uae30\uc870 \uc5f0\uc124\uc744 \uc9c4\ud589\ud588\ub2e4.",
-      "tags_ko": [
-        "\uba54\ubaa8\ub9ac"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-09T07:39:07.946385+00:00",
-    "cached": 79,
-    "translated": 1,
+    "generated_at": "2026-12-10T11:15:36.455441+00:00",
+    "cached": 71,
+    "translated": 9,
     "skipped": 0
   }
 }

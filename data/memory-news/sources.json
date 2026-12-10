@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:39:03.827793+00:00",
+  "generated_at": "2026-12-10T11:15:14.300865+00:00",
   "sources": [
     {
       "id": "samsung_semiconductor",
@@ -28,7 +28,7 @@
       "name": "TrendForce",
       "url": "https://www.trendforce.com/feed/Semiconductors.html",
       "status": "ok",
-      "article_count": 7
+      "article_count": 6
     },
     {
       "id": "semiconductor_today",
