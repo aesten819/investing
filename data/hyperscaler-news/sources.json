@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:20:13.830164+00:00",
+  "generated_at": "2026-12-11T12:08:07.115998+00:00",
   "sources": [
     {
       "id": "aws_news_blog",
@@ -23,7 +23,7 @@
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/rss/",
       "type": "rss",
       "status": "ok",
-      "article_count": 7
+      "article_count": 6
     },
     {
       "id": "google_cloud",

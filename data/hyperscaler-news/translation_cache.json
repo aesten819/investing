@@ -13812,5 +13812,99 @@
       "data center",
       "\uc804\ub825"
     ]
+  },
+  "7b717d510268ee6868814fd8e5e0e56a3fe55459": {
+    "headline_ko": "\uc6b0\uc8fc\uc640 \ubc14\ub2e4\uc758 \ub370\uc774\ud130 \uc13c\ud130",
+    "summary_ko": "\uc6b0\uc8fc\uc640 \ubc14\ub2e4\uc5d0 \uc704\uce58\ud55c \ub370\uc774\ud130 \uc13c\ud130\ub97c \ub2e4\ub8ec\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "ea07573fdbedaf21c45134f6be4ffb2bc3b9adb1": {
+    "headline_ko": "\ucd9c\ucc98: Stream Data Centers",
+    "summary_ko": "\ucd9c\ucc98\ub294 Stream Data Centers\uc785\ub2c8\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "ed15f75af0ef2f01c779c3f5f0197eeff94378e1": {
+    "headline_ko": "AWS, \ucf5c\ub85c\ub77c\ub3c4 \uc624\ub85c\ub77c data center \ud504\ub85c\uc81d\ud2b8\uc6a9 150\uc5d0\uc774\ucee4 \ub9e4\uc785",
+    "summary_ko": "\ud574\ub2f9 \ud1a0\uc9c0\ub294 7,865\ub9cc \ub2ec\ub7ec\uc5d0 \ub9e4\uc785\ub410\ub2e4.",
+    "tags_ko": [
+      "AWS",
+      "data center"
+    ]
+  },
+  "8392314a721d398d66a423d33634c8f8ec9dce47": {
+    "headline_ko": "\ub274\uba55\uc2dc\ucf54 Project Jupiter \ucea0\ud37c\uc2a4\uc5d0\uc11c \ucd94\uac00\ub85c \ub450 \uac1c \ub3d9\uc774 \uc0c1\ub7c9\ub410\ub2e4",
+    "summary_ko": "\uccab \ubc88\uc9f8 \ub3d9\uc740 10\uc6d4\uc5d0 \uc0c1\ub7c9\ub410\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "c1f21eca5ea84a40e632dc55773752dc14fcf7fa": {
+    "headline_ko": "CDC, \ud638\uc8fc \uba5c\ubc84\ub978 \uc678\uacfd\uc5d0 480MW data center \ucea0\ud37c\uc2a4 \uacc4\ud68d",
+    "summary_ko": "CDC\ub294 Geelong \uc778\uadfc HyperDC \ud504\ub85c\uc81d\ud2b8\ub97c \uc778\uc218\ud55c\ub2e4.",
+    "tags_ko": [
+      "data center"
+    ]
+  },
+  "fb8fae35e3c375ddf95f6fe0f2c2d20550fea87a": {
+    "headline_ko": "Digital Realty, \uc778\ub3c4\ub124\uc2dc\uc544 \uc790\uce74\ub974\ud0c0\uc5d0\uc11c 27MW data center \ucc29\uacf5",
+    "summary_ko": "\ud68c\uc0ac\uac00 \uae30\uc874 \ucea0\ud37c\uc2a4\uc5d0 \uc0c8 \uac74\ubb3c\uc744 \ucd94\uac00\ud55c\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "90aed69108cc1431345b7483eebf6dc0d1af9592": {
+    "headline_ko": "IDCA \ud68c\uc7a5, \uad70 \ubcf4\ud638 data center \ud5c8\ube0c \ucd09\uad6c",
+    "summary_ko": "IDCA \ud68c\uc7a5 Mehdi Paryavi\ub294 \uad70\uc774 \ubcf4\ud638\ud558\ub294 \ub514\uc9c0\ud138 \ud5c8\ube0c\uc640 \uacc4\ud68d\ud615 \ucee4\ubba4\ub2c8\ud2f0\uac00 \ubbf8\uad6d \uc778\ud504\ub77c\ub97c \uac15\ud654\ud558\uace0 data center\uc5d0 \ub300\ud55c \ubc18\ub300\ub97c \uc644\ud654\ud560 \uc218 \uc788\ub2e4\uace0 \ub9d0\ud588\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "b0a828230d35341c80ad172d8df40c5de898fd6f": {
+    "headline_ko": "EdgeConneX, \ud540\ub780\ub4dc Vaasa\uc5d0 data center campus \ucd94\uc9c4",
+    "summary_ko": "\ucc29\uacf5\ud588\uc73c\uba70 1\ub2e8\uacc4\ub294 2028\ub144 \uac00\ub3d9 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "5234bdfbc3b3f65d69386d4118a08203d7ef740f": {
+    "headline_ko": "\uc2a4\ucf54\ud2c0\ub79c\ub4dc, \ub300\uaddc\ubaa8 data center \uc81c\ud55c \uaddc\uce59\uc5d0 \ub300\ud55c \uc758\uacac \uc218\ub834 \uc2dc\uc791",
+    "summary_ko": "data center \uc5c5\uacc4 \uc218\uc7a5\uc740 \uc774 \uaddc\uc81c\uac00 \uacbd\uc81c\uc5d0 \uc218\uc2ed\uc5b5 \ub2ec\ub7ec\uc758 \ube44\uc6a9\uc744 \ucd08\ub798\ud560 \uc218 \uc788\ub2e4\uace0 \uacbd\uace0\ud588\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "baa62df4bf96eae65877375d373ccecc31c1c7c9": {
+    "headline_ko": "AirJoule, \ud30c\ub9ac \uc778\uadfc Data4 data center\uc5d0 \ud3d0\uc5f4-\uc6a9\uc218 \uc2dc\uc2a4\ud15c \uc124\uce58",
+    "summary_ko": "\uc774 \uc2dc\uc2a4\ud15c\uc774 \uc2e4\uc81c \uc0c1\uc5c5\uc6a9 data center\uc5d0 \ubc30\ud3ec\ub41c \uac83\uc740 \uc774\ubc88\uc774 \ucc98\uc74c\uc774\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "5e316a82727632c426a0057e3c2fffb11dd4072f": {
+    "headline_ko": "\ub3c5\uc77c \uae30\uc13c \uc9c0\uc790\uccb4, data center \ubd80\uc9c0 \ub9e4\uac01 \uacc4\ud68d \ubc1c\ud45c",
+    "summary_ko": "\ud5e4\uc13c\uc8fc \uae30\uc13c\uc2dc\ub294 \uc2e0\uaddc data center \uac1c\ubc1c\uc744 \ucd09\uc9c4\ud558\uae30 \uc704\ud574 \uc5ec\ub7ec \ud544\uc9c0\ub97c \ub9e4\uac01\ud560 \uacc4\ud68d\uc774\ub2e4.",
+    "tags_ko": [
+      "data center"
+    ]
+  },
+  "00dfdd78d47fceb00a0f1c894db06d7414d5a8a1": {
+    "headline_ko": "AMD, \ub9ac\ub354\uc2ed \uac1c\ud3b8\u2026 ROCm \ub9ac\ub4dc Anush \uc2b9\uc9c4, McNamara\ub294 data center \ucc45\uc784\uc790\ub85c",
+    "summary_ko": "AMD\uac00 \u2018\ucc28\uae30 \uc131\uc7a5 \ub2e8\uacc4\u2019 \ucd94\uc9c4\uc744 \uc704\ud55c \ub9ac\ub354\uc2ed \uac1c\ud3b8\uc744 \ub2e8\ud589\ud588\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "13117360f82b0bbebcb397f2a6ca22f671608330": {
+    "headline_ko": "Nscale, \ub178\ub974\uc6e8\uc774 North Sea Energy Park\uc5d0\uc11c data center \ud504\ub85c\uc81d\ud2b8 \uac1c\ubc1c \ucd94\uc9c4",
+    "summary_ko": "Neocloud\uac00 \uacc4\ud68d\ub41c data center \ud504\ub85c\uc81d\ud2b8\uc758 \uad8c\ub9ac\ub97c \ud655\ubcf4\ud558\uae30\ub85c \ud569\uc758\ud588\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "\uc804\ub825",
+      "Neocloud"
+    ]
   }
 }
