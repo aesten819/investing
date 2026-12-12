@@ -1,7 +1,227 @@
 {
-  "generated_at": "2026-12-11T12:08:07.115998+00:00",
+  "generated_at": "2026-12-12T12:21:07.983644+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "d0ca2d9218dd",
+      "headline": "Our commitment to openness in AI data center communities",
+      "summary": "Our commitment to openness in AI data center communities",
+      "url": "https://www.oracle.com/news/announcement/oracle-statement-commitment-to-openness-2026-11-02/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-12T12:21:04.619626+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center"
+      ],
+      "headline_ko": "AI data center \ucee4\ubba4\ub2c8\ud2f0\uc758 \uac1c\ubc29\uc131\uc5d0 \ub300\ud55c \uc6b0\ub9ac\uc758 \uc57d\uc18d",
+      "summary_ko": "\uc6b0\ub9ac\ub294 AI data center \ucee4\ubba4\ub2c8\ud2f0\uc5d0\uc11c\uc758 \uac1c\ubc29\uc131\uc5d0 \ub300\ud55c \uc57d\uc18d\uc744 \ubc1d\ud799\ub2c8\ub2e4.",
+      "tags_ko": [
+        "AI Infrastructure",
+        "Data Center"
+      ]
+    },
+    {
+      "id": "9dde6562569c",
+      "headline": "Editorial illustration of a data center under construction alongside electrical transmission infrastructure, engineering blueprints and the U.S. Capitol.",
+      "summary": "Editorial illustration of a data center under construction alongside electrical transmission infrastructure, engineering blueprints and the U.S. Capitol.",
+      "url": "https://www.datacenterfrontier.com/energy/article/55424568/baaja-is-law-rewriting-the-data-center-development-playbook",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-12T12:21:04.619626+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\uac74\uc124 \uc911\uc778 data center\uc640 \uc804\ub825 \uc1a1\uc804 \uc778\ud504\ub77c, \uc5d4\uc9c0\ub2c8\uc5b4\ub9c1 \uccad\uc0ac\uc9c4, \ubbf8\uad6d \uad6d\ud68c\uc758\uc0ac\ub2f9\uc744 \ub2f4\uc740 \ud3b8\uc9d1 \uc77c\ub7ec\uc2a4\ud2b8.",
+      "summary_ko": "\uac74\uc124 \uc911\uc778 data center\uc640 \uc804\ub825 \uc1a1\uc804 \uc778\ud504\ub77c, \uc5d4\uc9c0\ub2c8\uc5b4\ub9c1 \uccad\uc0ac\uc9c4, \ubbf8\uad6d \uad6d\ud68c\uc758\uc0ac\ub2f9\uc744 \ud568\uaed8 \uadf8\ub9b0 \ud3b8\uc9d1 \uc77c\ub7ec\uc2a4\ud2b8\uc785\ub2c8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "62f157057f20",
+      "headline": "The 800 VDC Shift Runs Through Every Connection Point",
+      "summary": "As AI racks approach megawatt scale, 800 VDC is emerging as a more efficient power architecture, but connectors, protection, and standards remain key hurdles.",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/the-800-vdc-shift-runs-through-every-connection-point",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-11T18:52:15+00:00",
+      "tags": [
+        "Capacity",
+        "Power"
+      ],
+      "headline_ko": "800 VDC \uc804\ud658, \ubaa8\ub4e0 \uc5f0\uacb0 \uc9c0\uc810\uc774 \uad00\uac74",
+      "summary_ko": "AI \ub799\uc774 MW \uaddc\ubaa8\uc5d0 \uadfc\uc811\ud558\uba74\uc11c 800 VDC\uac00 \ub354 \ud6a8\uc728\uc801\uc778 \uc804\ub825 \uc544\ud0a4\ud14d\ucc98\ub85c \ubd80\uc0c1\ud558\uace0 \uc788\uc9c0\ub9cc, \ucee4\ub125\ud130\uc640 \ubcf4\ud638 \uc7a5\uce58, \ud45c\uc900\uc740 \uc5ec\uc804\ud788 \ud575\uc2ec \uacfc\uc81c\ub85c \ub0a8\uc544 \uc788\ub2e4.",
+      "tags_ko": [
+        "Capacity",
+        "Power"
+      ]
+    },
+    {
+      "id": "a50ccfc2906a",
+      "headline": "Data Center Expansion Outpaces Monitoring, Survey Finds",
+      "summary": "A Butlr-commissioned survey suggests many data centers are expanding for AI before monitoring is fully in place, increasing the risk of missed heat and cooling issues.",
+      "url": "https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-11T17:30:39+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "\uc124\ubb38\uc870\uc0ac: data center \ud655\uc7a5 \uc18d\ub3c4, \ubaa8\ub2c8\ud130\ub9c1 \uc55e\uc9c8\ub7ec",
+      "summary_ko": "Butlr \uc758\ub8b0 \uc124\ubb38\uc870\uc0ac\uc5d0 \ub530\ub974\uba74 \ub9ce\uc740 data center\uac00 \ubaa8\ub2c8\ud130\ub9c1 \uccb4\uacc4\ub97c \uc644\uc804\ud788 \uac16\ucd94\uae30 \uc804\uc5d0 AI\ub97c \uc704\ud574 \ud655\uc7a5\ud558\uba74\uc11c \uc5f4 \ubc0f \ub0c9\uac01 \ubb38\uc81c\ub97c \ub193\uce60 \uc704\ud5d8\uc774 \ucee4\uc9c0\ub294 \uac83\uc73c\ub85c \ub098\ud0c0\ub0ac\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "27edf9a96a69",
+      "headline": "Sea gets approval for 40MW data center in Singapore",
+      "summary": "Will be located in Jurong Island Data Center Park",
+      "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T17:23:37+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Sea, \uc2f1\uac00\ud3ec\ub974 40MW data center \uc2b9\uc778 \ud68d\ub4dd",
+      "summary_ko": "Jurong Island Data Center Park\uc5d0 \uc704\uce58\ud560 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "1658d99e3141",
+      "headline": "Data center project in Re\u0219i\u021ba, Romania, canceled",
+      "summary": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
+      "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T16:44:38+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "\ub8e8\ub9c8\ub2c8\uc544 \ub808\uc2dc\ucc28 data center \ud504\ub85c\uc81d\ud2b8 \ucde8\uc18c",
+      "summary_ko": "\ub8e8\ub9c8\ub2c8\uc544 \uc11c\ubd80\uc5d0\uc11c \ucd94\uc9c4\ub41c \uc774 \uc0ac\uc5c5\uc740 \ud544\uc694\ud55c \uc804\ub825, \uad11\ucf00\uc774\ube14, \uc218\ub3c4 \ub124\ud2b8\uc6cc\ud06c \uc5f0\uacb0\uc744 \ud655\ubcf4\ud558\uc9c0 \ubabb\ud588\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "4899fb02d6e9",
+      "headline": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "summary": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T16:42:01+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "CoreWeave, \ud50c\ub85c\ub9ac\ub2e4 Indiantown\uc5d0 192.5MW data center \uacc4\ud68d",
+      "summary_ko": "CoreWeave\ub294 Fontainebleau Digital \ubc0f Warfield 18 LLC\uc640 \uac1c\ubc1c \ud30c\ud2b8\ub108\ub85c \ucc38\uc5ec\ud55c\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "1311b962f651",
+      "headline": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "summary": "Disqualifies 18 proposed projects as part of data center audit",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T16:37:24+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "ERCOT, data center \uc8fc\ub3c4\ub85c 2032\ub144\uae4c\uc9c0 \ud14d\uc0ac\uc2a4 \uc804\ub825 \uc218\uc694\uac00 \ub450 \ubc30\ub85c \ub298 \uc218 \uc788\ub2e4\uace0 \uc804\ub9dd",
+      "summary_ko": "data center \uac10\uc0ac\uc758 \uc77c\ud658\uc73c\ub85c \uc81c\uc548\ub41c 18\uac1c \ud504\ub85c\uc81d\ud2b8\ub97c \ubd80\uc801\uaca9 \ucc98\ub9ac\ud588\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "8b2dd2ee675d",
+      "headline": "Digital Realty breaks ground on Cyberjaya data center",
+      "summary": "KUL12 to add 14MW of capacity",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T15:51:40+00:00",
+      "tags": [
+        "Data Center",
+        "Capacity"
+      ],
+      "headline_ko": "Digital Realty, Cyberjaya data center \ucc29\uacf5",
+      "summary_ko": "KUL12\ub294 14MW capacity\ub97c \ucd94\uac00\ud560 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "Capacity"
+      ]
+    },
+    {
+      "id": "3cc44501cbfe",
+      "headline": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+      "summary": "Vantage to continue to operate facility, AIIM eyes further data center investments in SA",
+      "url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T15:48:44+00:00",
+      "tags": [
+        "Data Center",
+        "Capex"
+      ],
+      "headline_ko": "Vantage, Jo'burg data center\ub97c African Infrastructure Investment Managers\uc5d0 \ub9e4\uac01",
+      "summary_ko": "Vantage\ub294 Jo'burg data center\ub97c African Infrastructure Investment Managers\uc5d0 \ub9e4\uac01\ud55c \ub4a4\uc5d0\ub3c4 \ud574\ub2f9 \uc2dc\uc124\uc744 \uacc4\uc18d \uc6b4\uc601\ud558\uace0, AIIM\uc740 \ub0a8\uc544\ud504\ub9ac\uce74\uacf5\ud654\uad6d\uc5d0\uc11c \ucd94\uac00 data center \ud22c\uc790\ub97c \uac80\ud1a0\ud55c\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "capex"
+      ]
+    },
+    {
+      "id": "7fb75e28a80f",
+      "headline": "After the grid date, who reads the first fault?",
+      "summary": "And a look into how these faults can be managed",
+      "url": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T15:29:30+00:00",
+      "tags": [
+        "Power"
+      ],
+      "headline_ko": "grid date \uc774\ud6c4, \uccab \uc7a5\uc560\ub294 \ub204\uac00 \uc77d\ub294\uac00?",
+      "summary_ko": "\uc774\ub7ec\ud55c \uc7a5\uc560\ub97c \uc5b4\ub5bb\uac8c \uad00\ub9ac\ud560 \uc218 \uc788\ub294\uc9c0\ub3c4 \uc0b4\ud3b4\ubcf8\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "490e042fb029",
+      "headline": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+      "summary": "Will apply to facilities with a capacity of 15MW or more",
+      "url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T12:37:45+00:00",
+      "tags": [
+        "Data Center",
+        "Capacity"
+      ],
+      "headline_ko": "\ub274\uc0ac\uc6b0\uc2a4\uc6e8\uc77c\uc2a4\uc8fc, \ub300\ud615 data center\uc5d0 \uc2e0\uaddc \uc7ac\uc0dd\uc5d0\ub108\uc9c0\u00b7\uc800\uc7a5\uc7a5\uce58\ub85c \uc218\uc694 \ucda9\ub2f9 \uc694\uad6c\ud558\ub294 \uaddc\uce59 \ud655\uc815",
+      "summary_ko": "capacity 15MW \uc774\uc0c1 \uc2dc\uc124\uc5d0 \uc801\uc6a9\ub41c\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "Capacity"
+      ]
+    },
     {
       "id": "12ce79e21047",
       "headline": "Data Centers in Space and at Sea",
@@ -34,6 +254,23 @@
       "summary_ko": "\ucd9c\ucc98\ub294 Stream Data Centers\uc785\ub2c8\ub2e4.",
       "tags_ko": [
         "Data Center"
+      ]
+    },
+    {
+      "id": "860882da82cf",
+      "headline": "Global colocation revenues surpass $20bn in Q3 2026",
+      "summary": "An increase of 18 percent YoY",
+      "url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-11T12:07:42+00:00",
+      "tags": [
+        "Colocation"
+      ],
+      "headline_ko": "2026\ub144 3\ubd84\uae30 \uae00\ub85c\ubc8c colocation \ub9e4\ucd9c 200\uc5b5 \ub2ec\ub7ec \ub3cc\ud30c",
+      "summary_ko": "\uc804\ub144 \ub300\ube44 18% \uc99d\uac00\ud55c \uc218\uce58\ub2e4.",
+      "tags_ko": [
+        "colocation"
       ]
     },
     {
@@ -2686,243 +2923,12 @@
         "AI Infrastructure",
         "Data Center"
       ]
-    },
-    {
-      "id": "e6162c10c942",
-      "headline": "Federal state of Vienna, Austria, publishes new data center strategy",
-      "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
-      "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-28T12:00:47+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\uc624\uc2a4\ud2b8\ub9ac\uc544 \ube48\uc8fc, \uc0c8 \ub370\uc774\ud130 \uc13c\ud130 \uc804\ub7b5 \ubc1c\ud45c",
-      "summary_ko": "\uc0c8 \uacc4\ud68d\uc740 \uc218\ub3c4 \ub0b4 \ud504\ub85c\uc81d\ud2b8\uc758 \uc9c0\uc18d\uac00\ub2a5\uc131\uacfc \ud6a8\uc728\uc131\uc744 \ub192\uc774\uae30 \uc704\ud574 \ub9c8\ub828\ub410\ub2e4.",
-      "tags_ko": [
-        "\ub370\uc774\ud130 \uc13c\ud130"
-      ]
-    },
-    {
-      "id": "24177e724289",
-      "headline": "The hidden reliability layer in data centers: why physical connections matter more than ever",
-      "summary": "The infrastructure layer nobody measures until it fails",
-      "url": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-28T11:00:27+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Data Center\uc758 \uc228\uc740 \uc2e0\ub8b0\uc131 \uacc4\uce35: \ubb3c\ub9ac\uc801 \uc5f0\uacb0\uc774 \uadf8 \uc5b4\ub290 \ub54c\ubcf4\ub2e4 \uc911\uc694\ud55c \uc774\uc720",
-      "summary_ko": "\uc774\ub294 \uc7a5\uc560\uac00 \ubc1c\uc0dd\ud558\uae30 \uc804\uae4c\uc9c0 \uc544\ubb34\ub3c4 \uce21\uc815\ud558\uc9c0 \uc54a\ub294 \uc778\ud504\ub77c \uacc4\uce35\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "18104b19726e",
-      "headline": "Synergy Updates Its Ranking of the World\u2019s Top 20 Hyperscale Data Center Locations",
-      "summary": "Synergy Updates Its Ranking of the World\u2019s Top 20 Hyperscale Data Center Locations",
-      "url": "https://www.srgresearch.com/articles/synergy-updates-its-ranking-of-the-worlds-top-20-hyperscale-data-center-locations",
-      "source": "Synergy Research",
-      "source_id": "synergy_research",
-      "published_at": "2026-11-28T04:46:21.257813+00:00",
-      "tags": [
-        "Data Center",
-        "Colocation"
-      ],
-      "headline_ko": "Synergy, \uc138\uacc4 \uc0c1\uc704 20\uac1c Hyperscale \ub370\uc774\ud130 \uc13c\ud130 \uc704\uce58 \uc21c\uc704 \uc5c5\ub370\uc774\ud2b8",
-      "summary_ko": "Synergy\uac00 \uc138\uacc4 \uc0c1\uc704 20\uac1c Hyperscale \ub370\uc774\ud130 \uc13c\ud130 \uc704\uce58 \uc21c\uc704\ub97c \uc5c5\ub370\uc774\ud2b8\ud588\uc2b5\ub2c8\ub2e4.",
-      "tags_ko": [
-        "\ub370\uc774\ud130 \uc13c\ud130",
-        "\ucf5c\ub85c\ucf00\uc774\uc158"
-      ]
-    },
-    {
-      "id": "99607e6f8e75",
-      "headline": "The World's Total Data Center Capacity is Shifting Rapidly to Hyperscale Operators",
-      "summary": "The World's Total Data Center Capacity is Shifting Rapidly to Hyperscale Operators",
-      "url": "https://www.srgresearch.com/articles/the-worlds-total-data-center-capacity-is-shifting-rapidly-to-hyperscale-operators",
-      "source": "Synergy Research",
-      "source_id": "synergy_research",
-      "published_at": "2026-11-28T04:46:21.257813+00:00",
-      "tags": [
-        "Data Center",
-        "Capacity",
-        "Colocation"
-      ],
-      "headline_ko": "\uc138\uacc4 Data Center \ucd1d \uc6a9\ub7c9\uc774 Hyperscale Operators\ub85c \uae09\uc18d\ud788 \uc774\ub3d9 \uc911",
-      "summary_ko": "\uc138\uacc4 Data Center \ucd1d \uc6a9\ub7c9\uc774 Hyperscale Operators\ub85c \uae09\uc18d\ud788 \uc774\ub3d9\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Capacity",
-        "Colocation"
-      ]
-    },
-    {
-      "id": "855e845b6f90",
-      "headline": "Built different: Inside TRG\u2019s homegrown data center business",
-      "summary": "From a family-run hosting business in Atlanta to a growing data center operator in Houston",
-      "url": "https://www.datacenterdynamics.com/en/analysis/trg-data-center-houston-atlanta/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T17:16:00+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ub0a8\ub2e4\ub978 \uad6c\ucd95: TRG\uc758 \uc790\uccb4 data center \uc0ac\uc5c5 \ub4e4\uc5ec\ub2e4\ubcf4\uae30",
-      "summary_ko": "TRG\ub294 \uc560\ud2c0\ub79c\ud0c0\uc758 \uac00\uc871 \uc6b4\uc601 \ud638\uc2a4\ud305 \uc0ac\uc5c5\uc5d0\uc11c \ud734\uc2a4\ud134\uc758 \uc131\uc7a5\ud558\ub294 data center \uc6b4\uc601\uc0ac\ub85c \uc774\uc5b4\uc9c0\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "42ad2d046401",
-      "headline": "Datlantis pitches underwater data centers powered by offshore wind",
-      "summary": "Elsewhere, Russia prepares to send floating data center to the Antarctic",
-      "url": "https://www.datacenterdynamics.com/en/news/datlantis-pitches-underwater-data-centers-powered-by-offshore-wind/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T16:29:32+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Datlantis, \ud574\uc0c1\ud48d\ub825\uc73c\ub85c \uad6c\ub3d9\ub418\ub294 \uc218\uc911 data center \uc81c\uc548",
-      "summary_ko": "\ud55c\ud3b8 \ub7ec\uc2dc\uc544\ub294 \ubd80\uc720\uc2dd data center\ub97c \ub0a8\uadf9\uc73c\ub85c \ubcf4\ub0bc \uc900\ube44\ub97c \ud558\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "f68fa00eae23",
-      "headline": "The silicone advantage: why next-gen data centers need a breathable skin",
-      "summary": "And how silicone can shield construction schedule from seasonal weather disruptions",
-      "url": "https://www.datacenterdynamics.com/en/opinions/the-silicone-advantage-why-next-gen-data-centers-need-a-breathable-skin/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T15:30:35+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\uc2e4\ub9ac\ucf58\uc758 \uc774\uc810: \ucc28\uc138\ub300 \ub370\uc774\ud130\uc13c\ud130\uc5d0 '\uc228 \uc26c\ub294 \ud53c\ubd80'\uac00 \ud544\uc694\ud55c \uc774\uc720",
-      "summary_ko": "\uc2e4\ub9ac\ucf58\uc774 \uacc4\uc808\uc131 \uae30\uc0c1 \ucc28\uc9c8\ub85c\ubd80\ud130 \uac74\uc124 \uc77c\uc815\uc744 \uc5b4\ub5bb\uac8c \ubcf4\ud638\ud560 \uc218 \uc788\ub294\uc9c0\ub3c4 \ub2e4\ub8ec\ub2e4.",
-      "tags_ko": [
-        "\ub370\uc774\ud130\uc13c\ud130"
-      ]
-    },
-    {
-      "id": "5e2aee45203f",
-      "headline": "Hyperscale data center solutions for confident decommissioning",
-      "summary": "Safe, secure, and seamless",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/hyperscale-data-center-solutions-for-confident-decommissioning/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T15:29:16+00:00",
-      "tags": [
-        "Data Center",
-        "Colocation"
-      ],
-      "headline_ko": "\ud655\uc2e0\uc744 \uac16\uace0 \ub514\ucee4\ubbf8\uc154\ub2dd\ud560 \uc218 \uc788\ub294 hyperscale data center \uc194\ub8e8\uc158",
-      "summary_ko": "\uc548\uc804\ud558\uace0 \ubcf4\uc548\uc131\uc774 \ub6f0\uc5b4\ub098\uba70 \uc6d0\ud65c\ud569\ub2c8\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Colocation"
-      ]
-    },
-    {
-      "id": "1d7a1cef8fbc",
-      "headline": "Nexus DC files to build two data center buildings at site in Hubbard, Texas",
-      "summary": "Adds to two other data center buildings it is planning to construct on the site",
-      "url": "https://www.datacenterdynamics.com/en/news/nexus-dc-files-to-build-two-data-center-buildings-at-site-in-hubbard-texas/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T14:30:41+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Nexus DC, \ud14d\uc0ac\uc2a4 Hubbard \ubd80\uc9c0\uc5d0 data center \uac74\ubb3c 2\ub3d9 \uac74\uc124 \uc2e0\uccad\uc11c \uc81c\ucd9c",
-      "summary_ko": "\uc774\ub294 \ud574\ub2f9 \ubd80\uc9c0\uc5d0 \uac74\uc124 \uacc4\ud68d \uc911\uc778 \ub2e4\ub978 data center \uac74\ubb3c 2\ub3d9\uc5d0 \ub354\ud574\uc9c0\ub294 \uac83\uc774\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "0e4333ecd215",
-      "headline": "SpaceX installs $250m worth of Tesla Megapack batteries at Starbase data center site in Texas - report",
-      "summary": "Company seeking to develop up to $24bn data center and natural gas power plant at the site",
-      "url": "https://www.datacenterdynamics.com/en/news/spacex-installs-250m-worth-of-tesla-megapack-batteries-at-starbase-data-center-site-in-texas-report/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T14:00:38+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "SpaceX, \ud14d\uc0ac\uc2a4 Starbase data center \ubd80\uc9c0\uc5d0 2\uc5b5 5\ucc9c\ub9cc \ub2ec\ub7ec \uc0c1\ub2f9 Tesla Megapack \ubc30\ud130\ub9ac \uc124\uce58 - \ubcf4\ub3c4",
-      "summary_ko": "\ud68c\uc0ac\ub294 \ud574\ub2f9 \ubd80\uc9c0\uc5d0 \ucd5c\ub300 240\uc5b5 \ub2ec\ub7ec \uaddc\ubaa8\uc758 data center\uc640 \ucc9c\uc5f0\uac00\uc2a4 \ubc1c\uc804\uc18c\ub97c \uac1c\ubc1c\ud558\ub824 \ud55c\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "26617f9d56ff",
-      "headline": "Vodafone to triple Safaricom\u2019s data center footprint to 35MW",
-      "summary": "Telco\u2019s footprint currently totals 9.1MW across six facilities",
-      "url": "https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T13:44:13+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Vodafone, Safaricom\uc758 data center \uaddc\ubaa8\ub97c 35MW\ub85c 3\ubc30 \ud655\ub300",
-      "summary_ko": "\ud604\uc7ac \uc774 \ud1b5\uc2e0\uc0ac\uc758 data center \uaddc\ubaa8\ub294 6\uac1c \uc2dc\uc124\uc5d0 \uac78\uccd0 \ucd1d 9.1MW\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "dfe021d35bb5",
-      "headline": "Galaxy Digital files for next phase of development at Helios data center campus in Texas",
-      "summary": "Company looks to build another building at CoreWeave-leased campus",
-      "url": "https://www.datacenterdynamics.com/en/news/galaxy-digital-files-for-next-phase-of-development-at-helios-data-center-campus-in-texas/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T13:40:40+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Galaxy Digital, \ud14d\uc0ac\uc2a4 Helios data center \ucea0\ud37c\uc2a4 \ucc28\uae30 \uac1c\ubc1c \ub2e8\uacc4 \uc2e0\uccad",
-      "summary_ko": "\ud68c\uc0ac\ub294 CoreWeave\uac00 \uc784\ucc28\ud55c \ucea0\ud37c\uc2a4\uc5d0 \ucd94\uac00 \uac74\ubb3c\uc744 \uac74\uc124\ud560 \uacc4\ud68d\uc774\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "99d23ba954c0",
-      "headline": "NeuralSat raises $3.2m pre-seed on 72-satellite 50Gbps data relay & processing constellation",
-      "summary": "Startup offers European compute-ready orbital access and data network to unlock LEO power in the EU",
-      "url": "https://www.datacenterdynamics.com/en/news/neuralsat-raises-32m-pre-seed-on-72-satellite-50gbps-data-relay-processing-constellation/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-27T13:30:57+00:00",
-      "tags": [
-        "Power"
-      ],
-      "headline_ko": "NeuralSat, 72\uac1c \uc704\uc131 50Gbps \ub370\uc774\ud130 \uc911\uacc4\u00b7\ucc98\ub9ac \ucee8\uc2a4\ud154\ub808\uc774\uc158\uc73c\ub85c 320\ub9cc \ub2ec\ub7ec \ud504\ub9ac\uc2dc\ub4dc \ud22c\uc790 \uc720\uce58",
-      "summary_ko": "\uc774 \uc2a4\ud0c0\ud2b8\uc5c5\uc740 \uc720\ub7fd\uc758 \ucef4\ud4e8\ud2b8 \uc9c0\uc6d0 \uada4\ub3c4 \uc811\uadfc\uacfc \ub370\uc774\ud130 \ub124\ud2b8\uc6cc\ud06c\ub97c \uc81c\uacf5\ud574 EU \ub0b4 LEO \uc804\ub825 \ud65c\uc6a9\uc744 \uac00\ub2a5\ud558\uac8c \ud55c\ub2e4.",
-      "tags_ko": [
-        "\uc804\ub825"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-11T12:08:36.400923+00:00",
+    "generated_at": "2026-12-12T12:21:39.967230+00:00",
     "cached": 147,
     "translated": 13,
     "skipped": 0
