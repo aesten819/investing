@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-12T12:21:07.983644+00:00",
+  "generated_at": "2026-12-13T10:03:41.797639+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "18104b19726e",
+      "headline": "Synergy Updates Its Ranking of the World\u2019s Top 20 Hyperscale Data Center Locations",
+      "summary": "Synergy Updates Its Ranking of the World\u2019s Top 20 Hyperscale Data Center Locations",
+      "url": "https://www.srgresearch.com/articles/synergy-updates-its-ranking-of-the-worlds-top-20-hyperscale-data-center-locations",
+      "source": "Synergy Research",
+      "source_id": "synergy_research",
+      "published_at": "2026-12-13T10:03:37.170837+00:00",
+      "tags": [
+        "Data Center",
+        "Colocation"
+      ],
+      "headline_ko": "Synergy, \uc138\uacc4 \uc0c1\uc704 20\uac1c Hyperscale \ub370\uc774\ud130 \uc13c\ud130 \uc704\uce58 \uc21c\uc704 \uc5c5\ub370\uc774\ud2b8",
+      "summary_ko": "Synergy\uac00 \uc138\uacc4 \uc0c1\uc704 20\uac1c Hyperscale \ub370\uc774\ud130 \uc13c\ud130 \uc704\uce58 \uc21c\uc704\ub97c \uc5c5\ub370\uc774\ud2b8\ud588\uc2b5\ub2c8\ub2e4.",
+      "tags_ko": [
+        "\ub370\uc774\ud130 \uc13c\ud130",
+        "\ucf5c\ub85c\ucf00\uc774\uc158"
+      ]
+    },
     {
       "id": "d0ca2d9218dd",
       "headline": "Our commitment to openness in AI data center communities",
@@ -2904,33 +2923,14 @@
       "tags_ko": [
         "Colocation"
       ]
-    },
-    {
-      "id": "5be61d0e1d5c",
-      "headline": "Construction begins on AI data center for Leipzig University, Germany",
-      "summary": "Facility being constructed at Alte Messe",
-      "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-11-28T18:00:42+00:00",
-      "tags": [
-        "AI Infrastructure",
-        "Data Center"
-      ],
-      "headline_ko": "\ub3c5\uc77c \ub77c\uc774\ud504\uce58\ud788 \ub300\ud559 AI data center \ucc29\uacf5",
-      "summary_ko": "Alte Messe \ubd80\uc9c0\uc5d0 \uc2dc\uc124\uc744 \uac74\uc124 \uc911\uc774\ub2e4.",
-      "tags_ko": [
-        "AI Infrastructure",
-        "Data Center"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-12T12:21:39.967230+00:00",
-    "cached": 147,
-    "translated": 13,
+    "generated_at": "2026-12-13T10:03:41.856840+00:00",
+    "cached": 160,
+    "translated": 0,
     "skipped": 0
   }
 }
