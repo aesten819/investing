@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:51:38.858803+00:00",
+  "generated_at": "2026-12-15T16:52:14.696983+00:00",
   "sources": [
     {
       "id": "aws_news_blog",
@@ -63,7 +63,7 @@
       "url": "https://www.datacenterdynamics.com/rss/",
       "type": "rss",
       "status": "ok",
-      "article_count": 8
+      "article_count": 14
     },
     {
       "id": "data_center_knowledge",
@@ -71,7 +71,7 @@
       "url": "https://www.datacenterknowledge.com/rss.xml",
       "type": "rss",
       "status": "ok",
-      "article_count": 42
+      "article_count": 43
     },
     {
       "id": "synergy_research",
