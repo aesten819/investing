@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:44:33.298265+00:00",
+  "generated_at": "2026-12-16T10:11:31.076455+00:00",
   "sources": [
     {
       "id": "samsung_semiconductor",
@@ -28,14 +28,15 @@
       "name": "TrendForce",
       "url": "https://www.trendforce.com/feed/Semiconductors.html",
       "status": "ok",
-      "article_count": 6
+      "article_count": 5
     },
     {
       "id": "semiconductor_today",
       "name": "Semiconductor Today",
       "url": "https://www.semiconductor-today.com/rss/news.xml",
-      "status": "ok",
-      "article_count": 7
+      "status": "error",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "article_count": 0
     }
   ]
 }
