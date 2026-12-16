@@ -14146,5 +14146,44 @@
       "Data Center",
       "\uc804\ub825"
     ]
+  },
+  "ca77356da73e0474c5125a7bda4895e9486bc3cc": {
+    "headline_ko": "\ub178\uc2a4\ub2e4\ucf54\ud0c0 \ub18d\uc9c0 \uc0ac\uc774\uc5d0\uc11c \uac74\uc124 \uc911\uc778 Applied Digital\uc758 Polaris Forge 1 AI data center \ucea0\ud37c\uc2a4 \ud56d\uacf5 \uc0ac\uc9c4",
+    "summary_ko": "\ub178\uc2a4\ub2e4\ucf54\ud0c0 \ub18d\uc9c0 \uc0ac\uc774\uc5d0\uc11c \uac74\uc124 \uc911\uc778 Applied Digital\uc758 Polaris Forge 1 AI data center \ucea0\ud37c\uc2a4\ub97c \ud56d\uacf5\uc5d0\uc11c \ub2f4\uc740 \uc0ac\uc9c4\uc774\ub2e4.",
+    "tags_ko": [
+      "AI Infrastructure",
+      "Data Center"
+    ]
+  },
+  "abb3cfa25c2698012d32465da85477ab79395f93": {
+    "headline_ko": "\uc720\ub7fd 6\ub144 power grid \uc5f0\uacb0 \ub300\uae30, data center\ub97c \uc790\uccb4 \uc804\ub825\uc73c\ub85c \ub0b4\ubaac\ub2e4",
+    "summary_ko": "\uc720\ub7fd\uc5d0\uc11c 6\ub144\uc5d0 \ub2ec\ud558\ub294 power grid \uc5f0\uacb0 \ub300\uae30\ub85c data center \uac1c\ubc1c\uc0ac\ub4e4\uc774 \uc790\uccb4 \uc804\ub825\uacfc \ub2e8\uacc4\uc801 \uac74\uc124\ub85c \uc774\ub3d9\ud558\uace0 \uc788\uc73c\uba70, \uc774\ub294 \uc0c8\ub85c\uc6b4 \uc778\ud504\ub77c \ubc0f \uc6b4\uc601 \uacfc\uc81c\ub97c \uc57c\uae30\ud558\uace0 \uc788\ub2e4.",
+    "tags_ko": [
+      "data center",
+      "\uc804\ub825"
+    ]
+  },
+  "57c1e230c72f8652d8b624014baaf604fb953245": {
+    "headline_ko": "Anthropic, \ucf04\ud130\ud0a4 AI \ucea0\ud37c\uc2a4 \uc704\ud55c TeraWulf 52\uc5b55000\ub9cc \ub2ec\ub7ec \ub300\ucd9c \uc774\uc790 \ubcf4\uc870",
+    "summary_ko": "\uc774 AI \uae30\uc5c5\uc740 8.6%\uac00 \ub118\ub294 \ud574\ub2f9 \ub300\ucd9c\uc758 \uc774\uc790 \uc9c0\uae09\uc744 \ubcf4\uc99d\ud560 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "f3fa43d8acb3fe7be11bd93e4bb08904175db9c2": {
+    "headline_ko": "\ub370\uc774\ud130 \uc13c\ud130\uac00 \uc774\uc911\ud654\ud558\uc9c0 \uc54a\uc740 \ub2e8 \ud558\ub098\uc758 \uc2dc\uc2a4\ud15c",
+    "summary_ko": "\ub370\uc774\ud130 \uc13c\ud130\ub294 \uc804\ub825\uacfc \ub0c9\uac01\uc758 \uc774\uc911\ud654\ub97c \uacc4\ud68d\ud558\uc9c0\ub9cc \uac74\ubb3c \ub0b4 \ubb34\uc120 \uc778\ud504\ub77c(in-building wireless)\ub294 \uac04\uacfc\ud558\ub294 \uacbd\uc6b0\uac00 \ub9ce\uc544, \ud53c\ud560 \uc218 \uc788\ub294 \uc6b4\uc601 \ubc0f \uc784\ub300 \ub9ac\uc2a4\ud06c\ub97c \ucd08\ub798\ud55c\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "\uc804\ub825"
+    ]
+  },
+  "ea41a26af8a0ece339f72b439dce2490c670026a": {
+    "headline_ko": "AWS \uce60\ub808 cloud region, \uc815\uc2dd \ucd9c\uc2dc",
+    "summary_ko": "\uc77c\ubd80 \uace0\uac1d\uc5d0\uac8c \uc81c\uacf5\ub41c \uc9c0 \ud55c \ub2ec \ub9cc\uc5d0 \uc77c\ubc18 \uc81c\uacf5\uc774 \uc2dc\uc791\ub410\ub2e4.",
+    "tags_ko": [
+      "AWS",
+      "Capacity"
+    ]
   }
 }

@@ -1,7 +1,98 @@
 {
-  "generated_at": "2026-12-15T16:52:14.696983+00:00",
+  "generated_at": "2026-12-16T10:13:35.422847+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "a5554b92c662",
+      "headline": "Tier Two Metro Markets are Reshaping the Colocation World",
+      "summary": "Tier Two Metro Markets are Reshaping the Colocation World",
+      "url": "https://www.srgresearch.com/articles/tier-two-metro-markets-are-reshaping-the-colocation-world",
+      "source": "Synergy Research",
+      "source_id": "synergy_research",
+      "published_at": "2026-12-16T10:13:31.470246+00:00",
+      "tags": [
+        "Colocation"
+      ],
+      "headline_ko": "Tier Two \uba54\ud2b8\ub85c \uc2dc\uc7a5\uc774 Colocation \uc2dc\uc7a5\uc744 \uc7ac\ud3b8\ud558\ub2e4",
+      "summary_ko": "Tier Two \uba54\ud2b8\ub85c \uc2dc\uc7a5\uc774 Colocation \uc2dc\uc7a5\uc744 \uc7ac\ud3b8\ud558\uace0 \uc788\ub2e4",
+      "tags_ko": [
+        "Colocation"
+      ]
+    },
+    {
+      "id": "ca0457629a3c",
+      "headline": "Aerial view of Applied Digital\u2019s Polaris Forge 1 AI data center campus under construction amid North Dakota farmland.",
+      "summary": "Aerial view of Applied Digital\u2019s Polaris Forge 1 AI data center campus under construction amid North Dakota farmland.",
+      "url": "https://www.datacenterfrontier.com/machine-learning/podcast/55425387/applied-digital-ceo-wes-cummins-on-the-next-gigawatt",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-16T10:13:31.470246+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center"
+      ],
+      "headline_ko": "\ub178\uc2a4\ub2e4\ucf54\ud0c0 \ub18d\uc9c0 \uc0ac\uc774\uc5d0\uc11c \uac74\uc124 \uc911\uc778 Applied Digital\uc758 Polaris Forge 1 AI data center \ucea0\ud37c\uc2a4 \ud56d\uacf5 \uc0ac\uc9c4",
+      "summary_ko": "\ub178\uc2a4\ub2e4\ucf54\ud0c0 \ub18d\uc9c0 \uc0ac\uc774\uc5d0\uc11c \uac74\uc124 \uc911\uc778 Applied Digital\uc758 Polaris Forge 1 AI data center \ucea0\ud37c\uc2a4\ub97c \ud56d\uacf5\uc5d0\uc11c \ub2f4\uc740 \uc0ac\uc9c4\uc774\ub2e4.",
+      "tags_ko": [
+        "AI Infrastructure",
+        "Data Center"
+      ]
+    },
+    {
+      "id": "b90b12aacf80",
+      "headline": "Europe\u2019s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power",
+      "summary": "Six-year grid connection waits are pushing European data center developers toward on-site power and phased construction, creating new infrastructure and operational challenges.",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/europe-s-six-year-grid-wait-pushes-data-centers-toward-on-site-power",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "\uc720\ub7fd 6\ub144 power grid \uc5f0\uacb0 \ub300\uae30, data center\ub97c \uc790\uccb4 \uc804\ub825\uc73c\ub85c \ub0b4\ubaac\ub2e4",
+      "summary_ko": "\uc720\ub7fd\uc5d0\uc11c 6\ub144\uc5d0 \ub2ec\ud558\ub294 power grid \uc5f0\uacb0 \ub300\uae30\ub85c data center \uac1c\ubc1c\uc0ac\ub4e4\uc774 \uc790\uccb4 \uc804\ub825\uacfc \ub2e8\uacc4\uc801 \uac74\uc124\ub85c \uc774\ub3d9\ud558\uace0 \uc788\uc73c\uba70, \uc774\ub294 \uc0c8\ub85c\uc6b4 \uc778\ud504\ub77c \ubc0f \uc6b4\uc601 \uacfc\uc81c\ub97c \uc57c\uae30\ud558\uace0 \uc788\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "381459dbd147",
+      "headline": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+      "summary": "The AI firm will backstop interest on the loan at over 8.6 percent",
+      "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-16T09:49:32+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Anthropic, \ucf04\ud130\ud0a4 AI \ucea0\ud37c\uc2a4 \uc704\ud55c TeraWulf 52\uc5b55000\ub9cc \ub2ec\ub7ec \ub300\ucd9c \uc774\uc790 \ubcf4\uc870",
+      "summary_ko": "\uc774 AI \uae30\uc5c5\uc740 8.6%\uac00 \ub118\ub294 \ud574\ub2f9 \ub300\ucd9c\uc758 \uc774\uc790 \uc9c0\uae09\uc744 \ubcf4\uc99d\ud560 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "f2aabab6b696",
+      "headline": "The One System Your Data Center Didn\u2019t Make Redundant",
+      "summary": "Data centers plan for redundant power and cooling but often overlook in-building wireless, creating avoidable operational and leasing risks.",
+      "url": "https://www.datacenterknowledge.com/colocation/the-one-system-your-data-center-didn-t-make-redundant",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-15T17:00:00+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "\ub370\uc774\ud130 \uc13c\ud130\uac00 \uc774\uc911\ud654\ud558\uc9c0 \uc54a\uc740 \ub2e8 \ud558\ub098\uc758 \uc2dc\uc2a4\ud15c",
+      "summary_ko": "\ub370\uc774\ud130 \uc13c\ud130\ub294 \uc804\ub825\uacfc \ub0c9\uac01\uc758 \uc774\uc911\ud654\ub97c \uacc4\ud68d\ud558\uc9c0\ub9cc \uac74\ubb3c \ub0b4 \ubb34\uc120 \uc778\ud504\ub77c(in-building wireless)\ub294 \uac04\uacfc\ud558\ub294 \uacbd\uc6b0\uac00 \ub9ce\uc544, \ud53c\ud560 \uc218 \uc788\ub294 \uc6b4\uc601 \ubc0f \uc784\ub300 \ub9ac\uc2a4\ud06c\ub97c \ucd08\ub798\ud55c\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "\uc804\ub825"
+      ]
+    },
     {
       "id": "bbea3672fb6a",
       "headline": "An AI-generated conceptual illustration imagines the scale of a hyperscale data center campus within the landscape of Central Massachusetts.",
@@ -36,6 +127,25 @@
       "summary_ko": "\ud310\uae08 \uac00\uacf5\uc5c5\uccb4\uac00 data center \uc81c\uc870 \uc218\uc694\uc5d0 \ub300\uc751\ud560 \uc218 \uc788\ub294 \ubc29\ubc95\uc744 \uc0b4\ud3b4\ubcf8\ub2e4.",
       "tags_ko": [
         "Data Center"
+      ]
+    },
+    {
+      "id": "24eea3698826",
+      "headline": "AWS Chile cloud region now generally available",
+      "summary": "One month after it was available to select customers",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-15T16:50:38+00:00",
+      "tags": [
+        "AWS",
+        "Capacity"
+      ],
+      "headline_ko": "AWS \uce60\ub808 cloud region, \uc815\uc2dd \ucd9c\uc2dc",
+      "summary_ko": "\uc77c\ubd80 \uace0\uac1d\uc5d0\uac8c \uc81c\uacf5\ub41c \uc9c0 \ud55c \ub2ec \ub9cc\uc5d0 \uc77c\ubc18 \uc81c\uacf5\uc774 \uc2dc\uc791\ub410\ub2e4.",
+      "tags_ko": [
+        "AWS",
+        "Capacity"
       ]
     },
     {
@@ -1390,23 +1500,6 @@
       ]
     },
     {
-      "id": "2d7df26dc6a6",
-      "headline": "VEIR's superconducting data center campus",
-      "summary": "VEIR's superconducting data center campus",
-      "url": "https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-08T08:18:29.098836+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "VEIR\uc758 \ucd08\uc804\ub3c4 data center \ucea0\ud37c\uc2a4",
-      "summary_ko": "VEIR\uc758 \ucd08\uc804\ub3c4 data center \ucea0\ud37c\uc2a4\uc785\ub2c8\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
       "id": "febf2d245878",
       "headline": "High Performance, Low Carbon: Cooling Solutions for the Future",
       "summary": "High Performance, Low Carbon: Cooling Solutions for the Future",
@@ -1421,6 +1514,23 @@
       "summary_ko": "\uace0\uc131\ub2a5\uacfc \uc800\ud0c4\uc18c\ub97c \uc704\ud55c \ubbf8\ub798\uc758 \ub0c9\uac01 \uc194\ub8e8\uc158\uc744 \ub2e4\ub8ec\ub2e4.",
       "tags_ko": [
         "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "2d7df26dc6a6",
+      "headline": "VEIR's superconducting data center campus",
+      "summary": "VEIR's superconducting data center campus",
+      "url": "https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-08T08:18:29.098836+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "VEIR\uc758 \ucd08\uc804\ub3c4 data center \ucea0\ud37c\uc2a4",
+      "summary_ko": "VEIR\uc758 \ucd08\uc804\ub3c4 data center \ucea0\ud37c\uc2a4\uc785\ub2c8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
       ]
     },
     {
@@ -2807,126 +2917,14 @@
       "tags_ko": [
         "data center"
       ]
-    },
-    {
-      "id": "10a1a514d098",
-      "headline": "ViaWest Group purchases 11MW data center in Scottsdale, Arizona",
-      "summary": "In partnership with Mancal Properties",
-      "url": "https://www.datacenterdynamics.com/en/news/viawest-group-purchases-11mw-data-center-in-scottsdale-arizona/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-02T13:40:40+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "ViaWest Group, \uc560\ub9ac\uc870\ub098\uc8fc \uc2a4\ucf54\uce20\ub370\uc77c\uc758 11MW data center \uc778\uc218",
-      "summary_ko": "ViaWest Group\uc774 Mancal Properties\uc640 \ud611\ub825\ud574 \uc560\ub9ac\uc870\ub098\uc8fc \uc2a4\ucf54\uce20\ub370\uc77c\uc758 11MW data center\ub97c \uc778\uc218\ud588\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "595f3dca85e5",
-      "headline": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
-      "summary": "President Trump has pledged to sign it into law",
-      "url": "https://www.datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-02T13:33:13+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ubbf8 \ud558\uc6d0, \uc5f0\ubc29 \uc778\ud5c8\uac00 \uac1c\ud3b8 \ubc0f data center\uc758 \ubc1c\uc804\u00b7\uc1a1\uc804 \ube44\uc6a9 \ubd80\ub2f4 \ubc95\uc548 \ud1b5\uacfc",
-      "summary_ko": "\ud2b8\ub7fc\ud504 \ub300\ud1b5\ub839\uc740 \uc774 \ubc95\uc548\uc5d0 \uc11c\uba85\ud574 \ubc95\uc73c\ub85c \uc81c\uc815\ud558\uaca0\ub2e4\uace0 \uc57d\uc18d\ud588\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "84b70a5a7e8b",
-      "headline": "GridAI Technologies acquires Wyoming natural gas firm Pronghorn",
-      "summary": "Marks the company's pivot into power delivery for the data center sector",
-      "url": "https://www.datacenterdynamics.com/en/news/gridai-technologies-acquires-wyoming-natural-gas-firm-pronghorn/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-02T12:24:23+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "GridAI Technologies, \uc640\uc774\uc624\ubc0d \ucc9c\uc5f0\uac00\uc2a4 \uae30\uc5c5 Pronghorn \uc778\uc218",
-      "summary_ko": "\uc774\ub294 \ud68c\uc0ac\uac00 data center \ubd80\ubb38\uc758 \uc804\ub825 \uacf5\uae09\uc73c\ub85c \uc0ac\uc5c5 \ubc29\ud5a5\uc744 \uc804\ud658\ud588\uc74c\uc744 \uc758\ubbf8\ud55c\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "f4bb1fa4e2f9",
-      "headline": "AWS Fills AI Chip Gap with Trainium3SR",
-      "summary": "AWS used re:Invent to close a key gap in its AI chip lineup with Trainium3SR, while signaling a broader push to expand its in-house AI infrastructure.",
-      "url": "https://www.datacenterknowledge.com/data-center-chips/aws-fills-ai-chip-gap-with-trainium3sr",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-12-01T22:40:13+00:00",
-      "tags": [
-        "AWS",
-        "AI Infrastructure"
-      ],
-      "headline_ko": "AWS, Trainium3SR\ub85c AI \uce69 \uacf5\ubc31 \uba54\uc6b4\ub2e4",
-      "summary_ko": "AWS\ub294 re:Invent\uc5d0\uc11c Trainium3SR\ub85c AI \uce69 \ub77c\uc778\uc5c5\uc758 \ud575\uc2ec \uacf5\ubc31\uc744 \uba54\uc6b0\ub294 \ud55c\ud3b8, \uc790\uccb4 AI infrastructure \ud655\uc7a5 \uc758\uc9c0\ub97c \ub4dc\ub7ec\ub0c8\ub2e4.",
-      "tags_ko": [
-        "AWS",
-        "AI Infrastructure"
-      ]
-    },
-    {
-      "id": "c70fbf93986f",
-      "headline": "Europe\u2019s AI Data Center Boom Has a Water Resilience Gap",
-      "summary": "Europe is accelerating approvals for AI data centers, but water resilience is still assessed too late, raising the risk of drought-related conflict, delays, and costly fixes.",
-      "url": "https://www.datacenterknowledge.com/sustainability/europe-s-ai-data-center-boom-has-a-water-resilience-gap",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-12-01T16:45:28+00:00",
-      "tags": [
-        "AI Infrastructure",
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "\uc720\ub7fd AI \ub370\uc774\ud130\uc13c\ud130 \ubd90, \ubb3c \ub300\uc751\ub825 \uaca9\ucc28 \ub4dc\ub7ec\ub098",
-      "summary_ko": "\uc720\ub7fd\uc740 AI \ub370\uc774\ud130\uc13c\ud130 \uc2b9\uc778\uc744 \uac00\uc18d\ud654\ud558\uace0 \uc788\uc9c0\ub9cc \ubb3c \ub300\uc751\ub825 \ud3c9\uac00\uac00 \uc5ec\uc804\ud788 \ub108\ubb34 \ub2a6\uac8c \uc774\ub904\uc838 \uac00\ubb44 \uad00\ub828 \uac08\ub4f1\uacfc \uc9c0\uc5f0, \uace0\ube44\uc6a9 \uc218\uc815 \uc704\ud5d8\uc774 \ucee4\uc9c0\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "AI Infrastructure",
-        "Data Center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "aa618cb12724",
-      "headline": "AI Is Squeezing Data Center Power Supply, and Enterprises Are Next",
-      "summary": "Dell\u2019Oro Group expects the global high-density data center power market to top $42 billion by 2030 as AI pushes racks toward 400/800 Vdc designs, reshapes facility architecture, and tighten...",
-      "url": "https://www.datacenterknowledge.com/energy-power-supply/ai-is-squeezing-data-center-power-supply-and-enterprises-are-next",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-12-01T15:53:32+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "AI\uac00 data center \uc804\ub825 \uacf5\uae09 \uc555\ubc15\u2026 \uae30\uc5c5\uc774 \ub2e4\uc74c \ucc28\ub840",
-      "summary_ko": "Dell\u2019Oro Group\uc740 AI\uac00 \ub799\uc744 400/800 Vdc \uc124\uacc4\ub85c \uc774\ub04c\uace0 \uc2dc\uc124 \uc544\ud0a4\ud14d\ucc98\ub97c \uc7ac\ud3b8\ud558\uba70 \uc804\ub825 \uacf5\uae09\uc744 \uc555\ubc15\ud558\ub294 \uac00\uc6b4\ub370, \uae00\ub85c\ubc8c \uace0\ubc00\ub3c4 data center \uc804\ub825 \uc2dc\uc7a5\uc774 2030\ub144\uae4c\uc9c0 420\uc5b5 \ub2ec\ub7ec\ub97c \ub118\uc5b4\uc124 \uac83\uc73c\ub85c \uc804\ub9dd\ud55c\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-15T16:52:49.432991+00:00",
-    "cached": 141,
-    "translated": 19,
+    "generated_at": "2026-12-16T10:13:44.818625+00:00",
+    "cached": 155,
+    "translated": 5,
     "skipped": 0
   }
 }
