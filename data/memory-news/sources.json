@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:13:24.807344+00:00",
+  "generated_at": "2026-12-18T02:15:21.187385+00:00",
   "sources": [
     {
       "id": "samsung_semiconductor",
@@ -35,7 +35,7 @@
       "name": "Semiconductor Today",
       "url": "https://www.semiconductor-today.com/rss/news.xml",
       "status": "ok",
-      "article_count": 7
+      "article_count": 8
     }
   ]
 }
