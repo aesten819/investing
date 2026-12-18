@@ -1,7 +1,286 @@
 {
-  "generated_at": "2026-12-17T03:19:55.453496+00:00",
+  "generated_at": "2026-12-18T02:29:47.234088+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "1fe6a4ed9a53",
+      "headline": "AMD\u2019s Helios rack-scale architecture pairs 72 Instinct MI455X GPUs, 18 sixth-generation EPYC \u201cVenice\u201d CPUs, centralized power distribution, and direct liquid cooling inside an OCP Open Rack Wide footprint. TensorWave plans to deploy 457 MW of dedicated IT capacity built on the platform for OpenAI beginning in early 2027. (Rendering; not a photograph of a TensorWave or OpenAI facility.)",
+      "summary": "AMD\u2019s Helios rack-scale architecture pairs 72 Instinct MI455X GPUs, 18 sixth-generation EPYC \u201cVenice\u201d CPUs, centralized power distribution, and direct liquid cooling inside an OCP Open Rack Wide footprint. TensorWave plans to deploy 457 MW of dedicated IT capacity built on the platform for OpenAI beginning in early 2027. (Rendering; not a photograph of a TensorWave or OpenAI facility.)",
+      "url": "https://www.datacenterfrontier.com/machine-learning/article/55420361/tensorwaves-457-mw-openai-deal-building-the-amd-ai-factory",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-18T02:29:42.292282+00:00",
+      "tags": [
+        "Capacity",
+        "Power"
+      ],
+      "headline_ko": "AMD Helios, 72\uac1c Instinct MI455X GPU\u00b718\uac1c 6\uc138\ub300 EPYC 'Venice' CPU\u00b7\uc911\uc559 \uc9d1\uc911\uc2dd \uc804\ub825 \ubd84\ubc30\u00b7direct liquid cooling\uc744 OCP Open Rack Wide \uaddc\uaca9\uc5d0 \ud1b5\ud569\u2026TensorWave, 2027\ub144 \ucd08\ubd80\ud130 OpenAI\uc6a9 457 MW capacity \ubc30\uce58 \uacc4\ud68d",
+      "summary_ko": "AMD\uc758 Helios \ub799 \uc2a4\ucf00\uc77c \uc544\ud0a4\ud14d\ucc98\ub294 72\uac1c Instinct MI455X GPU, 18\uac1c 6\uc138\ub300 EPYC 'Venice' CPU, \uc911\uc559 \uc9d1\uc911\uc2dd \uc804\ub825 \ubd84\ubc30, direct liquid cooling\uc744 OCP Open Rack Wide \uaddc\uaca9\uc5d0 \ud1b5\ud569\ud558\uba70, TensorWave\ub294 \uc774 \ud50c\ub7ab\ud3fc\uc744 \uae30\ubc18\uc73c\ub85c 2027\ub144 \ucd08\ubd80\ud130 OpenAI\ub97c \uc704\ud574 457 MW \uc804\uc6a9 IT capacity\ub97c \ubc30\uce58\ud560 \uacc4\ud68d\uc774\ub2e4(\ub80c\ub354\ub9c1\uc774\uba70 TensorWave \ub610\ub294 OpenAI \uc2dc\uc124\uc758 \uc0ac\uc9c4\uc774 \uc544\ub2d8).",
+      "tags_ko": [
+        "Capacity",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "3c8dcf98f157",
+      "headline": "Mistral AI secures \u20ac229m in state-backed debt funding",
+      "summary": "Will be used to expand AI compute capacity",
+      "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T17:20:39+00:00",
+      "tags": [
+        "Capacity",
+        "Financing"
+      ],
+      "headline_ko": "Mistral AI, 2\uc5b5 2,900\ub9cc \uc720\ub85c \uaddc\ubaa8 \uad6d\ucc45 \uc9c0\uc6d0 \ucc28\uc785 \uc870\ub2ec \ud655\ubcf4",
+      "summary_ko": "\uc774\ubc88 \uc870\ub2ec \uc790\uae08\uc740 AI \ucef4\ud4e8\ud2b8 capacity \ud655\uc7a5\uc5d0 \uc0ac\uc6a9\ub420 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "capacity",
+        "\uc790\uae08 \uc870\ub2ec"
+      ]
+    },
+    {
+      "id": "4c8e783471f7",
+      "headline": "Eaton launches NeoCore medium-voltage solid state transformer system",
+      "summary": "Tailored for use in AI data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T16:20:29+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Eaton, AI data center\uc6a9 NeoCore \uc911\uc804\uc555 \uc194\ub9ac\ub4dc \uc2a4\ud14c\uc774\ud2b8 \ubcc0\uc555\uae30 \uc2dc\uc2a4\ud15c \ucd9c\uc2dc",
+      "summary_ko": "AI data center\uc6a9\uc73c\ub85c \ub9de\ucda4 \uc124\uacc4\ub410\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "969ffa78a601",
+      "headline": "ABB to invest $200m to bolster European production capacity of critical power infrastructure, including new Infinitus DC portfolio",
+      "summary": "Will support the expansion of Italian production facility",
+      "url": "https://www.datacenterdynamics.com/en/news/abb-to-invest-200m-to-bolster-european-production-capacity-of-critical-power-infrastructure-including-new-infinitus-dc-portfolio/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T16:01:27+00:00",
+      "tags": [
+        "Capacity",
+        "Power"
+      ],
+      "headline_ko": "ABB, \ud575\uc2ec \uc804\ub825 \uc778\ud504\ub77c\uc758 \uc720\ub7fd \uc0dd\uc0b0 capacity \uac15\ud654\uc5d0 2\uc5b5 \ub2ec\ub7ec \ud22c\uc790\u2026\uc2e0\uaddc Infinitus DC \ud3ec\ud2b8\ud3f4\ub9ac\uc624 \ud3ec\ud568",
+      "summary_ko": "\uc774\ubc88 \ud22c\uc790\ub294 \uc774\ud0c8\ub9ac\uc544 \uc0dd\uc0b0 \uc2dc\uc124\uc758 \ud655\uc7a5\uc744 \uc9c0\uc6d0\ud560 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "capacity",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "4da1c2807eba",
+      "headline": "From the parking lot to the server rack",
+      "summary": "A closer look at layered data center security",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/from-the-parking-lot-to-the-server-rack/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T15:28:41+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\uc8fc\ucc28\uc7a5\uc5d0\uc11c \uc11c\ubc84 \ub799\uae4c\uc9c0",
+      "summary_ko": "\uc8fc\ucc28\uc7a5\uc5d0\uc11c \uc11c\ubc84 \ub799\uae4c\uc9c0 \uc774\uc5b4\uc9c0\ub294 \ub2e4\uce35 data center \ubcf4\uc548\uc744 \uc790\uc138\ud788 \uc0b4\ud3b4\ubcf8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "5f3f3dd30546",
+      "headline": "Loudoun County rejects proposed substation for Stack\u2019s planned 144MW data center campus in Virginia",
+      "summary": "Officials cited proximity to residential properties and its visual impact as reasons for rejection",
+      "url": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T14:46:45+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Loudoun County, Stack\uc758 \ubc84\uc9c0\ub2c8\uc544 144MW data center campus\uc6a9 substation \uc81c\uc548 \uac70\ubd80",
+      "summary_ko": "\ub2f9\uad6d\uc740 \uc8fc\uac70\uc9c0\uc640\uc758 \uc778\uc811\uc131\uacfc \uc2dc\uac01\uc801 \uc601\ud5a5\uc744 \uac70\ubd80 \uc0ac\uc720\ub85c \ub4e4\uc5c8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "352bd04d16d3",
+      "headline": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+      "summary": "Expected to have a combined capacity of 5.2GW",
+      "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T14:43:48+00:00",
+      "tags": [
+        "Meta",
+        "Data Center",
+        "Capacity",
+        "Power"
+      ],
+      "headline_ko": "Entergy Louisiana, Richland Parish\uc758 Meta 5GW Hyperion data center campus\uc5d0 \uc804\ub825 \uacf5\uae09\ud560 \ucc9c\uc5f0\uac00\uc2a4 \ubc1c\uc804\uc18c 7\uae30 \uc2b9\uc778 \ud655\ubcf4",
+      "summary_ko": "\ud569\uacc4 capacity\ub294 5.2GW\uc5d0 \uc774\ub97c \uc804\ub9dd\uc774\ub2e4.",
+      "tags_ko": [
+        "Meta",
+        "data center",
+        "capacity",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "099c9796d8ba",
+      "headline": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+      "summary": "Each plant would comprise 12 Xe-100 SMRs",
+      "url": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T14:21:02+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "Tract, X-energy\uc640 \ud611\ub825\ud574 \ubbf8\uad6d \uc11c\ubd80 data center \uc804\ub825 \uacf5\uae09\uc6a9 960MW SMR \ud504\ub85c\uc81d\ud2b8 2\uae30 \uac74\uc124 \uac80\ud1a0",
+      "summary_ko": "\uac01 \ud50c\ub79c\ud2b8\ub294 Xe-100 SMR 12\uae30\ub85c \uad6c\uc131\ub420 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "0b7dc9366aa5",
+      "headline": "AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria, Australia",
+      "summary": "Expected to support its planned MELC data center campus just outside Melbourne",
+      "url": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T14:04:59+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "AirTrunk, \ud638\uc8fc \ube45\ud1a0\ub9ac\uc544\uc8fc\uc5d0\uc11c European Energy\uc640 650MW \uc7ac\uc0dd\uc5d0\ub108\uc9c0\u00b7\uc5d0\ub108\uc9c0 \uc800\uc7a5 \uacc4\uc57d \uccb4\uacb0",
+      "summary_ko": "\uba5c\ubc84\ub978 \uc678\uacfd\uc5d0 \uacc4\ud68d\ub41c MELC data center \ucea0\ud37c\uc2a4\ub97c \uc9c0\uc6d0\ud560 \uac83\uc73c\ub85c \uc608\uc0c1\ub41c\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "339ada92e62d",
+      "headline": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
+      "summary": "New facilities will manufacture 2nm or better chips",
+      "url": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T14:00:42+00:00",
+      "tags": [
+        "Data Center",
+        "Capex"
+      ],
+      "headline_ko": "\uc0bc\uc131, \ud14d\uc0ac\uc2a4 \ud22c\uc790 1,330\uc5b5 \ub2ec\ub7ec\ub85c \ud655\ub300\u2026Taylor \ucea0\ud37c\uc2a4\uc5d0 \uce69 \ud339 3\uac1c \ucd94\uac00",
+      "summary_ko": "\uc0c8 \uc2dc\uc124\uc5d0\uc11c\ub294 2nm \ub610\ub294 \uadf8\ubcf4\ub2e4 \uc120\ub2e8 \uacf5\uc815\uc758 \uce69\uc744 \uc0dd\uc0b0\ud560 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "Capex"
+      ]
+    },
+    {
+      "id": "8fa7c074a7e8",
+      "headline": "TeraWulf completes 168MW data center building at New York campus",
+      "summary": "CB-4 completed in around 12 months, next building due live before the end of Q1 2027",
+      "url": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T13:58:46+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "TeraWulf, \ub274\uc695 \ucea0\ud37c\uc2a4 168MW data center \uac74\ubb3c \uc644\uacf5",
+      "summary_ko": "CB-4\ub294 \uc57d 12\uac1c\uc6d4 \ub9cc\uc5d0 \uc644\uacf5\ub410\uc73c\uba70, \ub2e4\uc74c \uac74\ubb3c\uc740 2027\ub144 Q1 \ub9d0 \uc774\uc804\uc5d0 \uac00\ub3d9\ub420 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "7a91fb26cfee",
+      "headline": "Microsoft data centers in New Jersey and France face lawsuits",
+      "summary": "Complaints focus on noise and potential energy draw",
+      "url": "https://www.datacenterdynamics.com/en/news/microsoft-data-centers-in-new-jersey-and-france-face-lawsuits/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T12:40:36+00:00",
+      "tags": [
+        "Azure",
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "Microsoft data center, \ub274\uc800\uc9c0\u00b7\ud504\ub791\uc2a4\uc5d0\uc11c \uc18c\uc1a1\uc5d0 \uc9c1\uba74",
+      "summary_ko": "\uc18c\uc1a1\uc740 \uc18c\uc74c\uacfc \uc7a0\uc7ac\uc801 \uc804\ub825 \uc0ac\uc6a9\ub7c9\uc5d0 \ucd08\uc810\uc744 \ub9de\ucd94\uace0 \uc788\ub2e4.",
+      "tags_ko": [
+        "Azure",
+        "Data Center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "a5b3618aa3d8",
+      "headline": "Plans filed for 45MW data center in Chicago, Illinois",
+      "summary": "Site once earmarked for development by Equinix",
+      "url": "https://www.datacenterdynamics.com/en/news/plans-filed-for-45mw-data-center-in-chicago-illinois/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T12:30:47+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\uc77c\ub9ac\ub178\uc774\uc8fc \uc2dc\uce74\uace0\uc5d0 45MW data center \uacc4\ud68d\uc11c \uc81c\ucd9c",
+      "summary_ko": "\uc77c\ub9ac\ub178\uc774\uc8fc \uc2dc\uce74\uace0\uc5d0 45MW data center \uacc4\ud68d\uc11c\uac00 \uc81c\ucd9c\ub410\uc73c\uba70, \ud574\ub2f9 \ubd80\uc9c0\ub294 Equinix\uac00 \ud55c\ub54c \uac1c\ubc1c \ub300\uc0c1\uc73c\ub85c \uc9c0\uc815\ud588\ub358 \uacf3\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "21aeabc8aafc",
+      "headline": "Grid management firm Camus Energy expands partnership with Pennsylvania utility PPL",
+      "summary": "Will see the company deploy its FlexConnect technology across the utility\u2019s footprint",
+      "url": "https://www.datacenterdynamics.com/en/news/grid-management-firm-camus-energy-expands-partnership-with-pennsylvania-utility-ppl/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-17T12:20:30+00:00",
+      "tags": [
+        "Power"
+      ],
+      "headline_ko": "\uadf8\ub9ac\ub4dc \uad00\ub9ac \uae30\uc5c5 Camus Energy, \ud39c\uc2e4\ubca0\uc774\ub2c8\uc544 \uc720\ud2f8\ub9ac\ud2f0 PPL\uacfc \ud30c\ud2b8\ub108\uc2ed \ud655\ub300",
+      "summary_ko": "Camus Energy\ub294 FlexConnect \uae30\uc220\uc744 PPL\uc758 \uc11c\ube44\uc2a4 \uc9c0\uc5ed \uc804\ubc18\uc5d0 \ubc30\uce58\ud560 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "e36bf8494874",
+      "headline": "Planned EU Data Centers Could Add Belgium-Sized Emissions",
+      "summary": "A cross-border investigation says Europe\u2019s planned data centers could add 116 million metric tons of annual greenhouse gas emissions, sharpening debates over grid constraints, gas reliance,...",
+      "url": "https://www.datacenterknowledge.com/sustainability/planned-eu-data-centers-could-add-belgium-sized-emissions",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "EU \uacc4\ud68d \ub370\uc774\ud130\uc13c\ud130, \ubca8\uae30\uc5d0 \uaddc\ubaa8 \uc628\uc2e4\uac00\uc2a4 \ubc30\ucd9c \ucd94\uac00 \uac00\ub2a5\uc131",
+      "summary_ko": "\uad6d\uacbd\uc744 \ub118\ub294 \uc870\uc0ac\uc5d0 \ub530\ub974\uba74 \uc720\ub7fd\uc758 \uacc4\ud68d\ub41c \ub370\uc774\ud130\uc13c\ud130\uac00 \uc5f0\uac04 1\uc5b51,600\ub9cc \ud1a4\uc758 \uc628\uc2e4\uac00\uc2a4\ub97c \ucd94\uac00 \ubc30\ucd9c\ud560 \uc218 \uc788\uc5b4 \uc804\ub825\ub9dd \uc81c\uc57d\uacfc \uac00\uc2a4 \uc758\uc874 \ub17c\uc7c1\uc774 \uc2ec\ud654\ub420 \uc804\ub9dd\uc774\ub2e4.",
+      "tags_ko": [
+        "\ub370\uc774\ud130\uc13c\ud130",
+        "\uc804\ub825"
+      ]
+    },
     {
       "id": "1469d0a7f2fc",
       "headline": "A lone human observer stands behind a glass partition overlooking a vast, brightly illuminated AI data center.",
@@ -2634,301 +2913,14 @@
         "Data Center",
         "\uc804\ub825"
       ]
-    },
-    {
-      "id": "ef3e94d0cb89",
-      "headline": "Hyperscale Operators to Account for 67% of all Data Center Capacity by 2031",
-      "summary": "Hyperscale Operators to Account for 67% of all Data Center Capacity by 2031",
-      "url": "https://www.srgresearch.com/articles/hyperscale-operators-to-account-for-67-of-all-data-center-capacity-by-2031",
-      "source": "Synergy Research",
-      "source_id": "synergy_research",
-      "published_at": "2026-12-03T22:09:33.494980+00:00",
-      "tags": [
-        "Data Center",
-        "Capacity",
-        "Colocation"
-      ],
-      "headline_ko": "2031\ub144\uae4c\uc9c0 \ud558\uc774\ud37c\uc2a4\ucf00\uc77c \uc6b4\uc601\uc790, \uc804\uccb4 \ub370\uc774\ud130 \uc13c\ud130 \uc6a9\ub7c9\uc758 67% \ucc28\uc9c0\ud560 \uac83",
-      "summary_ko": "2031\ub144\uae4c\uc9c0 \ud558\uc774\ud37c\uc2a4\ucf00\uc77c \uc6b4\uc601\uc790\uac00 \uc804\uccb4 \ub370\uc774\ud130 \uc13c\ud130 \uc6a9\ub7c9\uc758 67%\ub97c \ucc28\uc9c0\ud560 \uac83\uc73c\ub85c \uc608\uc0c1\ub429\ub2c8\ub2e4.",
-      "tags_ko": [
-        "\ub370\uc774\ud130 \uc13c\ud130",
-        "\uc6a9\ub7c9",
-        "\ucf54\ub85c\ucf00\uc774\uc158"
-      ]
-    },
-    {
-      "id": "8ebaff8fdc25",
-      "headline": "Neocloud Market Forecast to Approach $400B by 2031, Driven by Surging AI Infrastructure Demand",
-      "summary": "Neocloud Market Forecast to Approach $400B by 2031, Driven by Surging AI Infrastructure Demand",
-      "url": "https://www.srgresearch.com/articles/neocloud-market-forecast-to-approach-400b-by-2031-driven-by-surging-ai-infrastructure-demand",
-      "source": "Synergy Research",
-      "source_id": "synergy_research",
-      "published_at": "2026-12-03T22:09:33.494980+00:00",
-      "tags": [
-        "AI Infrastructure",
-        "Neocloud"
-      ],
-      "headline_ko": "\ub124\uc624\ud074\ub77c\uc6b0\ub4dc \uc2dc\uc7a5, AI \uc778\ud504\ub77c \uc218\uc694 \uae09\uc99d\uc73c\ub85c 2031\ub144 4000\uc5b5 \ub2ec\ub7ec \uc721\ubc15 \uc804\ub9dd",
-      "summary_ko": "\ub124\uc624\ud074\ub77c\uc6b0\ub4dc \uc2dc\uc7a5, AI \uc778\ud504\ub77c \uc218\uc694 \uae09\uc99d\uc73c\ub85c 2031\ub144 4000\uc5b5 \ub2ec\ub7ec \uc721\ubc15 \uc804\ub9dd",
-      "tags_ko": [
-        "AI Infrastructure",
-        "Neocloud"
-      ]
-    },
-    {
-      "id": "13dd2fb7b224",
-      "headline": "Hyperscale Spending Spree is Driving Dramatic Growth in Data Center Capacity",
-      "summary": "Hyperscale Spending Spree is Driving Dramatic Growth in Data Center Capacity",
-      "url": "https://www.srgresearch.com/articles/hyperscale-spending-spree-is-driving-dramatic-growth-in-data-center-capacity",
-      "source": "Synergy Research",
-      "source_id": "synergy_research",
-      "published_at": "2026-12-03T22:09:33.494980+00:00",
-      "tags": [
-        "Data Center",
-        "Capacity",
-        "Capex",
-        "Colocation"
-      ],
-      "headline_ko": "Hyperscaler \uc9c0\ucd9c \ub7ec\uc2dc, \ub370\uc774\ud130 \uc13c\ud130 \uc6a9\ub7c9 \uadf9\uc801 \uc131\uc7a5 \uc8fc\ub3c4",
-      "summary_ko": "\ud558\uc774\ud37c\uc2a4\ucf00\uc77c\ub7ec\ub4e4\uc758 \uc9c0\ucd9c \ub7ec\uc2dc\uac00 \ub370\uc774\ud130 \uc13c\ud130 \uc6a9\ub7c9\uc758 \uadf9\uc801\uc778 \uc131\uc7a5\uc744 \uc8fc\ub3c4\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Capacity",
-        "Capex",
-        "Colocation"
-      ]
-    },
-    {
-      "id": "eb16673d4530",
-      "headline": "Justifying the Explosive Growth in Hyperscale CAPEX",
-      "summary": "Justifying the Explosive Growth in Hyperscale CAPEX",
-      "url": "https://www.srgresearch.com/articles/justifying-the-explosive-growth-in-hyperscale-capex",
-      "source": "Synergy Research",
-      "source_id": "synergy_research",
-      "published_at": "2026-12-03T22:09:33.494980+00:00",
-      "tags": [
-        "Capex",
-        "Colocation"
-      ],
-      "headline_ko": "\ud558\uc774\ud37c\uc2a4\ucf00\uc77c CAPEX\uc758 \ud3ed\ubc1c\uc801 \uc131\uc7a5 \uc815\ub2f9\ud654",
-      "summary_ko": "\ud558\uc774\ud37c\uc2a4\ucf00\uc77c CAPEX\uc758 \ud3ed\ubc1c\uc801 \uc131\uc7a5 \uc815\ub2f9\ud654",
-      "tags_ko": [
-        "Capex",
-        "Colocation"
-      ]
-    },
-    {
-      "id": "014e7150f24f",
-      "headline": "A cutaway rendering of Fluidstack's Blackbird modular data center architecture, showing factory-integrated structural, electrical and cooling infrastructure above computing racks. The company is targeting construction schedules of six months from groundbreaking for facilities scaling to 400 MW.",
-      "summary": "A cutaway rendering of Fluidstack's Blackbird modular data center architecture, showing factory-integrated structural, electrical and cooling infrastructure above computing racks. The company is targeting construction schedules of six months from groundbreaking for facilities scaling to 400 MW.",
-      "url": "https://www.datacenterfrontier.com/design/article/55422773/beyond-modular-reengineering-the-physical-architecture-of-ai-infrastructure",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-03T22:09:33.494980+00:00",
-      "tags": [
-        "Data Center",
-        "Capacity",
-        "Power"
-      ],
-      "headline_ko": "Fluidstack\uc758 Blackbird \ubaa8\ub4c8\ud615 \ub370\uc774\ud130 \uc13c\ud130 \uc544\ud0a4\ud14d\ucc98 \ub2e8\uba74 \ub80c\ub354\ub9c1. \ucef4\ud4e8\ud305 \ub799 \uc0c1\ubd80\uc5d0 \uacf5\uc7a5\uc5d0\uc11c \ud1b5\ud569\ub41c \uad6c\uc870\u00b7\uc804\uae30\u00b7\ub0c9\uac01 \uc778\ud504\ub77c\uac00 \ubc30\uce58\ub41c \ubaa8\uc2b5\uc744 \ubcf4\uc5ec\uc900\ub2e4. \ud68c\uc0ac\ub294 400MW \uaddc\ubaa8 \uc2dc\uc124\uc5d0 \ub300\ud574 \ucc29\uacf5 \ud6c4 6\uac1c\uc6d4 \uacf5\uc0ac \uc77c\uc815\uc744 \ubaa9\ud45c\ub85c \ud55c\ub2e4.",
-      "summary_ko": "Fluidstack\uc740 \ucef4\ud4e8\ud305 \ub799 \uc0c1\ubd80\uc5d0 \uacf5\uc7a5 \ud1b5\ud569\ud615 \uad6c\uc870\u00b7\uc804\uae30\u00b7\ub0c9\uac01 \uc778\ud504\ub77c\ub97c \uc62c\ub9b0 Blackbird \ubaa8\ub4c8\ud615 \ub370\uc774\ud130 \uc13c\ud130 \uc544\ud0a4\ud14d\ucc98\ub97c \uacf5\uac1c\ud558\uace0, 400MW \uaddc\ubaa8 \uc2dc\uc124\uc758 \ucc29\uacf5 \ud6c4 6\uac1c\uc6d4 \uacf5\uc0ac \uc644\ub8cc\ub97c \ubaa9\ud45c\ub85c \ud55c\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Capacity",
-        "Power"
-      ]
-    },
-    {
-      "id": "5d0ee34d65ee",
-      "headline": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
-      "summary": "State plans to tighten data center approval process",
-      "url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T16:20:21+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ud638\uc8fc \ud038\uc990\ub79c\ub4dc\uc8fc, \uc9c0\uc5ed \ubc18\ubc1c\ub85c 1.4GW Anthropic data center \uc81c\uc548 \ud3c9\uac00 \uc5f0\uae30",
-      "summary_ko": "\uc8fc \uc815\ubd80\ub294 data center \uc2b9\uc778 \uc808\ucc28\ub97c \uac15\ud654\ud560 \uacc4\ud68d\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "3412473ffdc4",
-      "headline": "Munters acquires chiller optimization software provider Exergenics",
-      "summary": "Aussie firm develops optimization software for chiller plants in data centers",
-      "url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T16:17:59+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Munters, \uce60\ub7ec \ucd5c\uc801\ud654 \uc18c\ud504\ud2b8\uc6e8\uc5b4 \uc81c\uacf5\uc5c5\uccb4 Exergenics \uc778\uc218",
-      "summary_ko": "\ud638\uc8fc \uae30\uc5c5\uc778 Exergenics\ub294 data center \ub0b4 \uce60\ub7ec \ud50c\ub79c\ud2b8\uc6a9 \ucd5c\uc801\ud654 \uc18c\ud504\ud2b8\uc6e8\uc5b4\ub97c \uac1c\ubc1c\ud55c\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "fa980ebce77e",
-      "headline": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
-      "summary": "Undisclosed funding part of vendor's Series C round",
-      "url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T15:50:32+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "\ubbf8\uc4f0\ube44\uc2dc\ucf00\ubbf8\uceec, \ub370\uc774\ud130\uc13c\ud130 \ub0c9\uac01 \uae30\uc5c5 ZutaCore\uc5d0 \ud22c\uc790",
-      "summary_ko": "\ud22c\uc790 \uae08\uc561\uc740 \uacf5\uac1c\ub418\uc9c0 \uc54a\uc558\uc73c\uba70, \uc774\ubc88 \ud22c\uc790\ub294 ZutaCore\uc758 Series C \ub77c\uc6b4\ub4dc \uc77c\ubd80\ub85c \uc9c4\ud589\ub410\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "d87b40495730",
-      "headline": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
-      "summary": "Companies to deploy GPU capacity for connectivity provider HDCO in Plano, Texas",
-      "url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T15:12:54+00:00",
-      "tags": [
-        "Data Center",
-        "Capacity"
-      ],
-      "headline_ko": "Liteon\uacfc MaiaEdge, \ucd94\ub860\uc6a9 \ub9c8\uc774\ud06c\ub85c data center \ubc0f connectivity \uc194\ub8e8\uc158 \uc81c\uacf5",
-      "summary_ko": "\uc591\uc0ac\ub294 \ud14d\uc0ac\uc2a4\uc8fc \ud50c\ub808\uc774\ub178\uc5d0\uc11c connectivity \uc81c\uacf5\uc5c5\uccb4 HDCO\ub97c \uc704\ud574 GPU capacity\ub97c \ubc30\uce58\ud560 \uc608\uc815\uc774\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "capacity"
-      ]
-    },
-    {
-      "id": "740d8ff823ac",
-      "headline": "SEW.AI partners with Nvidia to develop agentic AI for energy and water utilities",
-      "summary": "Will support utilities in managing rising data center demand",
-      "url": "https://www.datacenterdynamics.com/en/news/sewai-partners-with-nvidia-to-develop-agentic-ai-for-energy-and-water-utilities/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T15:09:30+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "SEW.AI, Nvidia\uc640 \ud611\ub825\ud574 \uc5d0\ub108\uc9c0\u00b7\uc218\ub3c4 \uc720\ud2f8\ub9ac\ud2f0\uc6a9 agentic AI \uac1c\ubc1c",
-      "summary_ko": "\uc99d\uac00\ud558\ub294 data center \uc218\uc694\ub97c \uad00\ub9ac\ud558\ub294 \uc720\ud2f8\ub9ac\ud2f0\ub97c \uc9c0\uc6d0\ud560 \uc608\uc815\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "82e56399a970",
-      "headline": "Data center integrity: Physical security for safeguarding the core",
-      "summary": "A layered approach to safeguarding data center uptime, compliance, and critical assets, from the perimeter to the rack",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/data-center-integrity-physical-security-for-safeguarding-the-core/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T14:59:42+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "data center \ubb34\uacb0\uc131: \ud575\uc2ec\uc744 \uc9c0\ud0a4\ub294 \ubb3c\ub9ac\uc801 \ubcf4\uc548",
-      "summary_ko": "\uc678\uacfd \uacbd\uacc4\ubd80\ud130 \ub799\uae4c\uc9c0 \uacc4\uce35\uc801 \uc811\uadfc\uc73c\ub85c data center\uc758 \uac00\ub3d9 \uc2dc\uac04, \uaddc\uc815 \uc900\uc218, \ud575\uc2ec \uc790\uc0b0\uc744 \ubcf4\ud638\ud569\ub2c8\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "88a7379a66c1",
-      "headline": "Ecoblox and Rimac install modular data center demonstration unit at Rimac's campus in Croatia",
-      "summary": "Set to serve as a live test platform and customer reference site",
-      "url": "https://www.datacenterdynamics.com/en/news/ecoblox-and-rimac-install-modular-data-center-demonstration-unit-at-rimacs-campus-in-croatia/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T12:40:43+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Ecoblox\uc640 Rimac, \ud06c\ub85c\uc544\ud2f0\uc544 Rimac \ucea0\ud37c\uc2a4\uc5d0 \ubaa8\ub4c8\ud615 data center \uc2dc\uc5f0 \uc720\ub2db \uc124\uce58",
-      "summary_ko": "\uc2e4\uc81c \ud14c\uc2a4\ud2b8 \ud50c\ub7ab\ud3fc\uacfc \uace0\uac1d \ub808\ud37c\ub7f0\uc2a4 \uc0ac\uc774\ud2b8\ub85c \ud65c\uc6a9\ub420 \uc608\uc815\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "30b5517c7a6c",
-      "headline": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity \u2013 report",
-      "summary": "Proposed five-year agreement thought to be worth tens of billions of dollars",
-      "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T12:38:57+00:00",
-      "tags": [
-        "Meta",
-        "Capacity",
-        "Colocation",
-        "Neocloud"
-      ],
-      "headline_ko": "Meta, Blackstone\uc758 \uc9c0\uc6d0\uc744 \ubc1b\ub294 neocloud Crux AI\uc640 375MW TPU capacity \uc784\ub300 \ud611\uc0c1 \uc911 \u2013 \ubcf4\ub3c4",
-      "summary_ko": "\uc81c\uc548\ub41c 5\ub144 \uacc4\uc57d\uc740 \uc218\ubc31\uc5b5 \ub2ec\ub7ec \uaddc\ubaa8\ub85c \ucd94\uc815\ub41c\ub2e4.",
-      "tags_ko": [
-        "Meta",
-        "capacity",
-        "colocation",
-        "neocloud"
-      ]
-    },
-    {
-      "id": "5724f10000e6",
-      "headline": "Exus secures additional equity investment from Partners Group to support digital infrastructure arm",
-      "summary": "Partners acquired Exus in 2023",
-      "url": "https://www.datacenterdynamics.com/en/news/exus-secures-additional-equity-investment-from-partners-group-to-support-digital-infrastructure-arm/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T12:30:38+00:00",
-      "tags": [
-        "Capex"
-      ],
-      "headline_ko": "Exus, \ub514\uc9c0\ud138 \uc778\ud504\ub77c \ubd80\ubb38 \uc9c0\uc6d0 \uc704\ud574 Partners Group\uc73c\ub85c\ubd80\ud130 \ucd94\uac00 \uc9c0\ubd84 \ud22c\uc790 \uc720\uce58",
-      "summary_ko": "Partners Group\uc740 2023\ub144 Exus\ub97c \uc778\uc218\ud588\ub2e4.",
-      "tags_ko": [
-        "Capex"
-      ]
-    },
-    {
-      "id": "8a172a44a3cd",
-      "headline": "OpenAI in talks with SB Energy for 300MW Jalape\u00f1o chip deployment at \u2018Freebird\u2019 data center in Texas - report",
-      "summary": "SB Energy in talks to borrow billions of dollars to support the data center\u2019s build out",
-      "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-03T12:26:12+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "OpenAI, \ud14d\uc0ac\uc2a4 'Freebird' data center\uc758 300MW Jalape\u00f1o \uce69 \ubc30\uce58 \uc704\ud574 SB Energy\uc640 \ud611\uc0c1 \uc911 - \ubcf4\ub3c4",
-      "summary_ko": "SB Energy\uac00 \ud574\ub2f9 data center \uad6c\ucd95\uc744 \uc9c0\uc6d0\ud558\uae30 \uc704\ud574 \uc218\uc2ed\uc5b5 \ub2ec\ub7ec \ucc28\uc785\uc744 \ud611\uc0c1 \uc911\uc778 \uac83\uc73c\ub85c \uc804\ud574\uc84c\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-17T03:20:23.012253+00:00",
-    "cached": 147,
-    "translated": 13,
+    "generated_at": "2026-12-18T02:30:35.549563+00:00",
+    "cached": 145,
+    "translated": 15,
     "skipped": 0
   }
 }

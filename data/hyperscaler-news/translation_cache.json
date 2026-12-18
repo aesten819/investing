@@ -14285,5 +14285,122 @@
       "Azure",
       "\uc804\ub825"
     ]
+  },
+  "2dfd994da9cbbdd73689940d927e96266c037d34": {
+    "headline_ko": "AMD Helios, 72\uac1c Instinct MI455X GPU\u00b718\uac1c 6\uc138\ub300 EPYC 'Venice' CPU\u00b7\uc911\uc559 \uc9d1\uc911\uc2dd \uc804\ub825 \ubd84\ubc30\u00b7direct liquid cooling\uc744 OCP Open Rack Wide \uaddc\uaca9\uc5d0 \ud1b5\ud569\u2026TensorWave, 2027\ub144 \ucd08\ubd80\ud130 OpenAI\uc6a9 457 MW capacity \ubc30\uce58 \uacc4\ud68d",
+    "summary_ko": "AMD\uc758 Helios \ub799 \uc2a4\ucf00\uc77c \uc544\ud0a4\ud14d\ucc98\ub294 72\uac1c Instinct MI455X GPU, 18\uac1c 6\uc138\ub300 EPYC 'Venice' CPU, \uc911\uc559 \uc9d1\uc911\uc2dd \uc804\ub825 \ubd84\ubc30, direct liquid cooling\uc744 OCP Open Rack Wide \uaddc\uaca9\uc5d0 \ud1b5\ud569\ud558\uba70, TensorWave\ub294 \uc774 \ud50c\ub7ab\ud3fc\uc744 \uae30\ubc18\uc73c\ub85c 2027\ub144 \ucd08\ubd80\ud130 OpenAI\ub97c \uc704\ud574 457 MW \uc804\uc6a9 IT capacity\ub97c \ubc30\uce58\ud560 \uacc4\ud68d\uc774\ub2e4(\ub80c\ub354\ub9c1\uc774\uba70 TensorWave \ub610\ub294 OpenAI \uc2dc\uc124\uc758 \uc0ac\uc9c4\uc774 \uc544\ub2d8).",
+    "tags_ko": [
+      "Capacity",
+      "\uc804\ub825"
+    ]
+  },
+  "aec6da6222c62d112e24566107ef41b32eacef7b": {
+    "headline_ko": "Mistral AI, 2\uc5b5 2,900\ub9cc \uc720\ub85c \uaddc\ubaa8 \uad6d\ucc45 \uc9c0\uc6d0 \ucc28\uc785 \uc870\ub2ec \ud655\ubcf4",
+    "summary_ko": "\uc774\ubc88 \uc870\ub2ec \uc790\uae08\uc740 AI \ucef4\ud4e8\ud2b8 capacity \ud655\uc7a5\uc5d0 \uc0ac\uc6a9\ub420 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "capacity",
+      "\uc790\uae08 \uc870\ub2ec"
+    ]
+  },
+  "730da4f8b8be4112ffa7cd8523a33be4d827f660": {
+    "headline_ko": "Eaton, AI data center\uc6a9 NeoCore \uc911\uc804\uc555 \uc194\ub9ac\ub4dc \uc2a4\ud14c\uc774\ud2b8 \ubcc0\uc555\uae30 \uc2dc\uc2a4\ud15c \ucd9c\uc2dc",
+    "summary_ko": "AI data center\uc6a9\uc73c\ub85c \ub9de\ucda4 \uc124\uacc4\ub410\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "9dc5dc7ccaf8182eba54a62d1a06cf663b1e50ce": {
+    "headline_ko": "ABB, \ud575\uc2ec \uc804\ub825 \uc778\ud504\ub77c\uc758 \uc720\ub7fd \uc0dd\uc0b0 capacity \uac15\ud654\uc5d0 2\uc5b5 \ub2ec\ub7ec \ud22c\uc790\u2026\uc2e0\uaddc Infinitus DC \ud3ec\ud2b8\ud3f4\ub9ac\uc624 \ud3ec\ud568",
+    "summary_ko": "\uc774\ubc88 \ud22c\uc790\ub294 \uc774\ud0c8\ub9ac\uc544 \uc0dd\uc0b0 \uc2dc\uc124\uc758 \ud655\uc7a5\uc744 \uc9c0\uc6d0\ud560 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "capacity",
+      "\uc804\ub825"
+    ]
+  },
+  "246dbd31eabd433257761137c9b49f0ef9addfaa": {
+    "headline_ko": "\uc8fc\ucc28\uc7a5\uc5d0\uc11c \uc11c\ubc84 \ub799\uae4c\uc9c0",
+    "summary_ko": "\uc8fc\ucc28\uc7a5\uc5d0\uc11c \uc11c\ubc84 \ub799\uae4c\uc9c0 \uc774\uc5b4\uc9c0\ub294 \ub2e4\uce35 data center \ubcf4\uc548\uc744 \uc790\uc138\ud788 \uc0b4\ud3b4\ubcf8\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "e8cdaa99b69e67a98afcd1132434b747545e2f4b": {
+    "headline_ko": "Loudoun County, Stack\uc758 \ubc84\uc9c0\ub2c8\uc544 144MW data center campus\uc6a9 substation \uc81c\uc548 \uac70\ubd80",
+    "summary_ko": "\ub2f9\uad6d\uc740 \uc8fc\uac70\uc9c0\uc640\uc758 \uc778\uc811\uc131\uacfc \uc2dc\uac01\uc801 \uc601\ud5a5\uc744 \uac70\ubd80 \uc0ac\uc720\ub85c \ub4e4\uc5c8\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "732d382d4141c91bdf962bc386b093d5a525ba3e": {
+    "headline_ko": "Entergy Louisiana, Richland Parish\uc758 Meta 5GW Hyperion data center campus\uc5d0 \uc804\ub825 \uacf5\uae09\ud560 \ucc9c\uc5f0\uac00\uc2a4 \ubc1c\uc804\uc18c 7\uae30 \uc2b9\uc778 \ud655\ubcf4",
+    "summary_ko": "\ud569\uacc4 capacity\ub294 5.2GW\uc5d0 \uc774\ub97c \uc804\ub9dd\uc774\ub2e4.",
+    "tags_ko": [
+      "Meta",
+      "data center",
+      "capacity",
+      "\uc804\ub825"
+    ]
+  },
+  "c668046aef5fcafc88eb3fae32eecfc919d811ac": {
+    "headline_ko": "Tract, X-energy\uc640 \ud611\ub825\ud574 \ubbf8\uad6d \uc11c\ubd80 data center \uc804\ub825 \uacf5\uae09\uc6a9 960MW SMR \ud504\ub85c\uc81d\ud2b8 2\uae30 \uac74\uc124 \uac80\ud1a0",
+    "summary_ko": "\uac01 \ud50c\ub79c\ud2b8\ub294 Xe-100 SMR 12\uae30\ub85c \uad6c\uc131\ub420 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "data center",
+      "\uc804\ub825"
+    ]
+  },
+  "2617b6e44af43047ff06f57419bee05f67efd5ec": {
+    "headline_ko": "AirTrunk, \ud638\uc8fc \ube45\ud1a0\ub9ac\uc544\uc8fc\uc5d0\uc11c European Energy\uc640 650MW \uc7ac\uc0dd\uc5d0\ub108\uc9c0\u00b7\uc5d0\ub108\uc9c0 \uc800\uc7a5 \uacc4\uc57d \uccb4\uacb0",
+    "summary_ko": "\uba5c\ubc84\ub978 \uc678\uacfd\uc5d0 \uacc4\ud68d\ub41c MELC data center \ucea0\ud37c\uc2a4\ub97c \uc9c0\uc6d0\ud560 \uac83\uc73c\ub85c \uc608\uc0c1\ub41c\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "\uc804\ub825"
+    ]
+  },
+  "d55e96c2a0e7595f8a374bae628cd5a8bcf04e06": {
+    "headline_ko": "\uc0bc\uc131, \ud14d\uc0ac\uc2a4 \ud22c\uc790 1,330\uc5b5 \ub2ec\ub7ec\ub85c \ud655\ub300\u2026Taylor \ucea0\ud37c\uc2a4\uc5d0 \uce69 \ud339 3\uac1c \ucd94\uac00",
+    "summary_ko": "\uc0c8 \uc2dc\uc124\uc5d0\uc11c\ub294 2nm \ub610\ub294 \uadf8\ubcf4\ub2e4 \uc120\ub2e8 \uacf5\uc815\uc758 \uce69\uc744 \uc0dd\uc0b0\ud560 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "Capex"
+    ]
+  },
+  "1e263a7f5380f22a1e119b6d430524251262db68": {
+    "headline_ko": "TeraWulf, \ub274\uc695 \ucea0\ud37c\uc2a4 168MW data center \uac74\ubb3c \uc644\uacf5",
+    "summary_ko": "CB-4\ub294 \uc57d 12\uac1c\uc6d4 \ub9cc\uc5d0 \uc644\uacf5\ub410\uc73c\uba70, \ub2e4\uc74c \uac74\ubb3c\uc740 2027\ub144 Q1 \ub9d0 \uc774\uc804\uc5d0 \uac00\ub3d9\ub420 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "50b553db44664c915662dc1bd83676797cd9e0ee": {
+    "headline_ko": "Microsoft data center, \ub274\uc800\uc9c0\u00b7\ud504\ub791\uc2a4\uc5d0\uc11c \uc18c\uc1a1\uc5d0 \uc9c1\uba74",
+    "summary_ko": "\uc18c\uc1a1\uc740 \uc18c\uc74c\uacfc \uc7a0\uc7ac\uc801 \uc804\ub825 \uc0ac\uc6a9\ub7c9\uc5d0 \ucd08\uc810\uc744 \ub9de\ucd94\uace0 \uc788\ub2e4.",
+    "tags_ko": [
+      "Azure",
+      "Data Center",
+      "\uc804\ub825"
+    ]
+  },
+  "3908a6855ac45925d81d70f5a123b8ebcadf533e": {
+    "headline_ko": "\uc77c\ub9ac\ub178\uc774\uc8fc \uc2dc\uce74\uace0\uc5d0 45MW data center \uacc4\ud68d\uc11c \uc81c\ucd9c",
+    "summary_ko": "\uc77c\ub9ac\ub178\uc774\uc8fc \uc2dc\uce74\uace0\uc5d0 45MW data center \uacc4\ud68d\uc11c\uac00 \uc81c\ucd9c\ub410\uc73c\uba70, \ud574\ub2f9 \ubd80\uc9c0\ub294 Equinix\uac00 \ud55c\ub54c \uac1c\ubc1c \ub300\uc0c1\uc73c\ub85c \uc9c0\uc815\ud588\ub358 \uacf3\uc774\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "78e8e60936f5585dc1bda1c165e8bf4e4a502ae8": {
+    "headline_ko": "\uadf8\ub9ac\ub4dc \uad00\ub9ac \uae30\uc5c5 Camus Energy, \ud39c\uc2e4\ubca0\uc774\ub2c8\uc544 \uc720\ud2f8\ub9ac\ud2f0 PPL\uacfc \ud30c\ud2b8\ub108\uc2ed \ud655\ub300",
+    "summary_ko": "Camus Energy\ub294 FlexConnect \uae30\uc220\uc744 PPL\uc758 \uc11c\ube44\uc2a4 \uc9c0\uc5ed \uc804\ubc18\uc5d0 \ubc30\uce58\ud560 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "\uc804\ub825"
+    ]
+  },
+  "28662af7c23eebc90f07348733e8280fd650a4ff": {
+    "headline_ko": "EU \uacc4\ud68d \ub370\uc774\ud130\uc13c\ud130, \ubca8\uae30\uc5d0 \uaddc\ubaa8 \uc628\uc2e4\uac00\uc2a4 \ubc30\ucd9c \ucd94\uac00 \uac00\ub2a5\uc131",
+    "summary_ko": "\uad6d\uacbd\uc744 \ub118\ub294 \uc870\uc0ac\uc5d0 \ub530\ub974\uba74 \uc720\ub7fd\uc758 \uacc4\ud68d\ub41c \ub370\uc774\ud130\uc13c\ud130\uac00 \uc5f0\uac04 1\uc5b51,600\ub9cc \ud1a4\uc758 \uc628\uc2e4\uac00\uc2a4\ub97c \ucd94\uac00 \ubc30\ucd9c\ud560 \uc218 \uc788\uc5b4 \uc804\ub825\ub9dd \uc81c\uc57d\uacfc \uac00\uc2a4 \uc758\uc874 \ub17c\uc7c1\uc774 \uc2ec\ud654\ub420 \uc804\ub9dd\uc774\ub2e4.",
+    "tags_ko": [
+      "\ub370\uc774\ud130\uc13c\ud130",
+      "\uc804\ub825"
+    ]
   }
 }
