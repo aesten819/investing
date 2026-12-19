@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-18T02:15:21.187385+00:00",
+  "generated_at": "2026-12-19T02:05:25.045364+00:00",
   "sources": [
     {
       "id": "samsung_semiconductor",
       "name": "Samsung Semiconductor",
       "url": "https://news.samsungsemiconductor.com/global/feed/",
-      "status": "ok",
-      "article_count": 12
+      "status": "error",
+      "error": "The read operation timed out",
+      "article_count": 0
     },
     {
       "id": "sk_hynix",
@@ -28,7 +29,7 @@
       "name": "TrendForce",
       "url": "https://www.trendforce.com/feed/Semiconductors.html",
       "status": "ok",
-      "article_count": 5
+      "article_count": 4
     },
     {
       "id": "semiconductor_today",
