@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-19T02:05:25.045364+00:00",
+  "generated_at": "2026-12-20T01:52:53.053804+00:00",
   "sources": [
     {
       "id": "samsung_semiconductor",
       "name": "Samsung Semiconductor",
       "url": "https://news.samsungsemiconductor.com/global/feed/",
-      "status": "error",
-      "error": "The read operation timed out",
-      "article_count": 0
+      "status": "ok",
+      "article_count": 12
     },
     {
       "id": "sk_hynix",
