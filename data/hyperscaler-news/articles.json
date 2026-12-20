@@ -1,7 +1,45 @@
 {
-  "generated_at": "2026-12-19T02:19:51.043604+00:00",
+  "generated_at": "2026-12-20T01:59:55.982696+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "a991d5035620",
+      "headline": "Synergy Reports that U.S. Data Center Capacity Will Continue to Balloon Despite Increasing Headwinds",
+      "summary": "Synergy Reports that U.S. Data Center Capacity Will Continue to Balloon Despite Increasing Headwinds",
+      "url": "https://www.srgresearch.com/articles/synergy-reports-that-us-data-center-capacity-will-continue-to-balloon-despite-increasing-headwinds",
+      "source": "Synergy Research",
+      "source_id": "synergy_research",
+      "published_at": "2026-12-20T01:59:52.557534+00:00",
+      "tags": [
+        "Data Center",
+        "Capacity"
+      ],
+      "headline_ko": "\uc2dc\ub108\uc9c0 \ub9ac\uc11c\uce58 \ubcf4\uace0\uc11c: \uc99d\uac00\ud558\ub294 \uc5ed\ud48d\uc5d0\ub3c4 \ubd88\uad6c\ud558\uace0 \ubbf8\uad6d \ub370\uc774\ud130 \uc13c\ud130 \uc6a9\ub7c9\uc740 \uacc4\uc18d \uc99d\uac00\ud560 \uc804\ub9dd",
+      "summary_ko": "\uc2dc\ub108\uc9c0 \ub9ac\uc11c\uce58 \ubcf4\uace0\uc11c\uc5d0 \ub530\ub974\uba74 \uc99d\uac00\ud558\ub294 \uc5ed\ud48d\uc5d0\ub3c4 \ubd88\uad6c\ud558\uace0 \ubbf8\uad6d \ub370\uc774\ud130 \uc13c\ud130 \uc6a9\ub7c9\uc740 \uacc4\uc18d \uc99d\uac00\ud560 \uc804\ub9dd\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "Capacity"
+      ]
+    },
+    {
+      "id": "38dfe968370a",
+      "headline": "U.S. Hyperscale Investment Shifts Decisively Inland",
+      "summary": "U.S. Hyperscale Investment Shifts Decisively Inland",
+      "url": "https://www.srgresearch.com/articles/focus-of-us-hyperscale-investment-shifts-dramatically-inland",
+      "source": "Synergy Research",
+      "source_id": "synergy_research",
+      "published_at": "2026-12-20T01:59:52.557534+00:00",
+      "tags": [
+        "Capex",
+        "Colocation"
+      ],
+      "headline_ko": "\ubbf8\uad6d \ud558\uc774\ud37c\uc2a4\ucf00\uc77c \ud22c\uc790, \ub0b4\ub959\uc73c\ub85c \ud655\uc2e4\ud788 \uc774\ub3d9",
+      "summary_ko": "\ubbf8\uad6d \ud558\uc774\ud37c\uc2a4\ucf00\uc77c \ud22c\uc790, \ub0b4\ub959\uc73c\ub85c \ud655\uc2e4\ud788 \uc774\ub3d9",
+      "tags_ko": [
+        "Capex",
+        "Colocation"
+      ]
+    },
     {
       "id": "ef3e94d0cb89",
       "headline": "Hyperscale Operators to Account for 67% of all Data Center Capacity by 2031",
@@ -2871,50 +2909,14 @@
       "tags_ko": [
         "Data Center"
       ]
-    },
-    {
-      "id": "abe2ecb5a05e",
-      "headline": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
-      "summary": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
-      "url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-05T15:00:49+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Nocera, GetWorks\u00b7Archi Home\uacfc \ud611\ub825\ud574 \uc77c\ubcf8\uc5d0 \ucee8\ud14c\uc774\ub108\ud615 data center \uad6c\ucd95",
-      "summary_ko": "\uc774\ub4e4 \uae30\uc5c5\uc740 Kushiro\uc758 \uc720\uc0ac\ud55c GetWorks \uacc4\uc57d\uc5d0 \uc774\uc5b4 Ehime\uc758 \uc81c\uc9c0 \uacf5\uc7a5\uc744 \ub300\uc0c1\uc73c\ub85c \ud55c\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "d88dcc91fd5b",
-      "headline": "US Rises Again as Synergy Updates Its Ranking of Hyperscale Data Center Locations",
-      "summary": "US Rises Again as Synergy Updates Its Ranking of Hyperscale Data Center Locations",
-      "url": "https://www.srgresearch.com/articles/us-rises-again-as-synergy-updates-its-ranking-of-hyperscale-data-center-locations",
-      "source": "Synergy Research",
-      "source_id": "synergy_research",
-      "published_at": "2026-12-05T04:29:28.716316+00:00",
-      "tags": [
-        "Data Center",
-        "Colocation"
-      ],
-      "headline_ko": "\ubbf8\uad6d, Synergy\uc758 hyperscale data center \uc704\uce58 \uc21c\uc704 \uc5c5\ub370\uc774\ud2b8\uc5d0\uc11c \ub2e4\uc2dc \ubd80\uc0c1",
-      "summary_ko": "Synergy Research\uac00 \uc5c5\ub370\uc774\ud2b8\ud55c hyperscale data center \uc704\uce58 \uc21c\uc704\uc5d0\uc11c \ubbf8\uad6d\uc774 \ub2e4\uc2dc \uc0c1\uc2b9\uc138\ub97c \ubcf4\uc600\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Colocation"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-19T02:20:25.358607+00:00",
-    "cached": 142,
-    "translated": 18,
+    "generated_at": "2026-12-20T01:59:56.060280+00:00",
+    "cached": 160,
+    "translated": 0,
     "skipped": 0
   }
 }
