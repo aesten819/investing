@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-21T02:00:29.876315+00:00",
+  "generated_at": "2026-12-22T03:53:18.893956+00:00",
   "article_count": 80,
   "articles": [
+    {
+      "id": "fc6c0faafa1f",
+      "headline": "[CES Innovation Awards\u00ae 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
+      "summary": "In our previous CES Innovation Awards\u00ae interview, we explored the potential of edge AI devices with the team behind UFS 5.0.",
+      "url": "https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/",
+      "source": "Samsung Semiconductor",
+      "source_id": "samsung_semiconductor",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "tags": [
+        "Memory",
+        "AI Server"
+      ],
+      "headline_ko": "[CES Innovation Awards\u00ae 2027 Honoree] LPDDR5X SOCAMM2: \uc800\uc804\ub825 \ubaa8\ubc14\uc77c \uba54\ubaa8\ub9ac\ub85c \uad6c\ud604\ud55c \ucd08\uc18c\ud615 AI server \ubaa8\ub4c8",
+      "summary_ko": "\uc9c0\ub09c CES Innovation Awards\u00ae \uc778\ud130\ubdf0\uc5d0\uc11c\ub294 UFS 5.0 \uac1c\ubc1c\ud300\uacfc \ud568\uaed8 \uc5e3\uc9c0 AI \uae30\uae30\uc758 \uac00\ub2a5\uc131\uc744 \uc0b4\ud3b4\ubd24\ub2e4.",
+      "tags_ko": [
+        "\uba54\ubaa8\ub9ac",
+        "AI server"
+      ]
+    },
     {
       "id": "f810bbc6c3ec",
       "headline": "Smartphone production falls 19.9% year-on-year in Q3 to 263 million units",
@@ -1451,31 +1470,14 @@
         "DRAM",
         "\uba54\ubaa8\ub9ac"
       ]
-    },
-    {
-      "id": "bf782b3c03fd",
-      "headline": "\u201cBehind AI\u2019s Rapid Growth Lies Memory\u201d \u2014 SK hynix Shares Its Next-Generation Memory Portfolio at the TSMC OIP Conference",
-      "summary": "\u25b2 NVIDIA\u2019s superchip \u201cVera Rubin,\u201d equipped with SK hynix\u2019s 12-layer 36GB HBM4 and 96GB SOCAMM2",
-      "url": "https://news.skhynix.com/en/tsmc-oip-conference-2026-3/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-09-28T00:24:39+00:00",
-      "tags": [
-        "Memory"
-      ],
-      "headline_ko": "\u201cAI\uc758 \ube60\ub978 \uc131\uc7a5 \ub4a4\uc5d0\ub294 \uba54\ubaa8\ub9ac\uac00 \uc788\ub2e4\u201d \u2014 SK hynix, TSMC OIP \ucf58\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ucc28\uc138\ub300 \uba54\ubaa8\ub9ac \ud3ec\ud2b8\ud3f4\ub9ac\uc624 \uacf5\uac1c",
-      "summary_ko": "NVIDIA\uc758 \uc288\ud37c\uce69 \u201cVera Rubin\u201d\uc5d0\ub294 SK hynix\uc758 12\ub2e8 36GB HBM4\uc640 96GB SOCAMM2\uac00 \ud0d1\uc7ac\ub410\ub2e4.",
-      "tags_ko": [
-        "\uba54\ubaa8\ub9ac"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-21T02:00:38.997784+00:00",
-    "cached": 78,
-    "translated": 2,
+    "generated_at": "2026-12-22T03:53:20.662376+00:00",
+    "cached": 79,
+    "translated": 1,
     "skipped": 0
   }
 }
