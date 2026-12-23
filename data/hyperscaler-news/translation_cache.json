@@ -14653,5 +14653,72 @@
     "tags_ko": [
       "Data Center"
     ]
+  },
+  "028b0c18fca1c1fdd2f2f4ead0581b17327d9f2e": {
+    "headline_ko": "IREN\uc758 \ud14d\uc0ac\uc2a4\uc8fc Childress data center campus\ub294 600 MW\uc758 \uac00\uc6a9 \uc804\ub825 capacity\ub97c \ubcf4\uc720\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4. \ud68c\uc0ac\ub294 Microsoft\uc640\uc758 97\uc5b5 \ub2ec\ub7ec AI \ud074\ub77c\uc6b0\ub4dc \uacc4\uc57d\uc5d0 \ub530\ub77c \ucd1d 200 MW\uc758 critical IT load\ub97c \uac16\ucd98 4\uac1c liquid cooling Horizon \uc2dc\uc124\uc744 \uac1c\ubc1c \uc911\uc785\ub2c8\ub2e4. (\uc0ac\uc9c4: IREN)",
+    "summary_ko": "IREN\uc740 \ud14d\uc0ac\uc2a4\uc8fc Childress data center campus\uc5d0\uc11c 600 MW\uc758 \uac00\uc6a9 \uc804\ub825 capacity\ub97c \ud655\ubcf4\ud558\uace0, Microsoft\uc640\uc758 97\uc5b5 \ub2ec\ub7ec AI \ud074\ub77c\uc6b0\ub4dc \uacc4\uc57d\uc5d0 \ub530\ub77c \ucd1d 200 MW\uc758 critical IT load\ub97c \uac16\ucd98 4\uac1c liquid cooling Horizon \uc2dc\uc124\uc744 \uac1c\ubc1c \uc911\uc785\ub2c8\ub2e4.",
+    "tags_ko": [
+      "Azure",
+      "data center",
+      "capacity",
+      "\uc804\ub825"
+    ]
+  },
+  "4e19c0b1f432ded50ec4619b1a3e16822af4fa5f": {
+    "headline_ko": "Data Center curtailment\ub97c SLA\uc5d0 \ubc18\uc601\ud574\uc57c \ud558\ub294 \uc774\uc720",
+    "summary_ko": "\uc870\uac74\ubd80 power grid \uc11c\ube44\uc2a4\ub97c \uc774\uc6a9\ud558\ub294 data center\ub294 curtailment\ub97c SLA\uc5d0 \ubc18\uc601\ud558\uace0, \uc57d\uc18d\uc774 \uc544\ub2cc \uacc4\ub7c9\ub41c \uacb0\uacfc\ub85c \uc131\uacfc\ub97c \uc785\uc99d\ud574\uc57c \ud55c\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "\uc804\ub825"
+    ]
+  },
+  "914d701d14aab7920427354b9c18d7c8eccadce8": {
+    "headline_ko": "XGS, \ub274\uba55\uc2dc\ucf54\uc8fc Meta \uc5f0\uacc4 \uac15\ud654 \uc9c0\uc5f4 \ud504\ub85c\uc81d\ud2b8 \uc2dc\ud5d8 \uc2dc\ucd94 \ucc29\uc218",
+    "summary_ko": "\uc774 \ubc1c\uc804\uc18c\ub294 \ucd5c\ub300 \uac00\ub3d9 \uc2dc \ucd1d 150MW \uaddc\ubaa8\uac00 \ub420 \uac83\uc73c\ub85c \uc608\uc0c1\ub41c\ub2e4.",
+    "tags_ko": [
+      "Meta",
+      "capacity",
+      "\uc804\ub825"
+    ]
+  },
+  "e753c4bfc43c6aa48696d8ee447bfc7b21ca2df8": {
+    "headline_ko": "\uc601\uad6d \uc815\ubd80, 2030\ub144 \uc774\ud6c4 \uc804\ub825\ub9dd \uc5f0\uacb0 \uc81c\uc548 \uc77c\uc2dc \uc911\ub2e8 \uac00\ub2a5\uc131\u2026 data center \uac1c\ubc1c \uc704\ud611 - \ubcf4\ub3c4",
+    "summary_ko": "\uc774\ub974\uba74 \ubaa9\uc694\uc77c \ubc1c\ud45c\ub420 \uc218 \uc788\ub2e4.",
+    "tags_ko": [
+      "data center",
+      "\uc804\ub825"
+    ]
+  },
+  "8705caa6f6fe442494eafd50805101e9c020163f": {
+    "headline_ko": "DataOne, \ub274\uc800\uc9c0 Vineland data center\uc5d0\uc11c \ud5c8\uac00 \uc5c6\uc774 \uac00\uc2a4 \ubc1c\uc804\uae30 \uc6b4\uc601\ud574 200\ub9cc \ub2ec\ub7ec \ubc8c\uae08",
+    "summary_ko": "DataOne\uc740 neocloud Nebius\ub97c \uc704\ud55c data center\ub97c \uac74\uc124 \uc911\uc774\ub2e4.",
+    "tags_ko": [
+      "\ub370\uc774\ud130\uc13c\ud130",
+      "Neocloud"
+    ]
+  },
+  "f3ddf447befcc10e73d76890658eb6572ad8bac9": {
+    "headline_ko": "EIA: data center \uc218\uc694, uprate\ub97c \ud1b5\ud55c \ubbf8\uad6d \uc6d0\uc790\ub825 capacity 1GW \ud655\uc7a5 \uacc4\ud68d \uacac\uc778",
+    "summary_ko": "\uc2e4\uc81c \uc218\uce58\ub294 \ud6e8\uc52c \ub354 \ud074 \uc218 \uc788\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "Capacity",
+      "\uc804\ub825"
+    ]
+  },
+  "377f46491f89426dada568060ea97c2bbd1baacb": {
+    "headline_ko": "Trane Technologies, \ub0c9\uac01 \uc5c5\uccb4 BAC \uc778\uc218\uc5d0 67\uc5b5 5,000\ub9cc \ub2ec\ub7ec \uc9c0\uae09",
+    "summary_ko": "\ucc3d\uc5c5\uc790\uc758 \ucc28\uace0\uc5d0\uc11c \uc2dc\uc791\ub41c \ub0c9\uac01 \uc0ac\uc5c5\uc774 \uc774\uc81c \uc218\uc2ed\uc5b5 \ub2ec\ub7ec\uc758 \uac00\uce58\ub97c \uc9c0\ub2c8\uac8c \ub410\ub2e4.",
+    "tags_ko": [
+      "\uc804\ub825"
+    ]
+  },
+  "f56c2256eae1c9580c9c97723f9df93a78ca89b2": {
+    "headline_ko": "AI\uc758 \ucc28\uae30 \ud558\ub4dc\uc6e8\uc5b4 \uacbd\uc7c1\uc740 \uae30\uacc4\uc2e4\uc5d0\uc11c \ubc8c\uc5b4\uc9c4\ub2e4",
+    "summary_ko": "\ub0c9\uac01 \uc7a5\ube44\uac00 data center \uc5c5\uacc4\uac00 \uc9c1\uba74\ud55c \ucc28\uae30 \ub300\ud615 \ubcd1\ubaa9\uc774 \ub420 \uc218 \uc788\ub2e4.",
+    "tags_ko": [
+      "data center",
+      "\uc804\ub825"
+    ]
   }
 }
