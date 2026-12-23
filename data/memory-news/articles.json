@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:53:18.893956+00:00",
+  "generated_at": "2026-12-23T03:18:06.974593+00:00",
   "article_count": 80,
   "articles": [
     {
@@ -1475,9 +1475,9 @@
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-22T03:53:20.662376+00:00",
-    "cached": 79,
-    "translated": 1,
+    "generated_at": "2026-12-23T03:18:07.046709+00:00",
+    "cached": 80,
+    "translated": 0,
     "skipped": 0
   }
 }
