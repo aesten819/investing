@@ -14720,5 +14720,66 @@
       "data center",
       "\uc804\ub825"
     ]
+  },
+  "a64fc145cfef1d916c1b889cf42a4da1a6462a9f": {
+    "headline_ko": "100\uc2dc\uac04\uc758 \ubb38\ud131",
+    "summary_ko": "\ub370\uc774\ud130 \uc13c\ud130\uac00 \uc804\ub825\ub9dd\uc744 \ud55c\uacc4\uae4c\uc9c0 \ubc00\uc5b4\ubd99\uc774\ub294 \uac00\uc6b4\ub370, 100\uc2dc\uac04 \ubc30\ud130\ub9ac\uac00 \ud574\uacb0\ucc45\uc774 \ub420 \uc218 \uc788\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "6b9ca6251d93784b896dd8ff8f8392bbdfc557f8": {
+    "headline_ko": "data center \uc2dc\uacf5\uc0ac\ub4e4, \uc77c\uac10\uc740 \ub118\uce58\uc9c0\ub9cc \uac00\uc2dc\uc131\uc740 \ubd80\uc871",
+    "summary_ko": "\uc6d0\uaca9\uc9c0 \ud604\uc7a5, \ucd09\ubc15\ud574\uc9c4 \uc77c\uc815, \uac08\uc218\ub85d \ub300\ud615\ud654\ub418\ub294 \ud504\ub9ac\ud339 \uc870\ub9bd\uccb4\uac00 \uc2dc\uacf5\uc0ac\ub4e4\uc758 \uacc4\ud68d\u00b7\uc870\uc728\u00b7\uc9c4\ucc99 \uad00\ub9ac \uc5ed\ub7c9\uc744 \uc2dc\ud5d8\ud558\uace0 \uc788\ub2e4.",
+    "tags_ko": [
+      "data center"
+    ]
+  },
+  "f0b44db84f553afbfea44b1347fedd725cfd52fd": {
+    "headline_ko": "Humain, AI data center \uc804\ub825 \uc778\ud504\ub77c \uacc4\uc57d \uccb4\uacb0",
+    "summary_ko": "CEO\ub294 \ub9e8\ud574\ud2bc\uc758 3\ubd84\uc758 1 \uaddc\ubaa8\uc5d0 \ud574\ub2f9\ud558\ub294 AI \ub2e8\uc9c0\uac00 2027\ub144 1\ubd84\uae30\uc5d0 \uac1c\uc7a5\ud560 \uc218 \uc788\ub2e4\uace0 \ubc1d\ud614\ub2e4.",
+    "tags_ko": [
+      "AI Infrastructure",
+      "Data Center",
+      "Power"
+    ]
+  },
+  "5e2ba7ab8d554223fd1af18fd6453d427d9fd17c": {
+    "headline_ko": "CoreWeave, \ubbf8\uc2dc\uc2dc\ud53c\uc8fc Ellisville\uc5d0 140MW data center \uac74\uc124 \uacc4\ud68d",
+    "summary_ko": "CoreWeave\ub294 \uc774 \ud504\ub85c\uc81d\ud2b8\uc5d0 \ucd5c\ub300 61\uc5b5 \ub2ec\ub7ec\ub97c \ud22c\uc790\ud560 \uc608\uc815\uc774\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "Capex"
+    ]
+  },
+  "3b5c75ea0504b625d032dda088c85600cea81507": {
+    "headline_ko": "Sovereign Green, \uc11c\ud638\uc8fc\uc5d0 1.2GW data center \ucd94\uc9c4 \uac80\ud1a0",
+    "summary_ko": "\uc774 \ud504\ub85c\uc81d\ud2b8\uc758 1\ub2e8\uacc4\ub294 capacity 135MW\ub85c \uc608\uc815\ub418\uc5b4 \uc788\ub2e4.",
+    "tags_ko": [
+      "data center",
+      "capacity"
+    ]
+  },
+  "507534f84b2cd748ccea28c84ffb506520715684": {
+    "headline_ko": "eBay, \ub124\ubc14\ub2e4\uc8fc Carson City\uc5d0 24.9MW data center \ucd94\uc9c4",
+    "summary_ko": "eBay\uac00 \ub124\ubc14\ub2e4\uc8fc Carson City\uc5d0 24.9MW \uaddc\ubaa8\uc758 data center\ub97c \uacc4\ud68d \uc911\uc774\uba70, \uc774\ub294 \uc720\ud0c0\uc8fc \uc678 \uc9c0\uc5ed\uc73c\ub85c\ub294 \uccab data center\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
+  },
+  "8db64438cad0378c0de31a1834e750491694729a": {
+    "headline_ko": "\uc77c\ubcf8, data center \uc218\uc694 \uae09\uc99d\uc5d0 2035\ub144\uae4c\uc9c0 30GW \uc804\ub825 \uc778\ud504\ub77c \ubaa9\ud45c",
+    "summary_ko": "\uc77c\ubcf8\uc774 \uae09\uc99d\ud558\ub294 \uc218\uc694\uc5d0 \ub300\uc751\ud558\uae30 \uc704\ud55c \uc0c8 \uc804\ub7b5\uc744 \ubc1c\ud45c\ud588\ub2e4.",
+    "tags_ko": [
+      "data center",
+      "\uc804\ub825"
+    ]
+  },
+  "93e4d6b0c98f026f87268d84c6e211c555fe0fb5": {
+    "headline_ko": "Nvidia, \uc54c\ubc14\ub2c8\uc544 data center \uac1c\ubc1c \uac80\ud1a0\u2026\uc54c\ubc14\ub2c8\uc544 \ucd1d\ub9ac \ubc1d\ud600",
+    "summary_ko": "\uc774\ubc88 \ubc1c\uc5b8\uc740 \uc774\ub2ec \ucd08 Nvidia\uac00 \uc774\ub044\ub294 \ub300\ud45c\ub2e8\uc774 \uc5d8\ubc14\uc0b0\uacfc \ub450\ub7ec\uc2a4\uc2dc\ub97c \ubc29\ubb38\ud55c \ub370 \uc774\uc5b4 \ub098\uc654\ub2e4.",
+    "tags_ko": [
+      "Data Center"
+    ]
   }
 }

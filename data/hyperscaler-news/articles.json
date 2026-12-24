@@ -1,7 +1,227 @@
 {
-  "generated_at": "2026-12-23T03:24:11.155226+00:00",
+  "generated_at": "2026-12-24T03:28:12.378732+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "4b6567616a21",
+      "headline": "How Project Jupiter\u2019s Self-Supplied Power Plan Can Benefit New Mexico Utility Customers",
+      "summary": "How Project Jupiter\u2019s Self-Supplied Power Plan Can Benefit New Mexico Utility Customers",
+      "url": "https://www.oracle.com/news/announcement/blog/how-project-jupiters-self-supplied-power-plan-can-benefit-new-mexico-utility-customers-2026-10-22/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-24T03:28:09.116081+00:00",
+      "tags": [
+        "Power"
+      ],
+      "headline_ko": "Project Jupiter\uc758 \uc790\uccb4 \uc804\ub825 \uacf5\uae09 \uacc4\ud68d\uc774 \ub274\uba55\uc2dc\ucf54 \uc720\ud2f8\ub9ac\ud2f0 \uace0\uac1d\uc5d0\uac8c \ub3c4\uc6c0\uc774 \ub420 \uc218 \uc788\ub294 \ubc29\ubc95",
+      "summary_ko": "Project Jupiter\uc758 \uc790\uccb4 \uc804\ub825 \uacf5\uae09 \uacc4\ud68d\uc774 \ub274\uba55\uc2dc\ucf54 \uc720\ud2f8\ub9ac\ud2f0 \uace0\uac1d\uc5d0\uac8c \uc5b4\ub5a4 \uc774\uc810\uc744 \uc904 \uc218 \uc788\ub294\uc9c0 \ub2e4\ub8ec\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "dd1528bc6a8f",
+      "headline": "Oracle Commits $100,000 for Abilene Educators and Expands Data Center Career Pathways",
+      "summary": "Oracle Commits $100,000 for Abilene Educators and Expands Data Center Career Pathways",
+      "url": "https://www.oracle.com/news/announcement/oracle-supports-abilene-educators-and-expands-data-center-career-pathways-2026-09-17/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-24T03:28:09.116081+00:00",
+      "tags": [
+        "Oracle",
+        "Data Center"
+      ],
+      "headline_ko": "Oracle, Abilene \uad50\uc721\uc790 \uc9c0\uc6d0\uc5d0 10\ub9cc \ub2ec\ub7ec \uc57d\uc815\ud558\uace0 data center \ucee4\ub9ac\uc5b4 \uacbd\ub85c \ud655\ub300",
+      "summary_ko": "Oracle\uc774 Abilene \uad50\uc721\uc790\ub4e4\uc744 \uc704\ud574 10\ub9cc \ub2ec\ub7ec\ub97c \uc9c0\uc6d0\ud558\uace0 data center \ucee4\ub9ac\uc5b4 \uacbd\ub85c\ub97c \ud655\ub300\ud55c\ub2e4.",
+      "tags_ko": [
+        "Oracle",
+        "Data Center"
+      ]
+    },
+    {
+      "id": "62c39b5d6f6a",
+      "headline": "Oracle Invests in More Than 1.7 GW of Carbon-Free Electricity to Support AI Growth and Strengthen the Texas Grid",
+      "summary": "Oracle Invests in More Than 1.7 GW of Carbon-Free Electricity to Support AI Growth and Strengthen the Texas Grid",
+      "url": "https://www.oracle.com/news/announcement/oracle-invests-in-more-than-1.7-gw-of-carbon-free-electricity-to-support-ai-growth-and-strengthen-the-texas-grid-2026-08-15/",
+      "source": "Oracle AI Data Centers",
+      "source_id": "oracle_ai_data_centers",
+      "published_at": "2026-12-24T03:28:09.116081+00:00",
+      "tags": [
+        "Oracle",
+        "Capacity",
+        "Power"
+      ],
+      "headline_ko": "Oracle, AI \uc131\uc7a5 \uc9c0\uc6d0\uacfc \ud14d\uc0ac\uc2a4 \uc804\ub825\ub9dd \uac15\ud654 \uc704\ud574 1.7 GW \uc774\uc0c1 \ubb34\ud0c4\uc18c \uc804\ub825\uc5d0 \ud22c\uc790",
+      "summary_ko": "Oracle\uc774 AI \uc131\uc7a5\uc744 \uc9c0\uc6d0\ud558\uace0 \ud14d\uc0ac\uc2a4 \uc804\ub825\ub9dd\uc744 \uac15\ud654\ud558\uae30 \uc704\ud574 1.7 GW \uc774\uc0c1\uc758 \ubb34\ud0c4\uc18c \uc804\ub825\uc5d0 \ud22c\uc790\ud55c\ub2e4.",
+      "tags_ko": [
+        "Oracle",
+        "Capacity",
+        "Power"
+      ]
+    },
+    {
+      "id": "febf2d245878",
+      "headline": "High Performance, Low Carbon: Cooling Solutions for the Future",
+      "summary": "High Performance, Low Carbon: Cooling Solutions for the Future",
+      "url": "https://www.datacenterfrontier.com/sponsored/whitepaper/55423424/high-performance-low-carbon-cooling-solutions-for-the-future",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-24T03:28:09.116081+00:00",
+      "tags": [
+        "Power"
+      ],
+      "headline_ko": "\uace0\uc131\ub2a5, \uc800\ud0c4\uc18c: \ubbf8\ub798\ub97c \uc704\ud55c \ub0c9\uac01 \uc194\ub8e8\uc158",
+      "summary_ko": "\uace0\uc131\ub2a5\uacfc \uc800\ud0c4\uc18c\ub97c \uc704\ud55c \ubbf8\ub798\uc758 \ub0c9\uac01 \uc194\ub8e8\uc158\uc744 \ub2e4\ub8ec\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "409e7f828e95",
+      "headline": "The 100-hour threshold",
+      "summary": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
+      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-23T16:42:25+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "100\uc2dc\uac04\uc758 \ubb38\ud131",
+      "summary_ko": "\ub370\uc774\ud130 \uc13c\ud130\uac00 \uc804\ub825\ub9dd\uc744 \ud55c\uacc4\uae4c\uc9c0 \ubc00\uc5b4\ubd99\uc774\ub294 \uac00\uc6b4\ub370, 100\uc2dc\uac04 \ubc30\ud130\ub9ac\uac00 \ud574\uacb0\ucc45\uc774 \ub420 \uc218 \uc788\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "a99eab4b30fb",
+      "headline": "Data center contractors aren\u2019t short on work, they\u2019re short on visibility",
+      "summary": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
+      "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-23T15:30:47+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "data center \uc2dc\uacf5\uc0ac\ub4e4, \uc77c\uac10\uc740 \ub118\uce58\uc9c0\ub9cc \uac00\uc2dc\uc131\uc740 \ubd80\uc871",
+      "summary_ko": "\uc6d0\uaca9\uc9c0 \ud604\uc7a5, \ucd09\ubc15\ud574\uc9c4 \uc77c\uc815, \uac08\uc218\ub85d \ub300\ud615\ud654\ub418\ub294 \ud504\ub9ac\ud339 \uc870\ub9bd\uccb4\uac00 \uc2dc\uacf5\uc0ac\ub4e4\uc758 \uacc4\ud68d\u00b7\uc870\uc728\u00b7\uc9c4\ucc99 \uad00\ub9ac \uc5ed\ub7c9\uc744 \uc2dc\ud5d8\ud558\uace0 \uc788\ub2e4.",
+      "tags_ko": [
+        "data center"
+      ]
+    },
+    {
+      "id": "0d58479c5b35",
+      "headline": "Humain signs deals for AI data center power infrastructure",
+      "summary": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
+      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-23T15:06:54+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "Humain, AI data center \uc804\ub825 \uc778\ud504\ub77c \uacc4\uc57d \uccb4\uacb0",
+      "summary_ko": "CEO\ub294 \ub9e8\ud574\ud2bc\uc758 3\ubd84\uc758 1 \uaddc\ubaa8\uc5d0 \ud574\ub2f9\ud558\ub294 AI \ub2e8\uc9c0\uac00 2027\ub144 1\ubd84\uae30\uc5d0 \uac1c\uc7a5\ud560 \uc218 \uc788\ub2e4\uace0 \ubc1d\ud614\ub2e4.",
+      "tags_ko": [
+        "AI Infrastructure",
+        "Data Center",
+        "Power"
+      ]
+    },
+    {
+      "id": "a6fcb2c54815",
+      "headline": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "summary": "Will spend up to $6.1bn on the project",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-23T13:14:29+00:00",
+      "tags": [
+        "Data Center",
+        "Capex"
+      ],
+      "headline_ko": "CoreWeave, \ubbf8\uc2dc\uc2dc\ud53c\uc8fc Ellisville\uc5d0 140MW data center \uac74\uc124 \uacc4\ud68d",
+      "summary_ko": "CoreWeave\ub294 \uc774 \ud504\ub85c\uc81d\ud2b8\uc5d0 \ucd5c\ub300 61\uc5b5 \ub2ec\ub7ec\ub97c \ud22c\uc790\ud560 \uc608\uc815\uc774\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "Capex"
+      ]
+    },
+    {
+      "id": "2c560c518f11",
+      "headline": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "summary": "First phase of the project will have a capacity of 135MW",
+      "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-23T12:22:49+00:00",
+      "tags": [
+        "Data Center",
+        "Capacity"
+      ],
+      "headline_ko": "Sovereign Green, \uc11c\ud638\uc8fc\uc5d0 1.2GW data center \ucd94\uc9c4 \uac80\ud1a0",
+      "summary_ko": "\uc774 \ud504\ub85c\uc81d\ud2b8\uc758 1\ub2e8\uacc4\ub294 capacity 135MW\ub85c \uc608\uc815\ub418\uc5b4 \uc788\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "capacity"
+      ]
+    },
+    {
+      "id": "482244a0440f",
+      "headline": "eBay plans 24.9MW data center in Carson City, Nevada",
+      "summary": "First data center outside of Utah",
+      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-23T12:17:29+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "eBay, \ub124\ubc14\ub2e4\uc8fc Carson City\uc5d0 24.9MW data center \ucd94\uc9c4",
+      "summary_ko": "eBay\uac00 \ub124\ubc14\ub2e4\uc8fc Carson City\uc5d0 24.9MW \uaddc\ubaa8\uc758 data center\ub97c \uacc4\ud68d \uc911\uc774\uba70, \uc774\ub294 \uc720\ud0c0\uc8fc \uc678 \uc9c0\uc5ed\uc73c\ub85c\ub294 \uccab data center\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
+      "id": "598379145dac",
+      "headline": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "summary": "Unveils new strategy to meet surging demand",
+      "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-23T12:14:55+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "\uc77c\ubcf8, data center \uc218\uc694 \uae09\uc99d\uc5d0 2035\ub144\uae4c\uc9c0 30GW \uc804\ub825 \uc778\ud504\ub77c \ubaa9\ud45c",
+      "summary_ko": "\uc77c\ubcf8\uc774 \uae09\uc99d\ud558\ub294 \uc218\uc694\uc5d0 \ub300\uc751\ud558\uae30 \uc704\ud55c \uc0c8 \uc804\ub7b5\uc744 \ubc1c\ud45c\ud588\ub2e4.",
+      "tags_ko": [
+        "data center",
+        "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "30220fd93f44",
+      "headline": "Nvidia mulls development of data center in Albania, country\u2019s prime minister says",
+      "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durr\u00ebs",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-23T12:07:43+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "Nvidia, \uc54c\ubc14\ub2c8\uc544 data center \uac1c\ubc1c \uac80\ud1a0\u2026\uc54c\ubc14\ub2c8\uc544 \ucd1d\ub9ac \ubc1d\ud600",
+      "summary_ko": "\uc774\ubc88 \ubc1c\uc5b8\uc740 \uc774\ub2ec \ucd08 Nvidia\uac00 \uc774\ub044\ub294 \ub300\ud45c\ub2e8\uc774 \uc5d8\ubc14\uc0b0\uacfc \ub450\ub7ec\uc2a4\uc2dc\ub97c \ubc29\ubb38\ud55c \ub370 \uc774\uc5b4 \ub098\uc654\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
     {
       "id": "d56472eb0fb0",
       "headline": "Oracle Announces Commitment to Absorb $300 Million in Rising Point Beach Energy Costs for Wisconsin Residents",
@@ -1608,6 +1828,23 @@
       ]
     },
     {
+      "id": "5a8a2d33cc9a",
+      "headline": "How Sheet Metal Fabricators Can Meet Data Center Manufacturing Demands",
+      "summary": "How Sheet Metal Fabricators Can Meet Data Center Manufacturing Demands",
+      "url": "https://www.datacenterfrontier.com/sponsored/whitepaper/55423989/how-sheet-metal-fabricators-can-meet-data-center-manufacturing-demands",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-15T16:52:10.047519+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\ud310\uae08 \uac00\uacf5\uc5c5\uccb4\uac00 data center \uc81c\uc870 \uc218\uc694\uc5d0 \ub300\uc751\ud558\ub294 \ubc29\ubc95",
+      "summary_ko": "\ud310\uae08 \uac00\uacf5\uc5c5\uccb4\uac00 data center \uc81c\uc870 \uc218\uc694\uc5d0 \ub300\uc751\ud560 \uc218 \uc788\ub294 \ubc29\ubc95\uc744 \uc0b4\ud3b4\ubcf8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
       "id": "bbea3672fb6a",
       "headline": "An AI-generated conceptual illustration imagines the scale of a hyperscale data center campus within the landscape of Central Massachusetts.",
       "summary": "An AI-generated conceptual illustration imagines the scale of a hyperscale data center campus within the landscape of Central Massachusetts.",
@@ -1624,23 +1861,6 @@
       "tags_ko": [
         "Data Center",
         "Colocation"
-      ]
-    },
-    {
-      "id": "5a8a2d33cc9a",
-      "headline": "How Sheet Metal Fabricators Can Meet Data Center Manufacturing Demands",
-      "summary": "How Sheet Metal Fabricators Can Meet Data Center Manufacturing Demands",
-      "url": "https://www.datacenterfrontier.com/sponsored/whitepaper/55423989/how-sheet-metal-fabricators-can-meet-data-center-manufacturing-demands",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-15T16:52:10.047519+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ud310\uae08 \uac00\uacf5\uc5c5\uccb4\uac00 data center \uc81c\uc870 \uc218\uc694\uc5d0 \ub300\uc751\ud558\ub294 \ubc29\ubc95",
-      "summary_ko": "\ud310\uae08 \uac00\uacf5\uc5c5\uccb4\uac00 data center \uc81c\uc870 \uc218\uc694\uc5d0 \ub300\uc751\ud560 \uc218 \uc788\ub294 \ubc29\ubc95\uc744 \uc0b4\ud3b4\ubcf8\ub2e4.",
-      "tags_ko": [
-        "Data Center"
       ]
     },
     {
@@ -2703,228 +2923,12 @@
       "tags_ko": [
         "Data Center"
       ]
-    },
-    {
-      "id": "3481ef76087e",
-      "headline": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
-      "summary": "Signs Heads of Terms agreement with KNIC",
-      "url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-09T14:40:43+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Reech Corporations Group, \ubca0\ud2b8\ub0a8 \ub3d9\ub098\uc774\uc5d0 260MW data center \ucd94\uc9c4",
-      "summary_ko": "Reech Corporations Group\uc740 KNIC\uc640 Heads of Terms \ud611\uc57d\uc744 \uccb4\uacb0\ud588\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "ab3e4134f6a1",
-      "headline": "Neuromorphic Chips May Reach Data Centers Soon",
-      "summary": "Neuromorphic chips are not yet mainstream, but their energy efficiency could make them an important option for data centers planning for AI-era power limits.",
-      "url": "https://www.datacenterknowledge.com/data-center-chips/neuromorphic-chips-may-reach-data-centers-soon",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-12-09T10:00:00+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "\ub274\ub85c\ubaa8\ud53d \uce69, \uba38\uc9c0\uc54a\uc544 data center\uc5d0 \ub3c4\ub2ec\ud560 \uc218\ub3c4",
-      "summary_ko": "\ub274\ub85c\ubaa8\ud53d \uce69\uc740 \uc544\uc9c1 \uc8fc\ub958\uac00 \uc544\ub2c8\uc9c0\ub9cc, \uc5d0\ub108\uc9c0 \ud6a8\uc728\uc131 \ub355\ubd84\uc5d0 AI \uc2dc\ub300\uc758 \uc804\ub825 \ud55c\uacc4\ub97c \ub300\ube44\ud558\ub294 data center\uc5d0 \uc911\uc694\ud55c \uc120\ud0dd\uc9c0\uac00 \ub420 \uc218 \uc788\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "ed34ede3f53b",
-      "headline": "Hyperscale Demand Pushes Quarterly Colocation Revenues Past $20 Billion",
-      "summary": "Hyperscale Demand Pushes Quarterly Colocation Revenues Past $20 Billion",
-      "url": "https://www.srgresearch.com/articles/hyperscale-demand-pushes-quarterly-colocation-revenues-past-20-billion",
-      "source": "Synergy Research",
-      "source_id": "synergy_research",
-      "published_at": "2026-12-09T07:44:35.348727+00:00",
-      "tags": [
-        "Colocation"
-      ],
-      "headline_ko": "Hyperscale \uc218\uc694\ub85c \ubd84\uae30 colocation \ub9e4\ucd9c 200\uc5b5 \ub2ec\ub7ec \ub3cc\ud30c",
-      "summary_ko": "Hyperscale \uc218\uc694\uac00 \ubd84\uae30 colocation \ub9e4\ucd9c\uc744 200\uc5b5 \ub2ec\ub7ec \uc774\uc0c1\uc73c\ub85c \ub04c\uc5b4\uc62c\ub838\ub2e4.",
-      "tags_ko": [
-        "Colocation"
-      ]
-    },
-    {
-      "id": "362ca20a8df0",
-      "headline": "Powering AI Growth: How Data Centers and Utilities Are Addressing the Power Challenge",
-      "summary": "Powering AI Growth: How Data Centers and Utilities Are Addressing the Power Challenge",
-      "url": "https://www.datacenterfrontier.com/white-papers/whitepaper/55422944/powering-ai-growth-how-data-centers-and-utilities-are-addressing-the-power-challenge",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-09T07:44:35.348727+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "AI \uc131\uc7a5\uc744 \uc704\ud55c \uc804\ub825 \uacf5\uae09: data center\uc640 \uc720\ud2f8\ub9ac\ud2f0\uc758 \uc804\ub825 \uacfc\uc81c \ub300\uc751 \ubc29\uc2dd",
-      "summary_ko": "data center\uc640 \uc720\ud2f8\ub9ac\ud2f0 \uc5c5\uacc4\uac00 AI \uc131\uc7a5\uc5d0 \ub530\ub978 \uc804\ub825 \uc218\uc694 \uc99d\uac00\uc5d0 \uc5b4\ub5bb\uac8c \ub300\uc751\ud558\uace0 \uc788\ub294\uc9c0 \uc0b4\ud3b4\ubcf8\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "6f1380fc9708",
-      "headline": "Competing priorities: As data center development expands into new markets, the industry faces increasingly pointed questions about land use, resource allocation and local autonomy.",
-      "summary": "Competing priorities: As data center development expands into new markets, the industry faces increasingly pointed questions about land use, resource allocation and local autonomy.",
-      "url": "https://www.datacenterfrontier.com/site-selection/article/55423670/the-data-center-industry-cant-educate-its-way-out-of-a-trust-crisis",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-09T07:44:35.348727+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\uc0c1\ucda9\ud558\ub294 \uc6b0\uc120\uc21c\uc704: data center \uac1c\ubc1c\uc774 \uc2e0\uaddc \uc2dc\uc7a5\uc73c\ub85c \ud655\uc7a5\ub418\uba74\uc11c \uc5c5\uacc4\ub294 \ud1a0\uc9c0 \uc774\uc6a9, \uc790\uc6d0 \ubc30\ubd84, \uc9c0\uc5ed \uc790\uc728\uc131\uc5d0 \uad00\ud55c \ub354\uc6b1 \ub0a0\uce74\ub85c\uc6b4 \uc9c8\ubb38\uc5d0 \uc9c1\uba74\ud558\uace0 \uc788\ub2e4.",
-      "summary_ko": "data center \uac1c\ubc1c\uc774 \uc0c8\ub85c\uc6b4 \uc2dc\uc7a5\uc73c\ub85c \ud655\uc7a5\ub428\uc5d0 \ub530\ub77c \uc5c5\uacc4\ub294 \ud1a0\uc9c0 \uc774\uc6a9, \uc790\uc6d0 \ubc30\ubd84, \uc9c0\uc5ed \uc790\uc728\uc131\uc5d0 \uad00\ud55c \ub354\uc6b1 \ub0a0\uce74\ub85c\uc6b4 \uc9c8\ubb38\uc5d0 \uc9c1\uba74\ud558\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "a9dcf5c12966",
-      "headline": "Trump Signs BAAJA, Putting New Power Costs on Data Centers",
-      "summary": "New data center sites must cover the electricity infrastructure costs they create. Financial guarantees could reshape project economics.",
-      "url": "https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-12-08T21:29:17+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "\ud2b8\ub7fc\ud504, BAAJA \uc11c\uba85\u2026 \uc2e0\uaddc data center\uc5d0 \uc804\ub825 \ube44\uc6a9 \ubd80\ub2f4",
-      "summary_ko": "\uc2e0\uaddc data center \ubd80\uc9c0\ub294 \uc790\uccb4\uc801\uc73c\ub85c \uc720\ubc1c\ud55c \uc804\ub825 \uc778\ud504\ub77c \ube44\uc6a9\uc744 \ubd80\ub2f4\ud574\uc57c \ud558\uba70, \uc7ac\ubb34 \ubcf4\uc99d\uc740 \ud504\ub85c\uc81d\ud2b8 \uacbd\uc81c\uc131\uc744 \ubc14\uafc0 \uc218 \uc788\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "7b4662c2df94",
-      "headline": "5 Ways to Verify a Transformer Meets IEEE Standards",
-      "summary": "Transformer quality is hard to judge by appearance, so data center buyers should verify test reports, quality certifications, and warranty terms.",
-      "url": "https://www.datacenterknowledge.com/energy-power-supply/5-ways-to-verify-a-transformer-meets-ieee-standards",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-12-08T21:11:09+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ubcc0\uc555\uae30\uac00 IEEE \ud45c\uc900\uc744 \ucda9\uc871\ud558\ub294\uc9c0 \ud655\uc778\ud558\ub294 5\uac00\uc9c0 \ubc29\ubc95",
-      "summary_ko": "\ubcc0\uc555\uae30 \ud488\uc9c8\uc740 \uc678\uad00\ub9cc\uc73c\ub85c \ud310\ub2e8\ud558\uae30 \uc5b4\ub824\uc6b0\ubbc0\ub85c data center \uad6c\ub9e4\uc790\ub294 \uc2dc\ud5d8 \ubcf4\uace0\uc11c, \ud488\uc9c8 \uc778\uc99d, \ubcf4\uc99d \uc870\uac74\uc744 \ud655\uc778\ud574\uc57c \ud55c\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "7ac888f825af",
-      "headline": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
-      "summary": "Acquired from aluminum rolling and recycling company Speira",
-      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-08T16:53:49+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Digital Realty, \ub3c5\uc77c \ub178\uc774\uc2a4\uc5d0\uc11c \ucd5c\ub300 264MW data center \uad6c\ucd95 \uc704\ud574 65\uc5d0\uc774\ucee4 \ubd80\uc9c0 \uc778\uc218",
-      "summary_ko": "\uc54c\ub8e8\ubbf8\ub284 \uc555\uc5f0\u00b7\uc7ac\ud65c\uc6a9 \uae30\uc5c5 Speira\ub85c\ubd80\ud130 \ubd80\uc9c0\ub97c \uc778\uc218\ud588\ub2e4.",
-      "tags_ko": [
-        "data center"
-      ]
-    },
-    {
-      "id": "1f65bb86c858",
-      "headline": "Scala Data Centers to host Cerebras infrastructure in Brazil",
-      "summary": "Will be Cerebras' first deployment in the country",
-      "url": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-08T16:09:00+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Scala Data Centers, \ube0c\ub77c\uc9c8\uc5d0\uc11c Cerebras \uc778\ud504\ub77c \ud638\uc2a4\ud305 \uc608\uc815",
-      "summary_ko": "Cerebras\uc758 \ube0c\ub77c\uc9c8 \uccab \uad6c\ucd95 \uc0ac\ub840\uac00 \ub420 \uc608\uc815\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "c37496d72477",
-      "headline": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
-      "summary": "Second manufacturing facility in the UAE",
-      "url": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-08T15:10:34+00:00",
-      "tags": [
-        "AI Infrastructure",
-        "Data Center"
-      ],
-      "headline_ko": "Vertiv, AI data center\uc6a9 PowerBar busbar \uc2dc\uc2a4\ud15c \uc81c\uc870 \uc704\ud574 UAE \uacf5\uc7a5 \uac1c\uc124",
-      "summary_ko": "Vertiv\uac00 UAE\uc5d0 \ub450 \ubc88\uc9f8 \uc81c\uc870 \uc2dc\uc124\uc744 \uc5f4\uace0 AI data center\uc6a9 PowerBar busbar \uc2dc\uc2a4\ud15c\uc744 \uc0dd\uc0b0\ud55c\ub2e4.",
-      "tags_ko": [
-        "AI Infrastructure",
-        "Data Center"
-      ]
-    },
-    {
-      "id": "d4ee10e9e130",
-      "headline": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
-      "summary": "Could feature 3.3GW generation plant",
-      "url": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-08T15:00:46+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "Clean Holding Company, \ud14d\uc0ac\uc2a4 Newton County\uc5d0 \ucd5c\ub300 125\uc5b5 \ub2ec\ub7ec \uaddc\ubaa8 data center \ubc0f \uac00\uc2a4 \ubc1c\uc804\uc18c \ucd94\uc9c4",
-      "summary_ko": "3.3GW \uaddc\ubaa8 \ubc1c\uc804 \uc124\ube44\uac00 \ud3ec\ud568\ub420 \uc218 \uc788\ub2e4.",
-      "tags_ko": [
-        "data center",
-        "\uc804\ub825"
-      ]
-    },
-    {
-      "id": "2dac590f1ec2",
-      "headline": "DayOne plans \u20ac5bn data center near former coal power station in Portugal",
-      "summary": "Construction could start next year",
-      "url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-08T12:02:00+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "DayOne, \ud3ec\ub974\ud22c\uac08 \uc61b \uc11d\ud0c4 \ubc1c\uc804\uc18c \uc778\uadfc\uc5d0 50\uc5b5 \uc720\ub85c data center \uac74\uc124 \uacc4\ud68d",
-      "summary_ko": "\uac74\uc124\uc740 \ub0b4\ub144\uc5d0 \uc2dc\uc791\ub420 \uc218 \uc788\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-23T03:24:38.921870+00:00",
+    "generated_at": "2026-12-24T03:28:34.356903+00:00",
     "cached": 152,
     "translated": 8,
     "skipped": 0
