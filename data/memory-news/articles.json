@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:18:06.974593+00:00",
+  "generated_at": "2026-12-24T03:13:29.071747+00:00",
   "article_count": 80,
   "articles": [
     {
@@ -60,6 +60,25 @@
       ]
     },
     {
+      "id": "bf0d2d21348e",
+      "headline": "Different AI services require different \u2018optimal memory\u2019 solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "summary": "",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-10/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-17T01:23:33+00:00",
+      "tags": [
+        "HBM",
+        "Memory"
+      ],
+      "headline_ko": "AI \uc11c\ube44\uc2a4\ub9c8\ub2e4 \ud544\uc694\ud55c '\ucd5c\uc801 \uba54\ubaa8\ub9ac'\uac00 \ub2e4\ub974\ub2e4\u2026SK\ud558\uc774\ub2c9\uc2a4, IEDM 2026\uc11c \ub514\ubc14\uc774\uc2a4\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc \uacf5\uac1c",
+      "summary_ko": "SK\ud558\uc774\ub2c9\uc2a4\uac00 IEDM 2026\uc5d0\uc11c \ub514\ubc14\uc774\uc2a4\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc\uc744 \uacf5\uac1c\ud558\uba70, AI \uc11c\ube44\uc2a4\ubcc4\ub85c \uc694\uad6c\ub418\ub294 \ucd5c\uc801 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158\uc774 \ub2e4\ub974\ub2e4\ub294 \uc810\uc744 \uc81c\uc2dc\ud588\ub2e4.",
+      "tags_ko": [
+        "HBM",
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
       "id": "a99ffa80469a",
       "headline": "SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
       "summary": "",
@@ -74,6 +93,143 @@
       "summary_ko": "SK\ud558\uc774\ub2c9\uc2a4\uac00 IEDM 2026\uc5d0\uc11c \uae30\uae30\ub97c AI \uc2dc\uc2a4\ud15c\uacfc \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc\uc744 \uacf5\uac1c\ud588\ub2e4.",
       "tags_ko": [
         "HBM"
+      ]
+    },
+    {
+      "id": "47b3cdaecd63",
+      "headline": "Different AI services require different \u2018optimal memory\u2019 solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "summary": "\u25b2 Jungmin Choi of SK hynix and Professor Shimeng Yu of the Georgia Institute of Technology discuss the STCO paper.",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-9/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-17T01:22:16+00:00",
+      "tags": [
+        "HBM",
+        "Memory"
+      ],
+      "headline_ko": "AI \uc11c\ube44\uc2a4\ub9c8\ub2e4 \ucd5c\uc801 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ub2ec\ub77c\u2026SK\ud558\uc774\ub2c9\uc2a4, IEDM 2026\uc11c \uae30\uae30\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc787\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc \uacf5\uac1c",
+      "summary_ko": "\u25b2 SK\ud558\uc774\ub2c9\uc2a4\uc758 Jungmin Choi\uc640 \uc870\uc9c0\uc544\uacf5\ub300 Shimeng Yu \uad50\uc218\uac00 STCO \ub17c\ubb38\uc5d0 \ub300\ud574 \ub17c\uc758\ud55c\ub2e4.",
+      "tags_ko": [
+        "HBM",
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "27d13eee47a2",
+      "headline": "Different AI services require different \u2018optimal memory\u2019 solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "summary": "\u25b2 Jungmin Choi of SK hynix and Professor Shimeng Yu of the Georgia Institute of Technology discuss the STCO paper.",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-8/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-17T01:17:52+00:00",
+      "tags": [
+        "HBM",
+        "Memory"
+      ],
+      "headline_ko": "AI \uc11c\ube44\uc2a4\ub9c8\ub2e4 \ud544\uc694\ud55c \u2018\ucd5c\uc801 \uba54\ubaa8\ub9ac\u2019\uac00 \ub2e4\ub974\ub2e4\u2026SK hynix, IEDM 2026\uc5d0\uc11c \uae30\uae30\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc \uacf5\uac1c",
+      "summary_ko": "SK hynix\uc758 Jungmin Choi\uc640 Georgia Institute of Technology\uc758 Shimeng Yu \uad50\uc218\uac00 STCO \ub17c\ubb38\uc744 \ub17c\uc758\ud588\ub2e4.",
+      "tags_ko": [
+        "HBM",
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "cd09550f9953",
+      "headline": "Different AI services require different \u2018optimal memory\u2019 solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "summary": "",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-7/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-17T01:16:17+00:00",
+      "tags": [
+        "HBM",
+        "Memory"
+      ],
+      "headline_ko": "AI \uc11c\ube44\uc2a4\ubcc4\ub85c \ucd5c\uc801 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ub2ec\ub77c\u2026SK\ud558\uc774\ub2c9\uc2a4, IEDM 2026\uc5d0\uc11c \uae30\uae30\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc \uacf5\uac1c",
+      "summary_ko": "SK\ud558\uc774\ub2c9\uc2a4\uac00 IEDM 2026\uc5d0\uc11c AI \uc11c\ube44\uc2a4\ub9c8\ub2e4 \uc694\uad6c\ub418\ub294 \ucd5c\uc801 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158\uc774 \ub2e4\ub974\ub2e4\ub294 \uc810\uc744 \uac15\uc870\ud558\uba70, \uae30\uae30\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc\uc744 \uacf5\uac1c\ud588\ub2e4.",
+      "tags_ko": [
+        "HBM",
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "33f8aa0eeca9",
+      "headline": "Different AI services require different \u2018optimal memory\u2019 solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "summary": "",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-6/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-17T01:14:12+00:00",
+      "tags": [
+        "HBM",
+        "Memory"
+      ],
+      "headline_ko": "AI \uc11c\ube44\uc2a4\ub9c8\ub2e4 \ucd5c\uc801\uc758 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ub2ec\ub77c\u2026SK hynix, IEDM 2026\uc5d0\uc11c \ub514\ubc14\uc774\uc2a4\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc787\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc \uacf5\uac1c",
+      "summary_ko": "SK hynix\uac00 IEDM 2026\uc5d0\uc11c \ub514\ubc14\uc774\uc2a4\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc\uc744 \uacf5\uac1c\ud558\uba70, AI \uc11c\ube44\uc2a4\ubcc4\ub85c \ucd5c\uc801\uc758 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158\uc774 \ub2ec\ub77c\uc9c4\ub2e4\ub294 \uc810\uc744 \uc81c\uc2dc\ud588\ub2e4.",
+      "tags_ko": [
+        "HBM",
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "03729e96659a",
+      "headline": "Different AI services require different \u2018optimal memory\u2019 solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "summary": "\u25b2 AOS 3D FeRAM-based HBM delivered the highest energy efficiency in large-scale free-tier services with many concurrent users, while AOS 3D DRAM-based HBM performed best in premiu...",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-5/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-17T01:12:46+00:00",
+      "tags": [
+        "HBM",
+        "DRAM",
+        "Memory"
+      ],
+      "headline_ko": "AI \uc11c\ube44\uc2a4\ub9c8\ub2e4 \ucd5c\uc801\uc758 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ub2ec\ub77c\u2026SK\ud558\uc774\ub2c9\uc2a4, IEDM 2026\uc11c \ub514\ubc14\uc774\uc2a4\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc \uacf5\uac1c",
+      "summary_ko": "AOS 3D FeRAM \uae30\ubc18 HBM\uc740 \ub3d9\uc2dc \uc0ac\uc6a9\uc790\uac00 \ub9ce\uc740 \ub300\uaddc\ubaa8 \ubb34\ub8cc \uc11c\ube44\uc2a4\uc5d0\uc11c \uac00\uc7a5 \ub192\uc740 \uc5d0\ub108\uc9c0 \ud6a8\uc728\uc744 \uae30\ub85d\ud55c \ubc18\uba74, AOS 3D DRAM \uae30\ubc18 HBM\uc740 \ud504\ub9ac\ubbf8\u2026 \ubd84\uc57c\uc5d0\uc11c \uac00\uc7a5 \uc6b0\uc218\ud55c \uc131\ub2a5\uc744 \ubcf4\uc600\ub2e4.",
+      "tags_ko": [
+        "HBM",
+        "DRAM",
+        "\uba54\ubaa8\ub9ac"
+      ]
+    },
+    {
+      "id": "f52319d18189",
+      "headline": "Different AI services require different \u2018optimal memory\u2019 solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "summary": "\u25b2 AOS 3D FeRAM achieved the largest stack capacity by scaling the capacitor length down to 40 nm, although its random access latency was relatively longer.",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-4/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-17T01:10:35+00:00",
+      "tags": [
+        "HBM",
+        "Memory",
+        "Capacity"
+      ],
+      "headline_ko": "AI \uc11c\ube44\uc2a4\ub9c8\ub2e4 \ucd5c\uc801\uc758 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ub2ec\ub77c\u2026SK\ud558\uc774\ub2c9\uc2a4, IEDM 2026\uc5d0\uc11c \ub514\ubc14\uc774\uc2a4\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc787\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc \uacf5\uac1c",
+      "summary_ko": "\u25b2 AOS 3D FeRAM\uc740 \ucee4\ud328\uc2dc\ud130 \uae38\uc774\ub97c 40nm\ub85c \ucd95\uc18c\ud574 \ucd5c\ub300 \uc2a4\ud0dd \uc6a9\ub7c9\uc744 \ud655\ubcf4\ud588\uc9c0\ub9cc, \ub79c\ub364 \uc561\uc138\uc2a4 \ub808\uc774\ud134\uc2dc\ub294 \uc0c1\ub300\uc801\uc73c\ub85c \uae38\uc5c8\ub2e4.",
+      "tags_ko": [
+        "HBM",
+        "\uba54\ubaa8\ub9ac",
+        "\uc6a9\ub7c9"
+      ]
+    },
+    {
+      "id": "b47652d66a67",
+      "headline": "Different AI services require different \u2018optimal memory\u2019 solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+      "summary": "\u25b2 STCO platform framework.",
+      "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026-3/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-17T01:09:17+00:00",
+      "tags": [
+        "HBM",
+        "Memory"
+      ],
+      "headline_ko": "AI \uc11c\ube44\uc2a4\ub9c8\ub2e4 \ucd5c\uc801 \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158 \ub2ec\ub77c\u2026SK\ud558\uc774\ub2c9\uc2a4, IEDM 2026\uc11c \uae30\uae30\uc640 AI \uc2dc\uc2a4\ud15c\uc744 \uc5f0\uacb0\ud558\ub294 \ucc28\uc138\ub300 HBM STCO \ud50c\ub7ab\ud3fc \uacf5\uac1c",
+      "summary_ko": "\u25b2 STCO \ud50c\ub7ab\ud3fc \ud504\ub808\uc784\uc6cc\ud06c.",
+      "tags_ko": [
+        "HBM",
+        "\uba54\ubaa8\ub9ac"
       ]
     },
     {
@@ -1304,180 +1460,14 @@
         "NAND",
         "SSD"
       ]
-    },
-    {
-      "id": "bdba7fb67231",
-      "headline": "[Inside the Research] In the AI era, NAND moves beyond storage to computing\u2026 3D FeNAND co-optimization at IEEE",
-      "summary": "",
-      "url": "https://news.skhynix.com/en/research-inside-ep2-2/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-10-14T01:19:48+00:00",
-      "tags": [
-        "NAND",
-        "SSD"
-      ],
-      "headline_ko": "[Inside the Research] AI \uc2dc\ub300, NAND\uac00 \uc800\uc7a5\uc744 \ub118\uc5b4 \uc5f0\uc0b0\uc73c\ub85c\u2026 IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654",
-      "summary_ko": "AI \uc2dc\ub300\uc5d0 NAND\uac00 \uc800\uc7a5\uc744 \ub118\uc5b4 \uc5f0\uc0b0\uc73c\ub85c \ud655\uc7a5\ud558\ub294 \uac00\uc6b4\ub370, IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654\uac00 \ub2e4\ub904\uc84c\ub2e4.",
-      "tags_ko": [
-        "NAND",
-        "SSD"
-      ]
-    },
-    {
-      "id": "5c79da940754",
-      "headline": "[Inside the Research] In the AI era, NAND moves beyond storage to computing\u2026 3D FeNAND co-optimization at IEEE",
-      "summary": "",
-      "url": "https://news.skhynix.com/en/research-inside-ep2-1/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-10-14T01:18:35+00:00",
-      "tags": [
-        "NAND",
-        "SSD"
-      ],
-      "headline_ko": "[Inside the Research] AI \uc2dc\ub300, NAND\ub294 \uc800\uc7a5\uc744 \ub118\uc5b4 \uc5f0\uc0b0\uc73c\ub85c\u2026 IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654",
-      "summary_ko": "AI \uc2dc\ub300\uc5d0 NAND\uac00 \uc800\uc7a5\uc744 \ub118\uc5b4 \uc5f0\uc0b0 \uc601\uc5ed\uc73c\ub85c \ud655\uc7a5\ub418\ub294 \uac00\uc6b4\ub370, IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654 \uc5f0\uad6c\uac00 \uc18c\uac1c\ub410\ub2e4.",
-      "tags_ko": [
-        "NAND",
-        "SSD"
-      ]
-    },
-    {
-      "id": "c6ec767a4029",
-      "headline": "[Inside the Research] In the AI era, NAND moves beyond storage to computing\u2026 3D FeNAND co-optimization at IEEE",
-      "summary": "SK hynix offers a full-stack portfolio of AI memory solutions optimized for AI systems across all major memory categories, including High Bandwidth Memory(HBM), DRAM, and NAND fla...",
-      "url": "https://news.skhynix.com/en/research-inside-ep2/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-10-14T00:00:04+00:00",
-      "tags": [
-        "HBM",
-        "DRAM",
-        "NAND",
-        "SSD",
-        "Memory"
-      ],
-      "headline_ko": "[Inside the Research] AI \uc2dc\ub300, NAND\uac00 \uc800\uc7a5\uc744 \ub118\uc5b4 \ucef4\ud4e8\ud305\uc73c\ub85c\u2026 IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654",
-      "summary_ko": "SK hynix\ub294 HBM, DRAM, NAND flash \ub4f1 \ubaa8\ub4e0 \uc8fc\uc694 \uba54\ubaa8\ub9ac \uce74\ud14c\uace0\ub9ac\uc5d0\uc11c AI \uc2dc\uc2a4\ud15c\uc5d0 \ucd5c\uc801\ud654\ub41c AI \uba54\ubaa8\ub9ac \uc194\ub8e8\uc158\uc758 \ud480\uc2a4\ud0dd \ud3ec\ud2b8\ud3f4\ub9ac\uc624\ub97c \uc81c\uacf5\ud55c\ub2e4.",
-      "tags_ko": [
-        "HBM",
-        "DRAM",
-        "NAND",
-        "SSD",
-        "\uba54\ubaa8\ub9ac"
-      ]
-    },
-    {
-      "id": "ba8d7fbc90b9",
-      "headline": "AI Server Demand Sustains Memory Contract Price Increases in 4Q26, While Consumer-Side Pressure Persists, Says TrendForce",
-      "summary": "TrendForce\u2019s latest memory industry research reveals that DRAM suppliers continue to prioritize advanced-process capacity for high-performance server products in 4Q26, keeping the...",
-      "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
-      "source": "TrendForce",
-      "source_id": "trendforce",
-      "published_at": "2026-09-30T07:52:15+00:00",
-      "tags": [
-        "DRAM",
-        "Memory",
-        "Pricing",
-        "Capacity",
-        "AI Server"
-      ],
-      "headline_ko": "\ud2b8\ub80c\ub4dc\ud3ec\uc2a4 \"4Q26 AI server \uc218\uc694\ub85c \uba54\ubaa8\ub9ac contract price \uc0c1\uc2b9\uc138 \uc9c0\uc18d, consumer \uce21 \uc555\ub825\uc740 \uc5ec\uc804\"",
-      "summary_ko": "\ud2b8\ub80c\ub4dc\ud3ec\uc2a4\uc758 \ucd5c\uc2e0 \uba54\ubaa8\ub9ac \uc0b0\uc5c5 \uc870\uc0ac\uc5d0 \ub530\ub974\uba74 4Q26\uc5d0\ub3c4 DRAM \uacf5\uae09\uc0ac\ub4e4\uc774 \uace0\uc131\ub2a5 server \uc81c\ud488\uc6a9 advanced-process capacity\ub97c \uacc4\uc18d \uc6b0\uc120 \ubc30\uc815\ud558\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "DRAM",
-        "\uba54\ubaa8\ub9ac",
-        "\uac00\uaca9",
-        "\uc0dd\uc0b0\ub2a5\ub825",
-        "AI server"
-      ]
-    },
-    {
-      "id": "8ea0acb22515",
-      "headline": "HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY, Says TrendForce",
-      "summary": "TrendForce\u2019s latest research reveals that continued expansion in AI server demand is keeping HBM and conventional DRAM in competition for limited advanced-process and wafer capaci...",
-      "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
-      "source": "TrendForce",
-      "source_id": "trendforce",
-      "published_at": "2026-09-29T08:03:54+00:00",
-      "tags": [
-        "HBM",
-        "DRAM",
-        "Pricing",
-        "Capacity",
-        "AI Server"
-      ],
-      "headline_ko": "HBM \uacf5\uae09 \uc81c\uc57d \uc9c0\uc18d, 2027\ub144 \uac00\uaca9 \uc804\ub9dd \uc0c1\ud5a5\u2026\ube14\ub80c\ub514\ub4dc ASP \uc804\ub144 \ub300\ube44 121% \uc0c1\uc2b9 \uc804\ub9dd \u2014 TrendForce",
-      "summary_ko": "TrendForce \ucd5c\uc2e0 \uc870\uc0ac\uc5d0 \ub530\ub974\uba74 AI server \uc218\uc694\uc758 \uc9c0\uc18d\uc801 \ud655\ub300\ub85c HBM\uacfc \uc77c\ubc18 DRAM\uc774 \uc81c\ud55c\ub41c \uc120\ub2e8 \uacf5\uc815 \ubc0f \uc6e8\uc774\ud37c \uc0dd\uc0b0\ub2a5\ub825\uc744 \ub450\uace0 \uacbd\uc7c1\ud558\uace0 \uc788\ub2e4.",
-      "tags_ko": [
-        "HBM",
-        "DRAM",
-        "\uac00\uaca9",
-        "\uc0dd\uc0b0\ub2a5\ub825",
-        "AI server"
-      ]
-    },
-    {
-      "id": "97c3d8a32865",
-      "headline": "\u201cBehind AI\u2019s Rapid Growth Lies Memory\u201d \u2014 SK hynix Shares Its Next-Generation Memory Portfolio at the TSMC OIP Conference",
-      "summary": "At the TSMC Open Innovation Platform(OIP) Conference, held on the 23rd(local time) in Santa Clara, California, US, SK hynix shared its next-generation memory portfolio and develop...",
-      "url": "https://news.skhynix.com/en/tsmc-oip-conference-2026/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-09-28T05:23:44+00:00",
-      "tags": [
-        "Memory"
-      ],
-      "headline_ko": "\u201cAI\uc758 \ube60\ub978 \uc131\uc7a5 \ub4a4\uc5d0\ub294 \uba54\ubaa8\ub9ac\uac00 \uc788\ub2e4\u201d \u2014 SK hynix, TSMC OIP \ucee8\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ucc28\uc138\ub300 \uba54\ubaa8\ub9ac \ud3ec\ud2b8\ud3f4\ub9ac\uc624 \uacf5\uc720",
-      "summary_ko": "SK hynix\ub294 \ubbf8\uad6d \uce98\ub9ac\ud3ec\ub2c8\uc544\uc8fc \uc0b0\ud0c0\ud074\ub77c\ub77c\uc5d0\uc11c 23\uc77c(\ud604\uc9c0\uc2dc\uac04) \uc5f4\ub9b0 TSMC Open Innovation Platform(OIP) \ucee8\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ucc28\uc138\ub300 \uba54\ubaa8\ub9ac \ud3ec\ud2b8\ud3f4\ub9ac\uc624\uc640 \uac1c\ubc1c...\uc744 \uacf5\uc720\ud588\ub2e4.",
-      "tags_ko": [
-        "\uba54\ubaa8\ub9ac"
-      ]
-    },
-    {
-      "id": "ca642b0cd92e",
-      "headline": "\u201cBehind AI\u2019s Rapid Growth Lies Memory\u201d \u2014 SK hynix Shares Its Next-Generation Memory Portfolio at the TSMC OIP Conference",
-      "summary": "\u25b2 Daesik Park, a distinguished engineer in PCIe Design, delivers a presentation",
-      "url": "https://news.skhynix.com/en/tsmc-oip-conference-2026-5/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-09-28T00:31:11+00:00",
-      "tags": [
-        "Memory"
-      ],
-      "headline_ko": "\u201cAI\uc758 \ube60\ub978 \uc131\uc7a5 \ub4a4\uc5d0\ub294 \uba54\ubaa8\ub9ac\uac00 \uc788\ub2e4\u201d \u2014 SK hynix, TSMC OIP \ucee8\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ucc28\uc138\ub300 \uba54\ubaa8\ub9ac \ud3ec\ud2b8\ud3f4\ub9ac\uc624 \uacf5\uc720",
-      "summary_ko": "\u25b2 PCIe \uc124\uacc4 \ubd84\uc57c \ub514\uc2a4\ud305\uadc0\uc2dc\ub4dc \uc5d4\uc9c0\ub2c8\uc5b4 Daesik Park\uc774 \ubc1c\ud45c\ub97c \uc9c4\ud589\ud55c\ub2e4.",
-      "tags_ko": [
-        "\uba54\ubaa8\ub9ac"
-      ]
-    },
-    {
-      "id": "a127cdcaf943",
-      "headline": "\u201cBehind AI\u2019s Rapid Growth Lies Memory\u201d \u2014 SK hynix Shares Its Next-Generation Memory Portfolio at the TSMC OIP Conference",
-      "summary": "\u25b2 SK hynix\u2019s next-generation server DRAM lineup featured in this exhibition",
-      "url": "https://news.skhynix.com/en/tsmc-oip-conference-2026-4/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-09-28T00:30:53+00:00",
-      "tags": [
-        "DRAM",
-        "Memory"
-      ],
-      "headline_ko": "\u201cAI\uc758 \ube60\ub978 \uc131\uc7a5 \ub4a4\uc5d0\ub294 \uba54\ubaa8\ub9ac\uac00 \uc788\ub2e4\u201d \u2014 SK hynix, TSMC OIP \ucee8\ud37c\ub7f0\uc2a4\uc5d0\uc11c \ucc28\uc138\ub300 \uba54\ubaa8\ub9ac \ud3ec\ud2b8\ud3f4\ub9ac\uc624 \uacf5\uac1c",
-      "summary_ko": "\u25b2 \uc774\ubc88 \uc804\uc2dc\uc5d0\uc11c\ub294 SK hynix\uc758 \ucc28\uc138\ub300 \uc11c\ubc84 DRAM \ub77c\uc778\uc5c5\uc774 \uc18c\uac1c\ub410\ub2e4.",
-      "tags_ko": [
-        "DRAM",
-        "\uba54\ubaa8\ub9ac"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-23T03:18:07.046709+00:00",
-    "cached": 80,
-    "translated": 0,
+    "generated_at": "2026-12-24T03:13:52.702190+00:00",
+    "cached": 72,
+    "translated": 8,
     "skipped": 0
   }
 }
