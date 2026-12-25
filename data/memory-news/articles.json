@@ -1,7 +1,30 @@
 {
-  "generated_at": "2026-12-24T03:13:29.071747+00:00",
+  "generated_at": "2026-12-25T03:03:08.778043+00:00",
   "article_count": 80,
   "articles": [
+    {
+      "id": "b07e5839626f",
+      "headline": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
+      "summary": "TrendForce\u2019s latest research on the memory industry indicates that the three major DRAM suppliers continue to expand HBM production capacity and accelerate transitions to next-gen...",
+      "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+      "source": "TrendForce",
+      "source_id": "trendforce",
+      "published_at": "2026-12-24T06:00:36+00:00",
+      "tags": [
+        "HBM",
+        "DRAM",
+        "Memory",
+        "Capacity"
+      ],
+      "headline_ko": "TrendForce, \uc0bc\uc131\uc804\uc790\uac00 2027\ub144 HBM \ub9e4\ucd9c 1\uc704 \ud0c8\ud658 \uc804\ub9dd\u2026\uacf5\uae09\uc0ac\ub4e4 \uc0dd\uc0b0\ub2a5\ub825 \ud655\ub300\u00b7\ucc28\uc138\ub300 \uc804\ud658 \uac00\uc18d",
+      "summary_ko": "TrendForce\uc758 \ucd5c\uc2e0 \uba54\ubaa8\ub9ac \uc0b0\uc5c5 \uc870\uc0ac\uc5d0 \ub530\ub974\uba74 3\ub300 DRAM \uacf5\uae09\uc0ac\ub4e4\uc774 HBM \uc0dd\uc0b0\ub2a5\ub825\uc744 \uc9c0\uc18d \ud655\ub300\ud558\uace0 \ucc28\uc138\ub300 \uc81c\ud488\uc73c\ub85c\uc758 \uc804\ud658\uc744 \uac00\uc18d\ud654\ud558\uace0 \uc788\ub2e4.",
+      "tags_ko": [
+        "HBM",
+        "DRAM",
+        "\uba54\ubaa8\ub9ac",
+        "\uc0dd\uc0b0\ub2a5\ub825"
+      ]
+    },
     {
       "id": "fc6c0faafa1f",
       "headline": "[CES Innovation Awards\u00ae 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
@@ -1441,33 +1464,14 @@
         "NAND",
         "SSD"
       ]
-    },
-    {
-      "id": "1ee1510ada1b",
-      "headline": "[Inside the Research] In the AI era, NAND moves beyond storage to computing\u2026 3D FeNAND co-optimization at IEEE",
-      "summary": "",
-      "url": "https://news.skhynix.com/en/research-inside-ep2-3/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-10-14T01:21:53+00:00",
-      "tags": [
-        "NAND",
-        "SSD"
-      ],
-      "headline_ko": "[Inside the Research] AI \uc2dc\ub300, NAND\uac00 \uc800\uc7a5\uc744 \ub118\uc5b4 \ucef4\ud4e8\ud305\uc73c\ub85c\u2026 IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654",
-      "summary_ko": "AI \uc2dc\ub300\uc5d0 NAND\uac00 \uc800\uc7a5\uc744 \ub118\uc5b4 \ucef4\ud4e8\ud305\uc73c\ub85c \ud655\uc7a5\ub418\ub294 \uac00\uc6b4\ub370, IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654\uac00 \ub2e4\ub904\uc9c4\ub2e4.",
-      "tags_ko": [
-        "NAND",
-        "SSD"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-24T03:13:52.702190+00:00",
-    "cached": 72,
-    "translated": 8,
+    "generated_at": "2026-12-25T03:03:10.064799+00:00",
+    "cached": 79,
+    "translated": 1,
     "skipped": 0
   }
 }
