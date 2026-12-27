@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-26T02:57:00.465134+00:00",
+  "generated_at": "2026-12-27T02:32:12.057269+00:00",
   "article_count": 80,
   "articles": [
+    {
+      "id": "eb6a331fd1e1",
+      "headline": "SK hynix Completes Development and Begins Mass Production of \u2018HBM4E\u2019",
+      "summary": "\u25aa Early mass production of 8-High HBM4E based on 32Gb DRAM to proactively address shifting customer demand \u25aa Delivers industry-leading speeds exceeding 16Gbps per pin and improves...",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "source": "SK hynix Newsroom",
+      "source_id": "sk_hynix",
+      "published_at": "2026-12-26T23:30:44+00:00",
+      "tags": [
+        "DRAM"
+      ],
+      "headline_ko": "SK\ud558\uc774\ub2c9\uc2a4, 'HBM4E' \uac1c\ubc1c \uc644\ub8cc\u00b7\uc591\uc0b0 \uc2dc\uc791",
+      "summary_ko": "SK\ud558\uc774\ub2c9\uc2a4\uac00 32Gb DRAM \uae30\ubc18 8-High HBM4E\ub97c \uc870\uae30 \uc591\uc0b0\ud574 \ubcc0\ud654\ud558\ub294 \uace0\uac1d \uc218\uc694\uc5d0 \uc120\uc81c\uc801\uc73c\ub85c \ub300\uc751\ud558\uba70, \ud540\ub2f9 16Gbps\ub97c \ucd08\uacfc\ud558\ub294 \uc5c5\uacc4 \ucd5c\uace0 \uc18d\ub3c4\ub97c \uad6c\ud604\ud558\uace0 \uc131\ub2a5\uc744 \uac1c\uc120\ud588\ub2e4.",
+      "tags_ko": [
+        "DRAM"
+      ]
+    },
     {
       "id": "b07e5839626f",
       "headline": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
@@ -1445,33 +1462,14 @@
         "NAND",
         "SSD"
       ]
-    },
-    {
-      "id": "9a063c114df9",
-      "headline": "[Inside the Research] In the AI era, NAND moves beyond storage to computing\u2026 3D FeNAND co-optimization at IEEE",
-      "summary": "",
-      "url": "https://news.skhynix.com/en/research-inside-ep2-4/",
-      "source": "SK hynix Newsroom",
-      "source_id": "sk_hynix",
-      "published_at": "2026-10-14T01:24:28+00:00",
-      "tags": [
-        "NAND",
-        "SSD"
-      ],
-      "headline_ko": "[\uc5f0\uad6c\uc18c \ud0d0\ubc29] AI \uc2dc\ub300, NAND\uac00 \uc800\uc7a5\uc744 \ub118\uc5b4 \uc5f0\uc0b0\uc73c\ub85c\u2026 IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654",
-      "summary_ko": "AI \uc2dc\ub300\uc5d0 NAND\uac00 \uc800\uc7a5\uc744 \ub118\uc5b4 \uc5f0\uc0b0 \uc601\uc5ed\uc73c\ub85c \ud655\uc7a5\ub418\ub294 \uac00\uc6b4\ub370, IEEE\uc5d0\uc11c 3D FeNAND \uacf5\ub3d9 \ucd5c\uc801\ud654\uac00 \ubc1c\ud45c\ub410\ub2e4.",
-      "tags_ko": [
-        "NAND",
-        "SSD"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-26T02:57:00.533758+00:00",
-    "cached": 80,
-    "translated": 0,
+    "generated_at": "2026-12-27T02:32:13.387053+00:00",
+    "cached": 79,
+    "translated": 1,
     "skipped": 0
   }
 }
