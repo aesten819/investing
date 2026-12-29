@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-28T02:57:07.884858+00:00",
+  "generated_at": "2026-12-29T04:43:00.004965+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "a0781fa5a782",
+      "headline": "Laser Processing for Next-Generation Data Center Components",
+      "summary": "Laser Processing for Next-Generation Data Center Components",
+      "url": "https://www.datacenterfrontier.com/sponsored/whitepaper/55419252/laser-processing-for-next-generation-data-center-components",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-29T04:42:56.533569+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\ucc28\uc138\ub300 \ub370\uc774\ud130\uc13c\ud130 \ubd80\ud488\uc744 \uc704\ud55c \ub808\uc774\uc800 \uac00\uacf5",
+      "summary_ko": "\ucc28\uc138\ub300 \ub370\uc774\ud130\uc13c\ud130 \ubd80\ud488\uc744 \uc704\ud55c \ub808\uc774\uc800 \uac00\uacf5\uc774\ub2e4.",
+      "tags_ko": [
+        "\ub370\uc774\ud130\uc13c\ud130"
+      ]
+    },
+    {
+      "id": "c2f0c56c57f7",
+      "headline": "Global Data Center Battle Spills into Courts",
+      "summary": "Residents in Japan and Virginia are taking data center developers to court, adding a legal front to a broader fight over the infrastructure, costs and community impacts tied to the AI build...",
+      "url": "https://www.datacenterknowledge.com/business/global-data-center-battle-spills-into-courts",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-28T16:54:06+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\uae00\ub85c\ubc8c data center \uacbd\uc7c1, \ubc95\uc815\uc73c\ub85c \ubc88\uc838",
+      "summary_ko": "\uc77c\ubcf8\uacfc \ubc84\uc9c0\ub2c8\uc544 \uc8fc\ubbfc\ub4e4\uc774 data center \uac1c\ubc1c\uc5c5\uccb4\ub97c \ubc95\uc6d0\uc5d0 \uc81c\uc18c\ud558\uba74\uc11c AI \uad6c\ucd95\uc5d0 \ub530\ub978 \uc778\ud504\ub77c, \ube44\uc6a9, \uc9c0\uc5ed\uc0ac\ud68c \uc601\ud5a5 \ub17c\uc7c1\uc5d0 \ubc95\uc801 \uc804\uc120\uc774 \ucd94\uac00\ub410\ub2e4.",
+      "tags_ko": [
+        "data center"
+      ]
+    },
+    {
+      "id": "e8f5a3eb4aef",
+      "headline": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-28T11:40:31+00:00",
+      "tags": [
+        "Power",
+        "Colocation"
+      ],
+      "headline_ko": "\uc8fc\uc804\uc6d0\uc73c\ub85c\uc11c\uc758 \uac00\uc2a4\ud130\ube48: \ud604\uc7a5 \ubc1c\uc804\uc18c\uac00 \uc720\ud2f8\ub9ac\ud2f0\uac00 \ub420 \ub54c \ub2ec\ub77c\uc9c0\ub294 \uac83",
+      "summary_ko": "\ub2e4\uc218\uc758 hyperscale \ucea0\ud37c\uc2a4\uac00 \uc218\ub144\uac04 \ud604\uc7a5 \uac00\uc2a4\ud130\ube48\uc73c\ub85c \uc6b4\uc601\ud560 \uacc4\ud68d\uc744 \uc138\uc6b0\uba74\uc11c \uc0c8\ub85c\uc6b4 \uc5d4\uc9c0\ub2c8\uc5b4\ub9c1 \uacfc\uc81c\uac00 \uc81c\uae30\ub41c\ub2e4.",
+      "tags_ko": [
+        "\uc804\ub825",
+        "colocation"
+      ]
+    },
+    {
+      "id": "ceeb8b33e29d",
+      "headline": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "summary": "Yet to be deployed in live grid operations",
+      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-28T08:01:07+00:00",
+      "tags": [
+        "Google Cloud",
+        "Power"
+      ],
+      "headline_ko": "Google DeepMind, \uc804\ub825\ub9dd \uc6b4\uc601\uc790\uc758 \uc804\ub825 \ud63c\uc7a1 \uc644\ud654\ub97c \uc704\ud55c ML \ubaa8\ub378 2\uc885 \uacf5\uac1c",
+      "summary_ko": "\uc544\uc9c1 \uc2e4\uc81c \uc804\ub825\ub9dd \uc6b4\uc601\uc5d0\ub294 \uc801\uc6a9\ub418\uc9c0 \uc54a\uc740 \uc0c1\ud0dc\ub2e4.",
+      "tags_ko": [
+        "Google Cloud",
+        "\uc804\ub825"
+      ]
+    },
     {
       "id": "ed34ede3f53b",
       "headline": "Hyperscale Demand Pushes Quarterly Colocation Revenues Past $20 Billion",
@@ -2847,92 +2919,14 @@
       "tags_ko": [
         "Data Center"
       ]
-    },
-    {
-      "id": "6f98435a9fdc",
-      "headline": "Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus",
-      "summary": "Neocloud's IPO also delayed",
-      "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-10T10:27:48+00:00",
-      "tags": [
-        "Data Center",
-        "Neocloud"
-      ],
-      "headline_ko": "Nscale\uacfc Anyscale, \uc778\uc218 \ud611\uc0c1 \uc885\ub8cc\u2026 Anthropic Monarch \ucea0\ud37c\uc2a4 \uac74\uc124 \uc911\ub2e8",
-      "summary_ko": "Neocloud\uc758 IPO\ub3c4 \uc9c0\uc5f0\ub418\uc5c8\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Neocloud"
-      ]
-    },
-    {
-      "id": "8fea368a9e56",
-      "headline": "Meta vows off NDAs for data center projects",
-      "summary": "Follows suit of fellow hyperscalers",
-      "url": "https://www.datacenterdynamics.com/en/news/meta-vows-off-ndas-for-data-center-projects/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-10T10:07:40+00:00",
-      "tags": [
-        "Meta",
-        "Data Center"
-      ],
-      "headline_ko": "Meta, \ub370\uc774\ud130\uc13c\ud130 \ud504\ub85c\uc81d\ud2b8 NDA \ud3d0\uc9c0 \uc57d\uc18d",
-      "summary_ko": "\ub3d9\uc885 hyperscaler\ub4e4\uc758 \ud589\ubcf4\ub97c \ub530\ub974\ub294 \uc870\uce58\ub2e4.",
-      "tags_ko": [
-        "Meta",
-        "Data Center"
-      ]
-    },
-    {
-      "id": "f1454617a256",
-      "headline": "Latin America\u2019s Data Center Growth Hits Power Limits",
-      "summary": "Latin America\u2019s data center pipeline is growing fast, but power shortages, financing costs, and uneven local demand will determine which markets scale next.",
-      "url": "https://www.datacenterknowledge.com/data-center-site-selection/latin-america-s-data-center-growth-hits-power-limits",
-      "source": "Data Center Knowledge",
-      "source_id": "data_center_knowledge",
-      "published_at": "2026-12-10T10:00:00+00:00",
-      "tags": [
-        "Data Center",
-        "Power",
-        "Financing"
-      ],
-      "headline_ko": "\ub77c\ud2f4\uc544\uba54\ub9ac\uce74 data center \uc131\uc7a5, \uc804\ub825 \ud55c\uacc4\uc5d0 \uc9c1\uba74",
-      "summary_ko": "\ub77c\ud2f4\uc544\uba54\ub9ac\uce74\uc758 data center pipeline\uc740 \ube60\ub974\uac8c \uc131\uc7a5\ud558\uace0 \uc788\uc73c\ub098, \uc804\ub825 \ubd80\uc871\uacfc \uc790\uae08 \uc870\ub2ec \ube44\uc6a9, \ubd88\uade0\ub4f1\ud55c \ud604\uc9c0 \uc218\uc694\uac00 \ud5a5\ud6c4 \uc5b4\ub5a4 \uc2dc\uc7a5\uc774 \ud655\uc7a5\ud560\uc9c0\ub97c \uacb0\uc815\ud560 \uc804\ub9dd\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825",
-        "\uc790\uae08 \uc870\ub2ec"
-      ]
-    },
-    {
-      "id": "6398aea28e87",
-      "headline": "Guide to APAC data center expansion",
-      "summary": "Strategic insights for scaling high-density capacity across established and emerging APAC markets",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/guide-to-apac-data-center-expansion/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-09T19:08:00+00:00",
-      "tags": [
-        "Data Center",
-        "Capacity"
-      ],
-      "headline_ko": "APAC data center \ud655\uc7a5 \uac00\uc774\ub4dc",
-      "summary_ko": "\uae30\uc874 \ubc0f \uc2e0\ud765 APAC \uc2dc\uc7a5 \uc804\ubc18\uc5d0\uc11c \uace0\ubc00\ub3c4 capacity \ud655\uc7a5\uc744 \uc704\ud55c \uc804\ub7b5\uc801 \uc778\uc0ac\uc774\ud2b8\ub97c \uc81c\uc2dc\ud569\ub2c8\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Capacity"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-28T02:57:07.944767+00:00",
-    "cached": 160,
-    "translated": 0,
+    "generated_at": "2026-12-29T04:43:05.710323+00:00",
+    "cached": 157,
+    "translated": 3,
     "skipped": 0
   }
 }
