@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-29T04:43:00.004965+00:00",
+  "generated_at": "2026-12-30T03:35:00.272980+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "1539e5bda330",
+      "headline": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
+      "summary": "Matt Bellingeri, CoreWeave's head of data center security, discusses the growing threat from unauthorized wireless devices, why traditional security controls can miss them and how the compa...",
+      "url": "https://www.datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers",
+      "source": "Data Center Knowledge",
+      "source_id": "data_center_knowledge",
+      "published_at": "2026-12-29T14:30:52+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "CoreWeave, AI data center \ubcf4\ud638 \uc704\ud574 \ubb34\uc120 \ubcf4\uc548 \ucd94\uac00",
+      "summary_ko": "CoreWeave\uc758 data center \ubcf4\uc548 \ucc45\uc784\uc790 Matt Bellingeri\uac00 \ubb34\ub2e8 \ubb34\uc120 \uae30\uae30\ub85c \uc778\ud55c \uc704\ud611 \uc99d\uac00\uc640 \uae30\uc874 \ubcf4\uc548 \ud1b5\uc81c\uac00 \uc774\ub97c \ub193\uce60 \uc218 \uc788\ub294 \uc774\uc720, \uadf8\ub9ac\uace0 \ud68c\uc0ac\uc758 \ub300\uc751\uc744 \ub17c\uc758\ud55c\ub2e4.",
+      "tags_ko": [
+        "data center"
+      ]
+    },
+    {
+      "id": "93c79ce2e868",
+      "headline": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-29T08:01:00+00:00",
+      "tags": [
+        "Data Center",
+        "Power"
+      ],
+      "headline_ko": "Cybastion, Endeavor Energy\uc640 \uc544\ud504\ub9ac\uce74 \uc804\ub825\u00b7data center \ud504\ub85c\uc81d\ud2b8 MoU \uccb4\uacb0",
+      "summary_ko": "Cybastion\uc758 \uc608\uc815\ub41c data center \ud504\ub85c\uc81d\ud2b8\ub97c \uc704\ud55c \uc804\uc6a9 \uc804\ub825 \uc194\ub8e8\uc158 \uac1c\ubc1c\uc744 \uc9c0\uc6d0\ud558\uace0\uc790 \ud55c\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "\uc804\ub825"
+      ]
+    },
     {
       "id": "a0781fa5a782",
       "headline": "Laser Processing for Next-Generation Data Center Components",
@@ -1680,25 +1716,6 @@
       ]
     },
     {
-      "id": "1469d0a7f2fc",
-      "headline": "A lone human observer stands behind a glass partition overlooking a vast, brightly illuminated AI data center.",
-      "summary": "A lone human observer stands behind a glass partition overlooking a vast, brightly illuminated AI data center.",
-      "url": "https://www.datacenterfrontier.com/frontier-computing/article/55425227/who-is-the-ai-factory-really-being-built-for",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-17T03:19:51.680787+00:00",
-      "tags": [
-        "AI Infrastructure",
-        "Data Center"
-      ],
-      "headline_ko": "\uc720\ub9ac \uce78\ub9c9\uc774 \ub4a4\uc5d0 \ud640\ub85c \uc120 \uc0ac\ub78c\uc774 \uac70\ub300\ud558\uace0 \ubc1d\uac8c \uc870\uba85\ub41c AI data center\ub97c \ub0b4\ub824\ub2e4\ubcf4\uace0 \uc788\ub2e4.",
-      "summary_ko": "\uc720\ub9ac \uce78\ub9c9\uc774 \ub4a4\uc5d0 \ud640\ub85c \uc120 \uc0ac\ub78c\uc774 \uac70\ub300\ud558\uace0 \ubc1d\uac8c \uc870\uba85\ub41c AI data center\ub97c \ub0b4\ub824\ub2e4\ubcf4\ub294 \ubaa8\uc2b5\uc744 \ub2f4\uc740 \uc774\ubbf8\uc9c0\ub2e4.",
-      "tags_ko": [
-        "AI Infrastructure",
-        "Data Center"
-      ]
-    },
-    {
       "id": "1469edeb7198",
       "headline": "Your Data Center Is Out of Power. Is It Really Out of Capacity?",
       "summary": "Your Data Center Is Out of Power. Is It Really Out of Capacity?",
@@ -1717,6 +1734,25 @@
         "Data Center",
         "Capacity",
         "\uc804\ub825"
+      ]
+    },
+    {
+      "id": "1469d0a7f2fc",
+      "headline": "A lone human observer stands behind a glass partition overlooking a vast, brightly illuminated AI data center.",
+      "summary": "A lone human observer stands behind a glass partition overlooking a vast, brightly illuminated AI data center.",
+      "url": "https://www.datacenterfrontier.com/frontier-computing/article/55425227/who-is-the-ai-factory-really-being-built-for",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-17T03:19:51.680787+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center"
+      ],
+      "headline_ko": "\uc720\ub9ac \uce78\ub9c9\uc774 \ub4a4\uc5d0 \ud640\ub85c \uc120 \uc0ac\ub78c\uc774 \uac70\ub300\ud558\uace0 \ubc1d\uac8c \uc870\uba85\ub41c AI data center\ub97c \ub0b4\ub824\ub2e4\ubcf4\uace0 \uc788\ub2e4.",
+      "summary_ko": "\uc720\ub9ac \uce78\ub9c9\uc774 \ub4a4\uc5d0 \ud640\ub85c \uc120 \uc0ac\ub78c\uc774 \uac70\ub300\ud558\uace0 \ubc1d\uac8c \uc870\uba85\ub41c AI data center\ub97c \ub0b4\ub824\ub2e4\ubcf4\ub294 \ubaa8\uc2b5\uc744 \ub2f4\uc740 \uc774\ubbf8\uc9c0\ub2e4.",
+      "tags_ko": [
+        "AI Infrastructure",
+        "Data Center"
       ]
     },
     {
@@ -2885,48 +2921,14 @@
       "tags_ko": [
         "Data Center"
       ]
-    },
-    {
-      "id": "a03f1e02e9df",
-      "headline": "The Truth About Data Center Build Timelines with Giga CTO Angad Sandhu",
-      "summary": "The Truth About Data Center Build Timelines with Giga CTO Angad Sandhu",
-      "url": "https://www.datacenterfrontier.com/home/podcast/55423789/the-truth-about-data-center-build-timelines-with-giga-cto-angad-sandhu",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-10T11:20:10.357046+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Giga CTO Angad Sandhu\uc640 data center \uad6c\ucd95 \uc77c\uc815\uc758 \uc9c4\uc2e4",
-      "summary_ko": "Giga CTO Angad Sandhu\uc640 data center \uad6c\ucd95 \uc77c\uc815\uc758 \uc9c4\uc2e4\uc744 \ub2e4\ub8ec\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "eea5bfaf52f0",
-      "headline": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction",
-      "summary": "The largest concentration of transmission connection dates is in 2037",
-      "url": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-10T10:58:50+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "Ofgem: \uc601\uad6d data center \ub300\uae30\uc5f4 \ucd1d 75.8GW, \uac74\uc124 \uc911\uc740 1.7GW\uc5d0 \ubd88\uacfc",
-      "summary_ko": "\uc1a1\uc804 \uc5f0\uacb0 \uc77c\uc815\uc774 \uac00\uc7a5 \ub9ce\uc774 \uc9d1\uc911\ub41c \uc2dc\uc810\uc740 2037\ub144\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-29T04:43:05.710323+00:00",
-    "cached": 157,
-    "translated": 3,
+    "generated_at": "2026-12-30T03:35:08.755425+00:00",
+    "cached": 158,
+    "translated": 2,
     "skipped": 0
   }
 }
