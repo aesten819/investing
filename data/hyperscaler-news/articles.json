@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-30T03:35:00.272980+00:00",
+  "generated_at": "2026-12-31T03:44:26.922266+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "d917ef071bc3",
+      "headline": "Data Center Frontier Editor in Chief Matt Vincent (right) speaks with Delta Electronics' Kelly Gray (left) about the evolution of AI data center infrastructure at the 2026 OCP Global Summit in San Jose.",
+      "summary": "Data Center Frontier Editor in Chief Matt Vincent (right) speaks with Delta Electronics' Kelly Gray (left) about the evolution of AI data center infrastructure at the 2026 OCP Global Summit in San Jose.",
+      "url": "https://www.datacenterfrontier.com/machine-learning/video/55427673/from-microgrids-to-megawatt-racks-delta-tackles-ais-infrastructure-integration-challenge",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-31T03:44:23.377528+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center"
+      ],
+      "headline_ko": "\ub370\uc774\ud130\uc13c\ud130 \ud504\ub860\ud2f0\uc5b4 \ud3b8\uc9d1\uc7a5 \ub9f7 \ube48\uc13c\ud2b8(\uc624\ub978\ucabd)\uac00 2026 OCP \uae00\ub85c\ubc8c \uc11c\ubc0b(\uc0b0\ud638\uc138)\uc5d0\uc11c \ub378\ud0c0 \uc77c\ub809\ud2b8\ub85c\ub2c9\uc2a4\uc758 \ucf08\ub9ac \uadf8\ub808\uc774(\uc67c\ucabd)\uc640 AI data center \uc778\ud504\ub77c\uc758 \uc9c4\ud654\ub97c \ub17c\uc758\ud55c\ub2e4.",
+      "summary_ko": "\ub370\uc774\ud130\uc13c\ud130 \ud504\ub860\ud2f0\uc5b4 \ud3b8\uc9d1\uc7a5 \ub9f7 \ube48\uc13c\ud2b8(\uc624\ub978\ucabd)\uac00 2026 OCP \uae00\ub85c\ubc8c \uc11c\ubc0b(\uc0b0\ud638\uc138)\uc5d0\uc11c \ub378\ud0c0 \uc77c\ub809\ud2b8\ub85c\ub2c9\uc2a4\uc758 \ucf08\ub9ac \uadf8\ub808\uc774(\uc67c\ucabd)\uc640 AI data center \uc778\ud504\ub77c\uc758 \uc9c4\ud654\ub97c \ub17c\uc758\ud588\ub2e4.",
+      "tags_ko": [
+        "AI infrastructure",
+        "data center"
+      ]
+    },
+    {
+      "id": "33afe74a6d2f",
+      "headline": "From coal and Bitcoins to sandwiches and AI",
+      "summary": "DCD visits TeraWulf\u2019s Lake Mariner campus in Buffalo, New York",
+      "url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-30T12:00:44+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\uc11d\ud0c4\uacfc \ube44\ud2b8\ucf54\uc778\uc5d0\uc11c \uc0cc\ub4dc\uc704\uce58\uc640 AI\ub85c",
+      "summary_ko": "DCD\uac00 \ub274\uc695 \ubc84\ud384\ub85c\uc758 TeraWulf Lake Mariner \ucea0\ud37c\uc2a4\ub97c \ubc29\ubb38\ud588\ub2e4.",
+      "tags_ko": [
+        "\ub370\uc774\ud130 \uc13c\ud130"
+      ]
+    },
     {
       "id": "1539e5bda330",
       "headline": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
@@ -2885,48 +2921,12 @@
         "\uc804\ub825",
         "Neocloud"
       ]
-    },
-    {
-      "id": "d087d116113f",
-      "headline": "An Airedale data center chiller at the company's Rockbridge, Virginia, manufacturing facility. Samsung's $14.5 billion agreement to acquire Modexus Solutions would significantly expand its global thermal engineering and cooling equipment manufacturing capabilities.",
-      "summary": "An Airedale data center chiller at the company's Rockbridge, Virginia, manufacturing facility. Samsung's $14.5 billion agreement to acquire Modexus Solutions would significantly expand its global thermal engineering and cooling equipment manufacturing capabilities.",
-      "url": "https://www.datacenterfrontier.com/cooling/article/55424229/samsung-and-the-industrialization-of-ai-data-center-cooling",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-10T11:20:10.357046+00:00",
-      "tags": [
-        "Data Center",
-        "Power"
-      ],
-      "headline_ko": "Airedale, \ubc84\uc9c0\ub2c8\uc544\uc8fc Rockbridge \uc81c\uc870 \uc2dc\uc124\uc758 data center chiller. Samsung\uc758 145\uc5b5 \ub2ec\ub7ec Modexus Solutions \uc778\uc218 \ud569\uc758\ub85c \uae00\ub85c\ubc8c \uc5f4 \uc5d4\uc9c0\ub2c8\uc5b4\ub9c1 \ubc0f \ub0c9\uac01 \uc7a5\ube44 \uc81c\uc870 \uc5ed\ub7c9\uc774 \ud06c\uac8c \ud655\uc7a5\ub420 \uc804\ub9dd.",
-      "summary_ko": "\ubc84\uc9c0\ub2c8\uc544\uc8fc Rockbridge \uc81c\uc870 \uc2dc\uc124\uc758 Airedale data center chiller \uc0ac\uc9c4\uc73c\ub85c, Samsung\uc758 145\uc5b5 \ub2ec\ub7ec Modexus Solutions \uc778\uc218 \ud569\uc758\ub294 \uae00\ub85c\ubc8c \uc5f4 \uc5d4\uc9c0\ub2c8\uc5b4\ub9c1 \ubc0f \ub0c9\uac01 \uc7a5\ube44 \uc81c\uc870 \uc5ed\ub7c9\uc744 \ud06c\uac8c \ud655\uc7a5\ud560 \uc804\ub9dd\uc774\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "Power"
-      ]
-    },
-    {
-      "id": "2a01f16e70df",
-      "headline": "Political Leadership Will Change. The Standard for Building Data Centers Shouldn\u2019t",
-      "summary": "Political Leadership Will Change. The Standard for Building Data Centers Shouldn\u2019t",
-      "url": "https://www.datacenterfrontier.com/sponsored/article/55423729/political-leadership-will-change-the-standard-for-building-data-centers-shouldnt",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-10T11:20:10.357046+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\uc815\uce58 \ub9ac\ub354\uc2ed\uc740 \ubc14\ub014 \uc218 \uc788\uc9c0\ub9cc, \ub370\uc774\ud130\uc13c\ud130 \uac74\uc124 \uae30\uc900\uc740 \ubc14\ub00c\uc5b4\uc11c\ub294 \uc548 \ub41c\ub2e4",
-      "summary_ko": "\uc815\uce58 \ub9ac\ub354\uc2ed\uc740 \ubc14\ub014 \uc218 \uc788\uc9c0\ub9cc, \ub370\uc774\ud130\uc13c\ud130 \uac74\uc124 \uae30\uc900\uc740 \ubc14\ub00c\uc5b4\uc11c\ub294 \uc548 \ub41c\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-30T03:35:08.755425+00:00",
+    "generated_at": "2026-12-31T03:44:31.288856+00:00",
     "cached": 158,
     "translated": 2,
     "skipped": 0
