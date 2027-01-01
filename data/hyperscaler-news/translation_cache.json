@@ -14865,5 +14865,24 @@
     "tags_ko": [
       "\ub370\uc774\ud130 \uc13c\ud130"
     ]
+  },
+  "0e764657f2f634538a73dde19d461d0176869ecd": {
+    "headline_ko": "\ub450 \ub370\uc774\ud130 \uc13c\ud130 \ud504\ub85c\uc81d\ud2b8, \uc804\ud600 \ub2e4\ub978 \uacb0\uacfc. Melissa Farney\uc758 2027 \uc804\ub9dd\uc740 \ubc1c\ud45c\ub41c AI infrastructure\uc640 \uc2e4\uc81c \uc0c1\uc5c5 \uc6b4\uc601\uc5d0 \ub3c4\ub2ec\ud558\ub294 capacity \uc0ac\uc774\uc758 \uaca9\ucc28 \ud655\ub300\ub97c \uc870\uba85\ud55c\ub2e4.",
+    "summary_ko": "Melissa Farney\uc758 2027 \uc804\ub9dd\uc740 \ubc1c\ud45c\ub41c AI infrastructure\uc640 \uc2e4\uc81c \uc0c1\uc5c5 \uc6b4\uc601\uc5d0 \uc774\ub974\ub294 capacity \uc0ac\uc774\uc758 \uaca9\ucc28\uac00 \ucee4\uc9c0\uace0 \uc788\uc74c\uc744 \ub450 \ub370\uc774\ud130 \uc13c\ud130 \ud504\ub85c\uc81d\ud2b8\ub97c \ud1b5\ud574 \ubd84\uc11d\ud55c\ub2e4.",
+    "tags_ko": [
+      "AI infrastructure",
+      "data center",
+      "capacity"
+    ]
+  },
+  "d9db82e1bad984cf46f50a8757010aac413ca4d4": {
+    "headline_ko": "Xcel Energy, 20\ub144\u00b74.4GW hyperscale data center \uc804\ub825 \uacc4\uc57d \uccb4\uacb0",
+    "summary_ko": "Xcel Energy\uc758 20\ub144 4.4GW hyperscale data center \uc804\ub825 \uacc4\uc57d\uc5d0 \ucd94\uac00 capex 80\uc5b5 \ub2ec\ub7ec\uac00 \ud544\uc694\ud558\ub2e4.",
+    "tags_ko": [
+      "Data Center",
+      "Capex",
+      "\uc804\ub825",
+      "Colocation"
+    ]
   }
 }

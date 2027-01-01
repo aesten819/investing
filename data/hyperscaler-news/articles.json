@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-31T03:44:26.922266+00:00",
+  "generated_at": "2027-01-01T03:51:11.950740+00:00",
   "article_count": 160,
   "articles": [
+    {
+      "id": "c7eafba7e18a",
+      "headline": "Two data center projects, two very different outcomes. Melissa Farney's 2027 outlook examines the growing divide between announced AI infrastructure and the capacity that ultimately reaches commercial operation.",
+      "summary": "Two data center projects, two very different outcomes. Melissa Farney's 2027 outlook examines the growing divide between announced AI infrastructure and the capacity that ultimately reaches commercial operation.",
+      "url": "https://www.datacenterfrontier.com/machine-learning/article/55427678/the-great-data-center-divergence-8-trends-that-will-determine-which-ai-infrastructure-projects-succeed-in-2027",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2027-01-01T03:51:08.875972+00:00",
+      "tags": [
+        "AI Infrastructure",
+        "Data Center",
+        "Capacity"
+      ],
+      "headline_ko": "\ub450 \ub370\uc774\ud130 \uc13c\ud130 \ud504\ub85c\uc81d\ud2b8, \uc804\ud600 \ub2e4\ub978 \uacb0\uacfc. Melissa Farney\uc758 2027 \uc804\ub9dd\uc740 \ubc1c\ud45c\ub41c AI infrastructure\uc640 \uc2e4\uc81c \uc0c1\uc5c5 \uc6b4\uc601\uc5d0 \ub3c4\ub2ec\ud558\ub294 capacity \uc0ac\uc774\uc758 \uaca9\ucc28 \ud655\ub300\ub97c \uc870\uba85\ud55c\ub2e4.",
+      "summary_ko": "Melissa Farney\uc758 2027 \uc804\ub9dd\uc740 \ubc1c\ud45c\ub41c AI infrastructure\uc640 \uc2e4\uc81c \uc0c1\uc5c5 \uc6b4\uc601\uc5d0 \uc774\ub974\ub294 capacity \uc0ac\uc774\uc758 \uaca9\ucc28\uac00 \ucee4\uc9c0\uace0 \uc788\uc74c\uc744 \ub450 \ub370\uc774\ud130 \uc13c\ud130 \ud504\ub85c\uc81d\ud2b8\ub97c \ud1b5\ud574 \ubd84\uc11d\ud55c\ub2e4.",
+      "tags_ko": [
+        "AI infrastructure",
+        "data center",
+        "capacity"
+      ]
+    },
+    {
+      "id": "21d6904befd5",
+      "headline": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "summary": "Requires $8bn in additional capital spending",
+      "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "source": "Data Center Dynamics",
+      "source_id": "datacenter_dynamics",
+      "published_at": "2026-12-31T17:03:00+00:00",
+      "tags": [
+        "Data Center",
+        "Capex",
+        "Power",
+        "Colocation"
+      ],
+      "headline_ko": "Xcel Energy, 20\ub144\u00b74.4GW hyperscale data center \uc804\ub825 \uacc4\uc57d \uccb4\uacb0",
+      "summary_ko": "Xcel Energy\uc758 20\ub144 4.4GW hyperscale data center \uc804\ub825 \uacc4\uc57d\uc5d0 \ucd94\uac00 capex 80\uc5b5 \ub2ec\ub7ec\uac00 \ud544\uc694\ud558\ub2e4.",
+      "tags_ko": [
+        "Data Center",
+        "Capex",
+        "\uc804\ub825",
+        "Colocation"
+      ]
+    },
     {
       "id": "d917ef071bc3",
       "headline": "Data Center Frontier Editor in Chief Matt Vincent (right) speaks with Delta Electronics' Kelly Gray (left) about the evolution of AI data center infrastructure at the 2026 OCP Global Summit in San Jose.",
@@ -1153,6 +1197,23 @@
       ]
     },
     {
+      "id": "38d8b43f95e8",
+      "headline": "Source: Image courtesy of NTT Global Data Centers",
+      "summary": "Source: Image courtesy of NTT Global Data Centers",
+      "url": "https://www.datacenterfrontier.com/sponsored/article/55423799/the-ai-data-center-boom-isnt-facing-a-bottleneck-its-facing-a-convergence",
+      "source": "Data Center Frontier",
+      "source_id": "data_center_frontier",
+      "published_at": "2026-12-19T02:19:47.056907+00:00",
+      "tags": [
+        "Data Center"
+      ],
+      "headline_ko": "\ucd9c\ucc98: NTT Global Data Centers \uc81c\uacf5 \uc774\ubbf8\uc9c0",
+      "summary_ko": "\ucd9c\ucc98: NTT Global Data Centers\uac00 \uc81c\uacf5\ud55c \uc774\ubbf8\uc9c0\uc785\ub2c8\ub2e4.",
+      "tags_ko": [
+        "Data Center"
+      ]
+    },
+    {
       "id": "17d9a78ddaf1",
       "headline": "Core Scientific\u2019s data center campus in Denton, Texas, where CoreWeave leases approximately 260 MW of IT capacity. (Photo courtesy of Core Scientific)",
       "summary": "Core Scientific\u2019s data center campus in Denton, Texas, where CoreWeave leases approximately 260 MW of IT capacity. (Photo courtesy of Core Scientific)",
@@ -1169,23 +1230,6 @@
       "tags_ko": [
         "data center",
         "capacity"
-      ]
-    },
-    {
-      "id": "38d8b43f95e8",
-      "headline": "Source: Image courtesy of NTT Global Data Centers",
-      "summary": "Source: Image courtesy of NTT Global Data Centers",
-      "url": "https://www.datacenterfrontier.com/sponsored/article/55423799/the-ai-data-center-boom-isnt-facing-a-bottleneck-its-facing-a-convergence",
-      "source": "Data Center Frontier",
-      "source_id": "data_center_frontier",
-      "published_at": "2026-12-19T02:19:47.056907+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "\ucd9c\ucc98: NTT Global Data Centers \uc81c\uacf5 \uc774\ubbf8\uc9c0",
-      "summary_ko": "\ucd9c\ucc98: NTT Global Data Centers\uac00 \uc81c\uacf5\ud55c \uc774\ubbf8\uc9c0\uc785\ub2c8\ub2e4.",
-      "tags_ko": [
-        "Data Center"
       ]
     },
     {
@@ -2883,50 +2927,12 @@
       "tags_ko": [
         "data center"
       ]
-    },
-    {
-      "id": "d1a95f3019e3",
-      "headline": "AMD reshuffles leadership, elevates ROCm lead Anush while McNamara gets data center nod",
-      "summary": "Rejig in place to push \u2018next phase of growth\u2019",
-      "url": "https://www.datacenterdynamics.com/en/news/amd-reshuffles-leadership-elevates-rocm-lead-anush-while-mcnamara-gets-data-center-nod/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-10T16:05:51+00:00",
-      "tags": [
-        "Data Center"
-      ],
-      "headline_ko": "AMD, \ub9ac\ub354\uc2ed \uac1c\ud3b8\u2026 ROCm \ub9ac\ub4dc Anush \uc2b9\uc9c4, McNamara\ub294 data center \ucc45\uc784\uc790\ub85c",
-      "summary_ko": "AMD\uac00 \u2018\ucc28\uae30 \uc131\uc7a5 \ub2e8\uacc4\u2019 \ucd94\uc9c4\uc744 \uc704\ud55c \ub9ac\ub354\uc2ed \uac1c\ud3b8\uc744 \ub2e8\ud589\ud588\ub2e4.",
-      "tags_ko": [
-        "Data Center"
-      ]
-    },
-    {
-      "id": "2683264572d0",
-      "headline": "Nscale to develop data center project at North Sea Energy Park in Norway",
-      "summary": "Neocloud has signed on to get the rights to the planned data center project",
-      "url": "https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/",
-      "source": "Data Center Dynamics",
-      "source_id": "datacenter_dynamics",
-      "published_at": "2026-12-10T13:51:28+00:00",
-      "tags": [
-        "Data Center",
-        "Power",
-        "Neocloud"
-      ],
-      "headline_ko": "Nscale, \ub178\ub974\uc6e8\uc774 North Sea Energy Park\uc5d0\uc11c data center \ud504\ub85c\uc81d\ud2b8 \uac1c\ubc1c \ucd94\uc9c4",
-      "summary_ko": "Neocloud\uac00 \uacc4\ud68d\ub41c data center \ud504\ub85c\uc81d\ud2b8\uc758 \uad8c\ub9ac\ub97c \ud655\ubcf4\ud558\uae30\ub85c \ud569\uc758\ud588\ub2e4.",
-      "tags_ko": [
-        "Data Center",
-        "\uc804\ub825",
-        "Neocloud"
-      ]
     }
   ],
   "translation": {
     "provider": "deepseek",
     "model": "deepseek-v4-flash",
-    "generated_at": "2026-12-31T03:44:31.288856+00:00",
+    "generated_at": "2027-01-01T03:51:17.005155+00:00",
     "cached": 158,
     "translated": 2,
     "skipped": 0
